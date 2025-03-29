@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib.Partial](FancadeLoaderLib.Partial.md 'FancadeLoaderLib.Partial').[OldPartialPrefab](OldPartialPrefab.md 'FancadeLoaderLib.Partial.OldPartialPrefab')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib.Partial](FancadeLoaderLib.Partial 'FancadeLoaderLib.Partial').[OldPartialPrefab](OldPartialPrefab 'FancadeLoaderLib.Partial.OldPartialPrefab')
 
 ## OldPartialPrefab.Save(FcBinaryWriter) Method
 
-Writes a [OldPartialPrefab](OldPartialPrefab.md 'FancadeLoaderLib.Partial.OldPartialPrefab') into a [FcBinaryWriter](FcBinaryWriter.md 'FancadeLoaderLib.FcBinaryWriter').
+Writes a [OldPartialPrefab](OldPartialPrefab 'FancadeLoaderLib.Partial.OldPartialPrefab') into a [FcBinaryWriter](FcBinaryWriter 'FancadeLoaderLib.FcBinaryWriter').
 
 ```csharp
 public void Save(FancadeLoaderLib.FcBinaryWriter writer);
@@ -12,6 +12,6 @@ public void Save(FancadeLoaderLib.FcBinaryWriter writer);
 
 <a name='FancadeLoaderLib.Partial.OldPartialPrefab.Save(FancadeLoaderLib.FcBinaryWriter).writer'></a>
 
-`writer` [FcBinaryWriter](FcBinaryWriter.md 'FancadeLoaderLib.FcBinaryWriter')
+`writer` [FcBinaryWriter](FcBinaryWriter 'FancadeLoaderLib.FcBinaryWriter')
 
-The [FcBinaryWriter](FcBinaryWriter.md 'FancadeLoaderLib.FcBinaryWriter') to write this instance into.
+The [FcBinaryWriter](FcBinaryWriter 'FancadeLoaderLib.FcBinaryWriter') to write this instance into.

@@ -1,5 +1,5 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[Prefab](Prefab.md 'FancadeLoaderLib.Prefab')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[Prefab](Prefab 'FancadeLoaderLib.Prefab')
 
 ## Prefab.BackgroundColor Property
 
@@ -10,5 +10,5 @@ public FancadeLoaderLib.FcColor BackgroundColor { get; set; }
 ```
 
 #### Property Value
-[FcColor](FcColor.md 'FancadeLoaderLib.FcColor')  
+[FcColor](FcColor 'FancadeLoaderLib.FcColor')  
 The background color of this prefab.

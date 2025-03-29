@@ -1,5 +1,5 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[Prefab](Prefab.md 'FancadeLoaderLib.Prefab')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[Prefab](Prefab 'FancadeLoaderLib.Prefab')
 
 ## Prefab.Type Property
 
@@ -10,5 +10,5 @@ public FancadeLoaderLib.PrefabType Type { get; set; }
 ```
 
 #### Property Value
-[PrefabType](PrefabType.md 'FancadeLoaderLib.PrefabType')  
+[PrefabType](PrefabType 'FancadeLoaderLib.PrefabType')  
 The type of this prefab.

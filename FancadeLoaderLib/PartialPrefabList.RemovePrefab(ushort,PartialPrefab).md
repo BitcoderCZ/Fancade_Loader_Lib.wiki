@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib.Partial](FancadeLoaderLib.Partial.md 'FancadeLoaderLib.Partial').[PartialPrefabList](PartialPrefabList.md 'FancadeLoaderLib.Partial.PartialPrefabList')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib.Partial](FancadeLoaderLib.Partial 'FancadeLoaderLib.Partial').[PartialPrefabList](PartialPrefabList 'FancadeLoaderLib.Partial.PartialPrefabList')
 
 ## PartialPrefabList.RemovePrefab(ushort, PartialPrefab) Method
 
-Removed a prefab with the specified id from the [PartialPrefabList](PartialPrefabList.md 'FancadeLoaderLib.Partial.PartialPrefabList').
+Removed a prefab with the specified id from the [PartialPrefabList](PartialPrefabList 'FancadeLoaderLib.Partial.PartialPrefabList').
 
 ```csharp
 public bool RemovePrefab(ushort id, out FancadeLoaderLib.Partial.PartialPrefab prefab);
@@ -18,7 +18,7 @@ Id of the prefab to remove.
 
 <a name='FancadeLoaderLib.Partial.PartialPrefabList.RemovePrefab(ushort,FancadeLoaderLib.Partial.PartialPrefab).prefab'></a>
 
-`prefab` [PartialPrefab](PartialPrefab.md 'FancadeLoaderLib.Partial.PartialPrefab')
+`prefab` [PartialPrefab](PartialPrefab 'FancadeLoaderLib.Partial.PartialPrefab')
 
 The prefab that was removed.
 

@@ -1,5 +1,5 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib.Exceptions](FancadeLoaderLib.Exceptions.md 'FancadeLoaderLib.Exceptions')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib.Exceptions](FancadeLoaderLib.Exceptions 'FancadeLoaderLib.Exceptions')
 
 ## BlockObstructedException Class
 
@@ -13,5 +13,5 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 
 | Constructors | |
 | :--- | :--- |
-| [BlockObstructedException()](BlockObstructedException.BlockObstructedException().md 'FancadeLoaderLib.Exceptions.BlockObstructedException.BlockObstructedException()') | Initializes a new instance of the [BlockObstructedException](BlockObstructedException.md 'FancadeLoaderLib.Exceptions.BlockObstructedException') class. |
-| [BlockObstructedException(string)](BlockObstructedException.BlockObstructedException(string).md 'FancadeLoaderLib.Exceptions.BlockObstructedException.BlockObstructedException(string)') | Initializes a new instance of the [BlockObstructedException](BlockObstructedException.md 'FancadeLoaderLib.Exceptions.BlockObstructedException') class with a specified error message. |
+| [BlockObstructedException()](BlockObstructedException.BlockObstructedException().md 'FancadeLoaderLib.Exceptions.BlockObstructedException.BlockObstructedException()') | Initializes a new instance of the [BlockObstructedException](BlockObstructedException 'FancadeLoaderLib.Exceptions.BlockObstructedException') class. |
+| [BlockObstructedException(string)](BlockObstructedException.BlockObstructedException(string).md 'FancadeLoaderLib.Exceptions.BlockObstructedException.BlockObstructedException(string)') | Initializes a new instance of the [BlockObstructedException](BlockObstructedException 'FancadeLoaderLib.Exceptions.BlockObstructedException') class with a specified error message. |

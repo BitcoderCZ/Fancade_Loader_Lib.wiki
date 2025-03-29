@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[FcBinaryReader](FcBinaryReader.md 'FancadeLoaderLib.FcBinaryReader')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[FcBinaryReader](FcBinaryReader 'FancadeLoaderLib.FcBinaryReader')
 
 ## FcBinaryReader.Dispose() Method
 
-Releases all the resources used by the [FcBinaryReader](FcBinaryReader.md 'FancadeLoaderLib.FcBinaryReader').
+Releases all the resources used by the [FcBinaryReader](FcBinaryReader 'FancadeLoaderLib.FcBinaryReader').
 
 ```csharp
 public void Dispose();

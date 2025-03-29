@@ -1,5 +1,5 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[Prefab](Prefab.md 'FancadeLoaderLib.Prefab')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[Prefab](Prefab 'FancadeLoaderLib.Prefab')
 
 ## Prefab.IndexOf(int3) Method
 

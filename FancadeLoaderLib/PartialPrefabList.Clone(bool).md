@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib.Partial](FancadeLoaderLib.Partial.md 'FancadeLoaderLib.Partial').[PartialPrefabList](PartialPrefabList.md 'FancadeLoaderLib.Partial.PartialPrefabList')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib.Partial](FancadeLoaderLib.Partial 'FancadeLoaderLib.Partial').[PartialPrefabList](PartialPrefabList 'FancadeLoaderLib.Partial.PartialPrefabList')
 
 ## PartialPrefabList.Clone(bool) Method
 
-Creates a copy of this [PartialPrefabList](PartialPrefabList.md 'FancadeLoaderLib.Partial.PartialPrefabList').
+Creates a copy of this [PartialPrefabList](PartialPrefabList 'FancadeLoaderLib.Partial.PartialPrefabList').
 
 ```csharp
 public FancadeLoaderLib.Partial.PartialPrefabList Clone(bool deepCopy);
@@ -17,5 +17,5 @@ public FancadeLoaderLib.Partial.PartialPrefabList Clone(bool deepCopy);
 If deep copy should be performed.
 
 #### Returns
-[PartialPrefabList](PartialPrefabList.md 'FancadeLoaderLib.Partial.PartialPrefabList')  
-A copy of this [PartialPrefabList](PartialPrefabList.md 'FancadeLoaderLib.Partial.PartialPrefabList').
+[PartialPrefabList](PartialPrefabList 'FancadeLoaderLib.Partial.PartialPrefabList')  
+A copy of this [PartialPrefabList](PartialPrefabList 'FancadeLoaderLib.Partial.PartialPrefabList').

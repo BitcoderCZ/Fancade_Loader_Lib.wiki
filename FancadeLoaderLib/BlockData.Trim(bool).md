@@ -1,5 +1,5 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[BlockData](BlockData.md 'FancadeLoaderLib.BlockData')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[BlockData](BlockData 'FancadeLoaderLib.BlockData')
 
 ## BlockData.Trim(bool) Method
 
@@ -15,4 +15,4 @@ public void Trim(bool resize=true);
 `resize` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
 
 If [true](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool 'https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool'), the underlying array should will be resized;  
-if [false](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool 'https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool'), only [Size](BlockData.Size.md 'FancadeLoaderLib.BlockData.Size') will get changed.
+if [false](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool 'https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool'), only [Size](BlockData.Size 'FancadeLoaderLib.BlockData.Size') will get changed.

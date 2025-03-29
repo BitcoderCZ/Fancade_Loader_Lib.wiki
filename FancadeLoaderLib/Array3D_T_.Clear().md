@@ -1,5 +1,5 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[Array3D&lt;T&gt;](Array3D_T_.md 'FancadeLoaderLib.Array3D<T>')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[Array3D&lt;T&gt;](Array3D_T_ 'FancadeLoaderLib.Array3D<T>')
 
 ## Array3D<T>.Clear() Method
 

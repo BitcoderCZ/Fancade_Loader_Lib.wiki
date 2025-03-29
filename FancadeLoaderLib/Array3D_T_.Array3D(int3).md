@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[Array3D&lt;T&gt;](Array3D_T_.md 'FancadeLoaderLib.Array3D<T>')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[Array3D&lt;T&gt;](Array3D_T_ 'FancadeLoaderLib.Array3D<T>')
 
 ## Array3D(int3) Constructor
 
-Initializes a new instance of the [Array3D&lt;T&gt;](Array3D_T_.md 'FancadeLoaderLib.Array3D<T>') class.
+Initializes a new instance of the [Array3D&lt;T&gt;](Array3D_T_ 'FancadeLoaderLib.Array3D<T>') class.
 
 ```csharp
 public Array3D(MathUtils.Vectors.int3 size);

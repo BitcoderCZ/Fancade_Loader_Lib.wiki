@@ -1,5 +1,5 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib.Raw](FancadeLoaderLib.Raw.md 'FancadeLoaderLib.Raw').[RawGame](RawGame.md 'FancadeLoaderLib.Raw.RawGame')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib.Raw](FancadeLoaderLib.Raw 'FancadeLoaderLib.Raw').[RawGame](RawGame 'FancadeLoaderLib.Raw.RawGame')
 
 ## RawGame.Prefabs Field
 
@@ -10,4 +10,4 @@ public readonly List<RawPrefab> Prefabs;
 ```
 
 #### Field Value
-[System.Collections.Generic.List&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')[RawPrefab](RawPrefab.md 'FancadeLoaderLib.Raw.RawPrefab')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')
+[System.Collections.Generic.List&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')[RawPrefab](RawPrefab 'FancadeLoaderLib.Raw.RawPrefab')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')

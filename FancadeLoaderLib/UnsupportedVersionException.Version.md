@@ -1,5 +1,5 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib.Exceptions](FancadeLoaderLib.Exceptions.md 'FancadeLoaderLib.Exceptions').[UnsupportedVersionException](UnsupportedVersionException.md 'FancadeLoaderLib.Exceptions.UnsupportedVersionException')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib.Exceptions](FancadeLoaderLib.Exceptions 'FancadeLoaderLib.Exceptions').[UnsupportedVersionException](UnsupportedVersionException 'FancadeLoaderLib.Exceptions.UnsupportedVersionException')
 
 ## UnsupportedVersionException.Version Property
 

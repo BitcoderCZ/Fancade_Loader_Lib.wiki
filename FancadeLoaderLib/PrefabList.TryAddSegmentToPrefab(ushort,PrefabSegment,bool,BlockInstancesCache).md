@@ -1,5 +1,5 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[PrefabList](PrefabList.md 'FancadeLoaderLib.PrefabList')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[PrefabList](PrefabList 'FancadeLoaderLib.PrefabList')
 
 ## PrefabList.TryAddSegmentToPrefab(ushort, PrefabSegment, bool, BlockInstancesCache) Method
 
@@ -18,7 +18,7 @@ Id of the prefab.
 
 <a name='FancadeLoaderLib.PrefabList.TryAddSegmentToPrefab(ushort,FancadeLoaderLib.PrefabSegment,bool,FancadeLoaderLib.BlockInstancesCache).value'></a>
 
-`value` [PrefabSegment](PrefabSegment.md 'FancadeLoaderLib.PrefabSegment')
+`value` [PrefabSegment](PrefabSegment 'FancadeLoaderLib.PrefabSegment')
 
 The segment to add to the prefab.
 
@@ -31,9 +31,9 @@ if [false](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/bui
 
 <a name='FancadeLoaderLib.PrefabList.TryAddSegmentToPrefab(ushort,FancadeLoaderLib.PrefabSegment,bool,FancadeLoaderLib.BlockInstancesCache).cache'></a>
 
-`cache` [BlockInstancesCache](BlockInstancesCache.md 'FancadeLoaderLib.BlockInstancesCache')
+`cache` [BlockInstancesCache](BlockInstancesCache 'FancadeLoaderLib.BlockInstancesCache')
 
-Cache of the instances of the prefab, must be created from this [PrefabList](PrefabList.md 'FancadeLoaderLib.PrefabList') and must represent the current state of the prefabs.
+Cache of the instances of the prefab, must be created from this [PrefabList](PrefabList 'FancadeLoaderLib.PrefabList') and must represent the current state of the prefabs.
 
 #### Returns
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  

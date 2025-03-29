@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[PrefabSetting](PrefabSetting.md 'FancadeLoaderLib.PrefabSetting')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[PrefabSetting](PrefabSetting 'FancadeLoaderLib.PrefabSetting')
 
 ## PrefabSetting.operator ==(PrefabSetting, PrefabSetting) Operator
 
-Returns a value that indicates whether the 2 [PrefabSetting](PrefabSetting.md 'FancadeLoaderLib.PrefabSetting')s are equal.
+Returns a value that indicates whether the 2 [PrefabSetting](PrefabSetting 'FancadeLoaderLib.PrefabSetting')s are equal.
 
 ```csharp
 public static bool operator ==(FancadeLoaderLib.PrefabSetting left, FancadeLoaderLib.PrefabSetting right);
@@ -12,15 +12,15 @@ public static bool operator ==(FancadeLoaderLib.PrefabSetting left, FancadeLoade
 
 <a name='FancadeLoaderLib.PrefabSetting.op_Equality(FancadeLoaderLib.PrefabSetting,FancadeLoaderLib.PrefabSetting).left'></a>
 
-`left` [PrefabSetting](PrefabSetting.md 'FancadeLoaderLib.PrefabSetting')
+`left` [PrefabSetting](PrefabSetting 'FancadeLoaderLib.PrefabSetting')
 
-The first [PrefabSetting](PrefabSetting.md 'FancadeLoaderLib.PrefabSetting') to compare.
+The first [PrefabSetting](PrefabSetting 'FancadeLoaderLib.PrefabSetting') to compare.
 
 <a name='FancadeLoaderLib.PrefabSetting.op_Equality(FancadeLoaderLib.PrefabSetting,FancadeLoaderLib.PrefabSetting).right'></a>
 
-`right` [PrefabSetting](PrefabSetting.md 'FancadeLoaderLib.PrefabSetting')
+`right` [PrefabSetting](PrefabSetting 'FancadeLoaderLib.PrefabSetting')
 
-The second [PrefabSetting](PrefabSetting.md 'FancadeLoaderLib.PrefabSetting') to compare.
+The second [PrefabSetting](PrefabSetting 'FancadeLoaderLib.PrefabSetting') to compare.
 
 #### Returns
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  

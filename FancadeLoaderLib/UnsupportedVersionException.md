@@ -1,5 +1,5 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib.Exceptions](FancadeLoaderLib.Exceptions.md 'FancadeLoaderLib.Exceptions')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib.Exceptions](FancadeLoaderLib.Exceptions 'FancadeLoaderLib.Exceptions')
 
 ## UnsupportedVersionException Class
 
@@ -13,8 +13,8 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 
 | Constructors | |
 | :--- | :--- |
-| [UnsupportedVersionException(int)](UnsupportedVersionException.UnsupportedVersionException(int).md 'FancadeLoaderLib.Exceptions.UnsupportedVersionException.UnsupportedVersionException(int)') | Initializes a new instance of the [UnsupportedVersionException](UnsupportedVersionException.md 'FancadeLoaderLib.Exceptions.UnsupportedVersionException') class. |
+| [UnsupportedVersionException(int)](UnsupportedVersionException.UnsupportedVersionException(int).md 'FancadeLoaderLib.Exceptions.UnsupportedVersionException.UnsupportedVersionException(int)') | Initializes a new instance of the [UnsupportedVersionException](UnsupportedVersionException 'FancadeLoaderLib.Exceptions.UnsupportedVersionException') class. |
 
 | Properties | |
 | :--- | :--- |
-| [Version](UnsupportedVersionException.Version.md 'FancadeLoaderLib.Exceptions.UnsupportedVersionException.Version') | Gets version of the game. |
+| [Version](UnsupportedVersionException.Version 'FancadeLoaderLib.Exceptions.UnsupportedVersionException.Version') | Gets version of the game. |

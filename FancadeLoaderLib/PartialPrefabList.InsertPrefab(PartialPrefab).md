@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib.Partial](FancadeLoaderLib.Partial.md 'FancadeLoaderLib.Partial').[PartialPrefabList](PartialPrefabList.md 'FancadeLoaderLib.Partial.PartialPrefabList')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib.Partial](FancadeLoaderLib.Partial 'FancadeLoaderLib.Partial').[PartialPrefabList](PartialPrefabList 'FancadeLoaderLib.Partial.PartialPrefabList')
 
 ## PartialPrefabList.InsertPrefab(PartialPrefab) Method
 
-Adds a prefab to the [PartialPrefabList](PartialPrefabList.md 'FancadeLoaderLib.Partial.PartialPrefabList').
+Adds a prefab to the [PartialPrefabList](PartialPrefabList 'FancadeLoaderLib.Partial.PartialPrefabList').
 
 ```csharp
 public void InsertPrefab(FancadeLoaderLib.Partial.PartialPrefab value);
@@ -12,9 +12,9 @@ public void InsertPrefab(FancadeLoaderLib.Partial.PartialPrefab value);
 
 <a name='FancadeLoaderLib.Partial.PartialPrefabList.InsertPrefab(FancadeLoaderLib.Partial.PartialPrefab).value'></a>
 
-`value` [PartialPrefab](PartialPrefab.md 'FancadeLoaderLib.Partial.PartialPrefab')
+`value` [PartialPrefab](PartialPrefab 'FancadeLoaderLib.Partial.PartialPrefab')
 
-The prefab to add, a prefab with it's id must already be in the [PartialPrefabList](PartialPrefabList.md 'FancadeLoaderLib.Partial.PartialPrefabList').
+The prefab to add, a prefab with it's id must already be in the [PartialPrefabList](PartialPrefabList 'FancadeLoaderLib.Partial.PartialPrefabList').
 
 ### Remarks
-The prefab's segments must not be modified while it is in the [PartialPrefabList](PartialPrefabList.md 'FancadeLoaderLib.Partial.PartialPrefabList').
+The prefab's segments must not be modified while it is in the [PartialPrefabList](PartialPrefabList 'FancadeLoaderLib.Partial.PartialPrefabList').

@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[Rotation](Rotation.md 'FancadeLoaderLib.Rotation')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[Rotation](Rotation 'FancadeLoaderLib.Rotation')
 
 ## Rotation.explicit operator float3(Rotation) Operator
 
-Converts a [Rotation](Rotation.md 'FancadeLoaderLib.Rotation') to a [MathUtils.Vectors.float3](https://docs.microsoft.com/en-us/dotnet/api/MathUtils.Vectors.float3 'MathUtils.Vectors.float3').
+Converts a [Rotation](Rotation 'FancadeLoaderLib.Rotation') to a [MathUtils.Vectors.float3](https://docs.microsoft.com/en-us/dotnet/api/MathUtils.Vectors.float3 'MathUtils.Vectors.float3').
 
 ```csharp
 public static MathUtils.Vectors.float3 explicit operator float3(FancadeLoaderLib.Rotation value);
@@ -12,9 +12,9 @@ public static MathUtils.Vectors.float3 explicit operator float3(FancadeLoaderLib
 
 <a name='FancadeLoaderLib.Rotation.op_ExplicitMathUtils.Vectors.float3(FancadeLoaderLib.Rotation).value'></a>
 
-`value` [Rotation](Rotation.md 'FancadeLoaderLib.Rotation')
+`value` [Rotation](Rotation 'FancadeLoaderLib.Rotation')
 
-The [Rotation](Rotation.md 'FancadeLoaderLib.Rotation') to convert.
+The [Rotation](Rotation 'FancadeLoaderLib.Rotation') to convert.
 
 #### Returns
 [MathUtils.Vectors.float3](https://docs.microsoft.com/en-us/dotnet/api/MathUtils.Vectors.float3 'MathUtils.Vectors.float3')

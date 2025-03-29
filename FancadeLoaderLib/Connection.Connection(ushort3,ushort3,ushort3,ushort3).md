@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[Connection](Connection.md 'FancadeLoaderLib.Connection')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[Connection](Connection 'FancadeLoaderLib.Connection')
 
 ## Connection(ushort3, ushort3, ushort3, ushort3) Constructor
 
-Initializes a new instance of the [Connection](Connection.md 'FancadeLoaderLib.Connection') struct.
+Initializes a new instance of the [Connection](Connection 'FancadeLoaderLib.Connection') struct.
 
 ```csharp
 public Connection(MathUtils.Vectors.ushort3 from, MathUtils.Vectors.ushort3 to, MathUtils.Vectors.ushort3 fromVoxel, MathUtils.Vectors.ushort3 toVoxel);

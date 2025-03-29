@@ -1,5 +1,5 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[PrefabList](PrefabList.md 'FancadeLoaderLib.PrefabList')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[PrefabList](PrefabList 'FancadeLoaderLib.PrefabList')
 
 ## PrefabList.GetPrefab(ushort) Method
 
@@ -17,5 +17,5 @@ public FancadeLoaderLib.Prefab GetPrefab(ushort id);
 Id of the prefab to get.
 
 #### Returns
-[Prefab](Prefab.md 'FancadeLoaderLib.Prefab')  
+[Prefab](Prefab 'FancadeLoaderLib.Prefab')  
 The prefab with the specified id.

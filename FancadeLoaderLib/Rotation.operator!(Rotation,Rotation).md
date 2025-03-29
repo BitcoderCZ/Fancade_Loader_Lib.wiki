@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[Rotation](Rotation.md 'FancadeLoaderLib.Rotation')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[Rotation](Rotation 'FancadeLoaderLib.Rotation')
 
 ## Rotation.operator !=(Rotation, Rotation) Operator
 
-Returns a value that indicates whether the 2 [Rotation](Rotation.md 'FancadeLoaderLib.Rotation')s are not equal.
+Returns a value that indicates whether the 2 [Rotation](Rotation 'FancadeLoaderLib.Rotation')s are not equal.
 
 ```csharp
 public static bool operator !=(FancadeLoaderLib.Rotation left, FancadeLoaderLib.Rotation right);
@@ -12,15 +12,15 @@ public static bool operator !=(FancadeLoaderLib.Rotation left, FancadeLoaderLib.
 
 <a name='FancadeLoaderLib.Rotation.op_Inequality(FancadeLoaderLib.Rotation,FancadeLoaderLib.Rotation).left'></a>
 
-`left` [Rotation](Rotation.md 'FancadeLoaderLib.Rotation')
+`left` [Rotation](Rotation 'FancadeLoaderLib.Rotation')
 
-The first [Rotation](Rotation.md 'FancadeLoaderLib.Rotation') to compare.
+The first [Rotation](Rotation 'FancadeLoaderLib.Rotation') to compare.
 
 <a name='FancadeLoaderLib.Rotation.op_Inequality(FancadeLoaderLib.Rotation,FancadeLoaderLib.Rotation).right'></a>
 
-`right` [Rotation](Rotation.md 'FancadeLoaderLib.Rotation')
+`right` [Rotation](Rotation 'FancadeLoaderLib.Rotation')
 
-The second [Rotation](Rotation.md 'FancadeLoaderLib.Rotation') to compare.
+The second [Rotation](Rotation 'FancadeLoaderLib.Rotation') to compare.
 
 #### Returns
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  

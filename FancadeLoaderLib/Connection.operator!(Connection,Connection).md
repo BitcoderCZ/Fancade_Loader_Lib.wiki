@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[Connection](Connection.md 'FancadeLoaderLib.Connection')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[Connection](Connection 'FancadeLoaderLib.Connection')
 
 ## Connection.operator !=(Connection, Connection) Operator
 
-Returns a value that indicates whether the 2 [Connection](Connection.md 'FancadeLoaderLib.Connection')s are not equal.
+Returns a value that indicates whether the 2 [Connection](Connection 'FancadeLoaderLib.Connection')s are not equal.
 
 ```csharp
 public static bool operator !=(FancadeLoaderLib.Connection left, FancadeLoaderLib.Connection right);
@@ -12,15 +12,15 @@ public static bool operator !=(FancadeLoaderLib.Connection left, FancadeLoaderLi
 
 <a name='FancadeLoaderLib.Connection.op_Inequality(FancadeLoaderLib.Connection,FancadeLoaderLib.Connection).left'></a>
 
-`left` [Connection](Connection.md 'FancadeLoaderLib.Connection')
+`left` [Connection](Connection 'FancadeLoaderLib.Connection')
 
-The first [Connection](Connection.md 'FancadeLoaderLib.Connection') to compare.
+The first [Connection](Connection 'FancadeLoaderLib.Connection') to compare.
 
 <a name='FancadeLoaderLib.Connection.op_Inequality(FancadeLoaderLib.Connection,FancadeLoaderLib.Connection).right'></a>
 
-`right` [Connection](Connection.md 'FancadeLoaderLib.Connection')
+`right` [Connection](Connection 'FancadeLoaderLib.Connection')
 
-The second [Connection](Connection.md 'FancadeLoaderLib.Connection') to compare.
+The second [Connection](Connection 'FancadeLoaderLib.Connection') to compare.
 
 #### Returns
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  

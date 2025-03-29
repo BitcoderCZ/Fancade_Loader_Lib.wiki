@@ -1,5 +1,5 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib.Raw](FancadeLoaderLib.Raw.md 'FancadeLoaderLib.Raw').[RawGame](RawGame.md 'FancadeLoaderLib.Raw.RawGame')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib.Raw](FancadeLoaderLib.Raw 'FancadeLoaderLib.Raw').[RawGame](RawGame 'FancadeLoaderLib.Raw.RawGame')
 
 ## RawGame.IdOffset Field
 
@@ -13,4 +13,4 @@ public ushort IdOffset;
 [System.UInt16](https://docs.microsoft.com/en-us/dotnet/api/System.UInt16 'System.UInt16')
 
 ### Remarks
-Not used when saving, [CurrentNumbStockPrefabs](RawGame.CurrentNumbStockPrefabs.md 'FancadeLoaderLib.Raw.RawGame.CurrentNumbStockPrefabs') is used instead.
+Not used when saving, [CurrentNumbStockPrefabs](RawGame.CurrentNumbStockPrefabs 'FancadeLoaderLib.Raw.RawGame.CurrentNumbStockPrefabs') is used instead.

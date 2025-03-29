@@ -1,5 +1,5 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[Voxel](Voxel.md 'FancadeLoaderLib.Voxel')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[Voxel](Voxel 'FancadeLoaderLib.Voxel')
 
 ## Voxel.GetHashCode() Method
 

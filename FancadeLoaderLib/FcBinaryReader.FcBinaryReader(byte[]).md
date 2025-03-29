@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[FcBinaryReader](FcBinaryReader.md 'FancadeLoaderLib.FcBinaryReader')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[FcBinaryReader](FcBinaryReader 'FancadeLoaderLib.FcBinaryReader')
 
 ## FcBinaryReader(byte[]) Constructor
 
-Initializes a new instance of the [FcBinaryReader](FcBinaryReader.md 'FancadeLoaderLib.FcBinaryReader') class.
+Initializes a new instance of the [FcBinaryReader](FcBinaryReader 'FancadeLoaderLib.FcBinaryReader') class.
 
 ```csharp
 public FcBinaryReader(byte[] bytes);

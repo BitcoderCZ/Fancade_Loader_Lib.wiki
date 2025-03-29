@@ -1,5 +1,5 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib.Raw](FancadeLoaderLib.Raw.md 'FancadeLoaderLib.Raw').[RawGame](RawGame.md 'FancadeLoaderLib.Raw.RawGame')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib.Raw](FancadeLoaderLib.Raw 'FancadeLoaderLib.Raw').[RawGame](RawGame 'FancadeLoaderLib.Raw.RawGame')
 
 ## RawGame.CurrentNumbStockPrefabs Field
 

@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[Voxel](Voxel.md 'FancadeLoaderLib.Voxel')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[Voxel](Voxel 'FancadeLoaderLib.Voxel')
 
 ## Voxel.operator ==(Voxel, Voxel) Operator
 
-Returns a value that indicates whether the 2 [Voxel](Voxel.md 'FancadeLoaderLib.Voxel')s are equal.
+Returns a value that indicates whether the 2 [Voxel](Voxel 'FancadeLoaderLib.Voxel')s are equal.
 
 ```csharp
 public static bool operator ==(FancadeLoaderLib.Voxel left, FancadeLoaderLib.Voxel right);
@@ -12,15 +12,15 @@ public static bool operator ==(FancadeLoaderLib.Voxel left, FancadeLoaderLib.Vox
 
 <a name='FancadeLoaderLib.Voxel.op_Equality(FancadeLoaderLib.Voxel,FancadeLoaderLib.Voxel).left'></a>
 
-`left` [Voxel](Voxel.md 'FancadeLoaderLib.Voxel')
+`left` [Voxel](Voxel 'FancadeLoaderLib.Voxel')
 
-The first [Voxel](Voxel.md 'FancadeLoaderLib.Voxel') to compare.
+The first [Voxel](Voxel 'FancadeLoaderLib.Voxel') to compare.
 
 <a name='FancadeLoaderLib.Voxel.op_Equality(FancadeLoaderLib.Voxel,FancadeLoaderLib.Voxel).right'></a>
 
-`right` [Voxel](Voxel.md 'FancadeLoaderLib.Voxel')
+`right` [Voxel](Voxel 'FancadeLoaderLib.Voxel')
 
-The second [Voxel](Voxel.md 'FancadeLoaderLib.Voxel') to compare.
+The second [Voxel](Voxel 'FancadeLoaderLib.Voxel') to compare.
 
 #### Returns
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  

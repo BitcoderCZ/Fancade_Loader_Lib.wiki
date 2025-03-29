@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[Game](Game.md 'FancadeLoaderLib.Game')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[Game](Game 'FancadeLoaderLib.Game')
 
 ## Game(string) Constructor
 
-Initializes a new instance of the [Game](Game.md 'FancadeLoaderLib.Game') class.
+Initializes a new instance of the [Game](Game 'FancadeLoaderLib.Game') class.
 
 ```csharp
 public Game(string name);

@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[PrefabList](PrefabList.md 'FancadeLoaderLib.PrefabList')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[PrefabList](PrefabList 'FancadeLoaderLib.PrefabList')
 
 ## PrefabList.Clone(bool) Method
 
-Creates a copy of this [PrefabList](PrefabList.md 'FancadeLoaderLib.PrefabList').
+Creates a copy of this [PrefabList](PrefabList 'FancadeLoaderLib.PrefabList').
 
 ```csharp
 public FancadeLoaderLib.PrefabList Clone(bool deepCopy);
@@ -17,5 +17,5 @@ public FancadeLoaderLib.PrefabList Clone(bool deepCopy);
 If deep copy should be performed.
 
 #### Returns
-[PrefabList](PrefabList.md 'FancadeLoaderLib.PrefabList')  
-A copy of this [PrefabList](PrefabList.md 'FancadeLoaderLib.PrefabList').
+[PrefabList](PrefabList 'FancadeLoaderLib.PrefabList')  
+A copy of this [PrefabList](PrefabList 'FancadeLoaderLib.PrefabList').

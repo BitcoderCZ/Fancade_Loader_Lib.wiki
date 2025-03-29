@@ -1,5 +1,5 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[BlockData](BlockData.md 'FancadeLoaderLib.BlockData')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[BlockData](BlockData 'FancadeLoaderLib.BlockData')
 
 ## BlockData.Move(int3, int3) Method
 
@@ -20,7 +20,7 @@ public void Move(MathUtils.Vectors.int3 move, MathUtils.Vectors.int3 startPos);
 
 `startPos` [MathUtils.Vectors.int3](https://docs.microsoft.com/en-us/dotnet/api/MathUtils.Vectors.int3 'MathUtils.Vectors.int3')
 
-The start pos of the region to move, the end pos is [Size](BlockData.Size.md 'FancadeLoaderLib.BlockData.Size').
+The start pos of the region to move, the end pos is [Size](BlockData.Size 'FancadeLoaderLib.BlockData.Size').
 
 #### Exceptions
 

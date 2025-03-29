@@ -1,5 +1,5 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[FcColorUtils](FcColorUtils.md 'FancadeLoaderLib.FcColorUtils')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[FcColorUtils](FcColorUtils 'FancadeLoaderLib.FcColorUtils')
 
 ## FcColorUtils.DefaultBackgroundColor Field
 
@@ -10,4 +10,4 @@ public const FcColor DefaultBackgroundColor = 26;
 ```
 
 #### Field Value
-[FcColor](FcColor.md 'FancadeLoaderLib.FcColor')
+[FcColor](FcColor 'FancadeLoaderLib.FcColor')

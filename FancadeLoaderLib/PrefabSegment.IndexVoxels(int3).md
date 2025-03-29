@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[PrefabSegment](PrefabSegment.md 'FancadeLoaderLib.PrefabSegment')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[PrefabSegment](PrefabSegment 'FancadeLoaderLib.PrefabSegment')
 
 ## PrefabSegment.IndexVoxels(int3) Method
 
-Converts a 3D index into a 1D index, used to índex into [Voxels](PrefabSegment.Voxels.md 'FancadeLoaderLib.PrefabSegment.Voxels').
+Converts a 3D index into a 1D index, used to índex into [Voxels](PrefabSegment.Voxels 'FancadeLoaderLib.PrefabSegment.Voxels').
 
 ```csharp
 public static int IndexVoxels(MathUtils.Vectors.int3 pos);

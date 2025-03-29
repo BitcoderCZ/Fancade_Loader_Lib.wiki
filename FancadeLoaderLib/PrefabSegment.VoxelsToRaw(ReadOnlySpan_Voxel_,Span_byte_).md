@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[PrefabSegment](PrefabSegment.md 'FancadeLoaderLib.PrefabSegment')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[PrefabSegment](PrefabSegment 'FancadeLoaderLib.PrefabSegment')
 
 ## PrefabSegment.VoxelsToRaw(ReadOnlySpan<Voxel>, Span<byte>) Method
 
-Converts [Voxel](Voxel.md 'FancadeLoaderLib.Voxel')s to raw voxel data.
+Converts [Voxel](Voxel 'FancadeLoaderLib.Voxel')s to raw voxel data.
 
 ```csharp
 public static void VoxelsToRaw(System.ReadOnlySpan<FancadeLoaderLib.Voxel> voxels, System.Span<byte> destination);
@@ -12,9 +12,9 @@ public static void VoxelsToRaw(System.ReadOnlySpan<FancadeLoaderLib.Voxel> voxel
 
 <a name='FancadeLoaderLib.PrefabSegment.VoxelsToRaw(System.ReadOnlySpan_FancadeLoaderLib.Voxel_,System.Span_byte_).voxels'></a>
 
-`voxels` [System.ReadOnlySpan&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.ReadOnlySpan-1 'System.ReadOnlySpan`1')[Voxel](Voxel.md 'FancadeLoaderLib.Voxel')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.ReadOnlySpan-1 'System.ReadOnlySpan`1')
+`voxels` [System.ReadOnlySpan&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.ReadOnlySpan-1 'System.ReadOnlySpan`1')[Voxel](Voxel 'FancadeLoaderLib.Voxel')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.ReadOnlySpan-1 'System.ReadOnlySpan`1')
 
-The [Voxel](Voxel.md 'FancadeLoaderLib.Voxel')s to convert.
+The [Voxel](Voxel 'FancadeLoaderLib.Voxel')s to convert.
 
 <a name='FancadeLoaderLib.PrefabSegment.VoxelsToRaw(System.ReadOnlySpan_FancadeLoaderLib.Voxel_,System.Span_byte_).destination'></a>
 

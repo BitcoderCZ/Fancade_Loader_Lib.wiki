@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[Connection](Connection.md 'FancadeLoaderLib.Connection')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[Connection](Connection 'FancadeLoaderLib.Connection')
 
 ## Connection.Save(FcBinaryWriter) Method
 
-Writes a [Connection](Connection.md 'FancadeLoaderLib.Connection') into a [FcBinaryWriter](FcBinaryWriter.md 'FancadeLoaderLib.FcBinaryWriter').
+Writes a [Connection](Connection 'FancadeLoaderLib.Connection') into a [FcBinaryWriter](FcBinaryWriter 'FancadeLoaderLib.FcBinaryWriter').
 
 ```csharp
 public readonly void Save(FancadeLoaderLib.FcBinaryWriter writer);
@@ -12,6 +12,6 @@ public readonly void Save(FancadeLoaderLib.FcBinaryWriter writer);
 
 <a name='FancadeLoaderLib.Connection.Save(FancadeLoaderLib.FcBinaryWriter).writer'></a>
 
-`writer` [FcBinaryWriter](FcBinaryWriter.md 'FancadeLoaderLib.FcBinaryWriter')
+`writer` [FcBinaryWriter](FcBinaryWriter 'FancadeLoaderLib.FcBinaryWriter')
 
-The [FcBinaryWriter](FcBinaryWriter.md 'FancadeLoaderLib.FcBinaryWriter') to write this instance into.
+The [FcBinaryWriter](FcBinaryWriter 'FancadeLoaderLib.FcBinaryWriter') to write this instance into.

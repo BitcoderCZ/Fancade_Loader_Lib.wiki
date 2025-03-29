@@ -1,5 +1,5 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[Prefab](Prefab.md 'FancadeLoaderLib.Prefab')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[Prefab](Prefab 'FancadeLoaderLib.Prefab')
 
 ## Prefab.Collider Property
 
@@ -10,5 +10,5 @@ public FancadeLoaderLib.PrefabCollider Collider { get; set; }
 ```
 
 #### Property Value
-[PrefabCollider](PrefabCollider.md 'FancadeLoaderLib.PrefabCollider')  
+[PrefabCollider](PrefabCollider 'FancadeLoaderLib.PrefabCollider')  
 The collider of this prefab.

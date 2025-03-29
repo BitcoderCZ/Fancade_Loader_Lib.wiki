@@ -1,5 +1,5 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib.Partial](FancadeLoaderLib.Partial.md 'FancadeLoaderLib.Partial').[PartialPrefab](PartialPrefab.md 'FancadeLoaderLib.Partial.PartialPrefab')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib.Partial](FancadeLoaderLib.Partial 'FancadeLoaderLib.Partial').[PartialPrefab](PartialPrefab 'FancadeLoaderLib.Partial.PartialPrefab')
 
 ## PartialPrefab.Remove(int3) Method
 
@@ -21,4 +21,4 @@ Position of the segment to remove.
 [true](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool 'https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool') if the segment was removed; otherwise, [true](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool 'https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool').
 
 ### Remarks
-[PartialPrefab](PartialPrefab.md 'FancadeLoaderLib.Partial.PartialPrefab') cannot be empty, this method will not succeed if [Count](PartialPrefab.Count.md 'FancadeLoaderLib.Partial.PartialPrefab.Count') is `1`.
+[PartialPrefab](PartialPrefab 'FancadeLoaderLib.Partial.PartialPrefab') cannot be empty, this method will not succeed if [Count](PartialPrefab.Count 'FancadeLoaderLib.Partial.PartialPrefab.Count') is `1`.

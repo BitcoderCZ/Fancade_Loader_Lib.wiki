@@ -1,5 +1,5 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[FcBinaryReader](FcBinaryReader.md 'FancadeLoaderLib.FcBinaryReader')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[FcBinaryReader](FcBinaryReader 'FancadeLoaderLib.FcBinaryReader')
 
 ## FcBinaryReader.ReadSpan(Span<byte>) Method
 
@@ -19,4 +19,4 @@ The span to write into.
 #### Exceptions
 
 [System.IO.EndOfStreamException](https://docs.microsoft.com/en-us/dotnet/api/System.IO.EndOfStreamException 'System.IO.EndOfStreamException')  
-Thrown when [span](FcBinaryReader.ReadSpan(Span_byte_).md#FancadeLoaderLib.FcBinaryReader.ReadSpan(System.Span_byte_).span 'FancadeLoaderLib.FcBinaryReader.ReadSpan(System.Span<byte>).span').Length > [BytesLeft](FcBinaryReader.BytesLeft.md 'FancadeLoaderLib.FcBinaryReader.BytesLeft').
+Thrown when [span](FcBinaryReader.ReadSpan(Span_byte_).md#FancadeLoaderLib.FcBinaryReader.ReadSpan(System.Span_byte_).span 'FancadeLoaderLib.FcBinaryReader.ReadSpan(System.Span<byte>).span').Length > [BytesLeft](FcBinaryReader.BytesLeft 'FancadeLoaderLib.FcBinaryReader.BytesLeft').

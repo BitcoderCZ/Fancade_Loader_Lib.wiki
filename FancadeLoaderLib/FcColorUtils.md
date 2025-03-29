@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib')
 
 ## FcColorUtils Class
 
-Utils for working with [FcColor](FcColor.md 'FancadeLoaderLib.FcColor').
+Utils for working with [FcColor](FcColor 'FancadeLoaderLib.FcColor').
 
 ```csharp
 public static class FcColorUtils
@@ -13,4 +13,4 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 
 | Fields | |
 | :--- | :--- |
-| [DefaultBackgroundColor](FcColorUtils.DefaultBackgroundColor.md 'FancadeLoaderLib.FcColorUtils.DefaultBackgroundColor') | The default prefab background color. |
+| [DefaultBackgroundColor](FcColorUtils.DefaultBackgroundColor 'FancadeLoaderLib.FcColorUtils.DefaultBackgroundColor') | The default prefab background color. |

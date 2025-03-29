@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[PrefabSegment](PrefabSegment.md 'FancadeLoaderLib.PrefabSegment')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[PrefabSegment](PrefabSegment 'FancadeLoaderLib.PrefabSegment')
 
 ## PrefabSegment(ushort, int3) Constructor
 
-Initializes a new instance of the [PrefabSegment](PrefabSegment.md 'FancadeLoaderLib.PrefabSegment') class.
+Initializes a new instance of the [PrefabSegment](PrefabSegment 'FancadeLoaderLib.PrefabSegment') class.
 
 ```csharp
 public PrefabSegment(ushort prefabId, MathUtils.Vectors.int3 posInPrefab);

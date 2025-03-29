@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib.Raw](FancadeLoaderLib.Raw.md 'FancadeLoaderLib.Raw').[RawPrefab](RawPrefab.md 'FancadeLoaderLib.Raw.RawPrefab')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib.Raw](FancadeLoaderLib.Raw 'FancadeLoaderLib.Raw').[RawPrefab](RawPrefab 'FancadeLoaderLib.Raw.RawPrefab')
 
 ## RawPrefab(bool, bool, bool, bool, bool, bool, bool, bool, bool, bool, bool, bool, bool, byte, string, byte, uint, byte, byte, ushort, byte3, byte[], Array3D<ushort>, List<PrefabSetting>, List<Connection>) Constructor
 
-Initializes a new instance of the [RawPrefab](RawPrefab.md 'FancadeLoaderLib.Raw.RawPrefab') class.
+Initializes a new instance of the [RawPrefab](RawPrefab 'FancadeLoaderLib.Raw.RawPrefab') class.
 
 ```csharp
 public RawPrefab(bool hasConnections, bool hasSettings, bool hasBlocks, bool hasVoxels, bool isInGroup, bool hasColliderByte, bool unEditable, bool unEditable2, bool nonDefaultBackgroundColor, bool hasData2, bool hasData1, bool nonDefaultName, bool hasTypeByte, byte typeByte, string name, byte data1, uint data2, byte backgroundColor, byte colliderByte, ushort groupId, MathUtils.Vectors.byte3 posInGroup, byte[]? voxels, FancadeLoaderLib.Array3D<ushort>? blocks, System.Collections.Generic.List<FancadeLoaderLib.PrefabSetting>? settings, System.Collections.Generic.List<FancadeLoaderLib.Connection>? connections);
@@ -56,7 +56,7 @@ public RawPrefab(bool hasConnections, bool hasSettings, bool hasBlocks, bool has
 
 `unEditable2` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
 
-[true](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool 'https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool') if the prefab is not editable, the editability of a prefab is determined with [UnEditable](RawPrefab.UnEditable.md 'FancadeLoaderLib.Raw.RawPrefab.UnEditable') || [UnEditable2](RawPrefab.UnEditable2.md 'FancadeLoaderLib.Raw.RawPrefab.UnEditable2'), possibly true for stock prefabs; otherwise, [false](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool 'https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool').
+[true](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool 'https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool') if the prefab is not editable, the editability of a prefab is determined with [UnEditable](RawPrefab.UnEditable 'FancadeLoaderLib.Raw.RawPrefab.UnEditable') || [UnEditable2](RawPrefab.UnEditable2 'FancadeLoaderLib.Raw.RawPrefab.UnEditable2'), possibly true for stock prefabs; otherwise, [false](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool 'https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool').
 
 <a name='FancadeLoaderLib.Raw.RawPrefab.RawPrefab(bool,bool,bool,bool,bool,bool,bool,bool,bool,bool,bool,bool,bool,byte,string,byte,uint,byte,byte,ushort,MathUtils.Vectors.byte3,byte[],FancadeLoaderLib.Array3D_ushort_,System.Collections.Generic.List_FancadeLoaderLib.PrefabSetting_,System.Collections.Generic.List_FancadeLoaderLib.Connection_).nonDefaultBackgroundColor'></a>
 
@@ -92,7 +92,7 @@ Always [true](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/
 
 `typeByte` [System.Byte](https://docs.microsoft.com/en-us/dotnet/api/System.Byte 'System.Byte')
 
-The type of this prefab, see [PrefabType](PrefabType.md 'FancadeLoaderLib.PrefabType').
+The type of this prefab, see [PrefabType](PrefabType 'FancadeLoaderLib.PrefabType').
 
 <a name='FancadeLoaderLib.Raw.RawPrefab.RawPrefab(bool,bool,bool,bool,bool,bool,bool,bool,bool,bool,bool,bool,bool,byte,string,byte,uint,byte,byte,ushort,MathUtils.Vectors.byte3,byte[],FancadeLoaderLib.Array3D_ushort_,System.Collections.Generic.List_FancadeLoaderLib.PrefabSetting_,System.Collections.Generic.List_FancadeLoaderLib.Connection_).name'></a>
 
@@ -122,7 +122,7 @@ The background color of this prefab.
 
 `colliderByte` [System.Byte](https://docs.microsoft.com/en-us/dotnet/api/System.Byte 'System.Byte')
 
-The collider of this prefab, see [PrefabCollider](PrefabCollider.md 'FancadeLoaderLib.PrefabCollider').
+The collider of this prefab, see [PrefabCollider](PrefabCollider 'FancadeLoaderLib.PrefabCollider').
 
 <a name='FancadeLoaderLib.Raw.RawPrefab.RawPrefab(bool,bool,bool,bool,bool,bool,bool,bool,bool,bool,bool,bool,bool,byte,string,byte,uint,byte,byte,ushort,MathUtils.Vectors.byte3,byte[],FancadeLoaderLib.Array3D_ushort_,System.Collections.Generic.List_FancadeLoaderLib.PrefabSetting_,System.Collections.Generic.List_FancadeLoaderLib.Connection_).groupId'></a>
 
@@ -144,18 +144,18 @@ Voxels/model of this prefab, must be 8*8*8*6 (3072) long.
 
 <a name='FancadeLoaderLib.Raw.RawPrefab.RawPrefab(bool,bool,bool,bool,bool,bool,bool,bool,bool,bool,bool,bool,bool,byte,string,byte,uint,byte,byte,ushort,MathUtils.Vectors.byte3,byte[],FancadeLoaderLib.Array3D_ushort_,System.Collections.Generic.List_FancadeLoaderLib.PrefabSetting_,System.Collections.Generic.List_FancadeLoaderLib.Connection_).blocks'></a>
 
-`blocks` [FancadeLoaderLib.Array3D&lt;](Array3D_T_.md 'FancadeLoaderLib.Array3D<T>')[System.UInt16](https://docs.microsoft.com/en-us/dotnet/api/System.UInt16 'System.UInt16')[&gt;](Array3D_T_.md 'FancadeLoaderLib.Array3D<T>')
+`blocks` [FancadeLoaderLib.Array3D&lt;](Array3D_T_ 'FancadeLoaderLib.Array3D<T>')[System.UInt16](https://docs.microsoft.com/en-us/dotnet/api/System.UInt16 'System.UInt16')[&gt;](Array3D_T_ 'FancadeLoaderLib.Array3D<T>')
 
 Ids of the blocks inside this prefab.
 
 <a name='FancadeLoaderLib.Raw.RawPrefab.RawPrefab(bool,bool,bool,bool,bool,bool,bool,bool,bool,bool,bool,bool,bool,byte,string,byte,uint,byte,byte,ushort,MathUtils.Vectors.byte3,byte[],FancadeLoaderLib.Array3D_ushort_,System.Collections.Generic.List_FancadeLoaderLib.PrefabSetting_,System.Collections.Generic.List_FancadeLoaderLib.Connection_).settings'></a>
 
-`settings` [System.Collections.Generic.List&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')[PrefabSetting](PrefabSetting.md 'FancadeLoaderLib.PrefabSetting')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')
+`settings` [System.Collections.Generic.List&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')[PrefabSetting](PrefabSetting 'FancadeLoaderLib.PrefabSetting')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')
 
 Settings of the blocks inside this prefab.
 
 <a name='FancadeLoaderLib.Raw.RawPrefab.RawPrefab(bool,bool,bool,bool,bool,bool,bool,bool,bool,bool,bool,bool,bool,byte,string,byte,uint,byte,byte,ushort,MathUtils.Vectors.byte3,byte[],FancadeLoaderLib.Array3D_ushort_,System.Collections.Generic.List_FancadeLoaderLib.PrefabSetting_,System.Collections.Generic.List_FancadeLoaderLib.Connection_).connections'></a>
 
-`connections` [System.Collections.Generic.List&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')[Connection](Connection.md 'FancadeLoaderLib.Connection')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')
+`connections` [System.Collections.Generic.List&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')[Connection](Connection 'FancadeLoaderLib.Connection')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')
 
 Connections between blocks inside this prefab, block-block and block-outside of this prefab.

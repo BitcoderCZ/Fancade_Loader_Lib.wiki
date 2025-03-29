@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[PrefabList](PrefabList.md 'FancadeLoaderLib.PrefabList')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[PrefabList](PrefabList 'FancadeLoaderLib.PrefabList')
 
 ## PrefabList.RemovePrefab(ushort, BlockInstancesCache) Method
 
-Removed a prefab with the specified id from the [PrefabList](PrefabList.md 'FancadeLoaderLib.PrefabList').
+Removed a prefab with the specified id from the [PrefabList](PrefabList 'FancadeLoaderLib.PrefabList').
 
 ```csharp
 public bool RemovePrefab(ushort id, FancadeLoaderLib.BlockInstancesCache? cache=null);
@@ -18,9 +18,9 @@ Id of the prefab to remove.
 
 <a name='FancadeLoaderLib.PrefabList.RemovePrefab(ushort,FancadeLoaderLib.BlockInstancesCache).cache'></a>
 
-`cache` [BlockInstancesCache](BlockInstancesCache.md 'FancadeLoaderLib.BlockInstancesCache')
+`cache` [BlockInstancesCache](BlockInstancesCache 'FancadeLoaderLib.BlockInstancesCache')
 
-Cache of the instances of the prefab, must be created from this [PrefabList](PrefabList.md 'FancadeLoaderLib.PrefabList') and must represent the current state of the prefabs.
+Cache of the instances of the prefab, must be created from this [PrefabList](PrefabList 'FancadeLoaderLib.PrefabList') and must represent the current state of the prefabs.
 
 #### Returns
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  

@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[Connection](Connection.md 'FancadeLoaderLib.Connection')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[Connection](Connection 'FancadeLoaderLib.Connection')
 
 ## Connection.FromVoxel Field
 
-Postition of the voxel that this connection connects from, from [From](Connection.From.md 'FancadeLoaderLib.Connection.From').
+Postition of the voxel that this connection connects from, from [From](Connection.From 'FancadeLoaderLib.Connection.From').
 
 ```csharp
 public ushort3 FromVoxel;

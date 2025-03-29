@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[PrefabSetting](PrefabSetting.md 'FancadeLoaderLib.PrefabSetting')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[PrefabSetting](PrefabSetting 'FancadeLoaderLib.PrefabSetting')
 
 ## PrefabSetting.IsValueValid(object, SettingType) Method
 
-Gets if a value is valid for a [SettingType](SettingType.md 'FancadeLoaderLib.SettingType').
+Gets if a value is valid for a [SettingType](SettingType 'FancadeLoaderLib.SettingType').
 
 ```csharp
 public static bool IsValueValid(object value, FancadeLoaderLib.SettingType type);
@@ -18,7 +18,7 @@ The value to test.
 
 <a name='FancadeLoaderLib.PrefabSetting.IsValueValid(object,FancadeLoaderLib.SettingType).type'></a>
 
-`type` [SettingType](SettingType.md 'FancadeLoaderLib.SettingType')
+`type` [SettingType](SettingType 'FancadeLoaderLib.SettingType')
 
 The type to test [value](PrefabSetting.IsValueValid(object,SettingType).md#FancadeLoaderLib.PrefabSetting.IsValueValid(object,FancadeLoaderLib.SettingType).value 'FancadeLoaderLib.PrefabSetting.IsValueValid(object, FancadeLoaderLib.SettingType).value') for.
 

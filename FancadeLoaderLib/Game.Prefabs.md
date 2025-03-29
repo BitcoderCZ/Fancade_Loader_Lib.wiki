@@ -1,5 +1,5 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[Game](Game.md 'FancadeLoaderLib.Game')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[Game](Game 'FancadeLoaderLib.Game')
 
 ## Game.Prefabs Field
 
@@ -10,4 +10,4 @@ public readonly PrefabList Prefabs;
 ```
 
 #### Field Value
-[PrefabList](PrefabList.md 'FancadeLoaderLib.PrefabList')
+[PrefabList](PrefabList 'FancadeLoaderLib.PrefabList')

@@ -1,5 +1,5 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[Prefab](Prefab.md 'FancadeLoaderLib.Prefab')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[Prefab](Prefab 'FancadeLoaderLib.Prefab')
 
 ## Prefab.Add(PrefabSegment) Method
 
@@ -12,6 +12,6 @@ public void Add(FancadeLoaderLib.PrefabSegment value);
 
 <a name='FancadeLoaderLib.Prefab.Add(FancadeLoaderLib.PrefabSegment).value'></a>
 
-`value` [PrefabSegment](PrefabSegment.md 'FancadeLoaderLib.PrefabSegment')
+`value` [PrefabSegment](PrefabSegment 'FancadeLoaderLib.PrefabSegment')
 
 The segment to add.

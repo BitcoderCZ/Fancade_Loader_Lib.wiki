@@ -1,5 +1,5 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[Game](Game.md 'FancadeLoaderLib.Game')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[Game](Game 'FancadeLoaderLib.Game')
 
 ## Game.Save(FcBinaryWriter) Method
 
@@ -12,6 +12,6 @@ public void Save(FancadeLoaderLib.FcBinaryWriter writer);
 
 <a name='FancadeLoaderLib.Game.Save(FancadeLoaderLib.FcBinaryWriter).writer'></a>
 
-`writer` [FcBinaryWriter](FcBinaryWriter.md 'FancadeLoaderLib.FcBinaryWriter')
+`writer` [FcBinaryWriter](FcBinaryWriter 'FancadeLoaderLib.FcBinaryWriter')
 
 The writer to save to.

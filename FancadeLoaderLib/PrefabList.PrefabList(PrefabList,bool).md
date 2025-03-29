@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[PrefabList](PrefabList.md 'FancadeLoaderLib.PrefabList')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[PrefabList](PrefabList 'FancadeLoaderLib.PrefabList')
 
 ## PrefabList(PrefabList, bool) Constructor
 
-Initializes a new instance of the [PrefabList](PrefabList.md 'FancadeLoaderLib.PrefabList') class.
+Initializes a new instance of the [PrefabList](PrefabList 'FancadeLoaderLib.PrefabList') class.
 
 ```csharp
 public PrefabList(FancadeLoaderLib.PrefabList other, bool deepCopy);
@@ -12,9 +12,9 @@ public PrefabList(FancadeLoaderLib.PrefabList other, bool deepCopy);
 
 <a name='FancadeLoaderLib.PrefabList.PrefabList(FancadeLoaderLib.PrefabList,bool).other'></a>
 
-`other` [PrefabList](PrefabList.md 'FancadeLoaderLib.PrefabList')
+`other` [PrefabList](PrefabList 'FancadeLoaderLib.PrefabList')
 
-A [PrefabList](PrefabList.md 'FancadeLoaderLib.PrefabList') to copy values from.
+A [PrefabList](PrefabList 'FancadeLoaderLib.PrefabList') to copy values from.
 
 <a name='FancadeLoaderLib.PrefabList.PrefabList(FancadeLoaderLib.PrefabList,bool).deepCopy'></a>
 

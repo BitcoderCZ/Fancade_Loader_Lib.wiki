@@ -1,5 +1,5 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[Rotation](Rotation.md 'FancadeLoaderLib.Rotation')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[Rotation](Rotation 'FancadeLoaderLib.Rotation')
 
 ## Rotation.Value Field
 

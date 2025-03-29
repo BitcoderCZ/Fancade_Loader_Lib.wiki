@@ -1,5 +1,5 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[Game](Game.md 'FancadeLoaderLib.Game')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[Game](Game 'FancadeLoaderLib.Game')
 
 ## Game.Load(FcBinaryReader) Method
 
@@ -12,10 +12,10 @@ public static FancadeLoaderLib.Game Load(FancadeLoaderLib.FcBinaryReader reader)
 
 <a name='FancadeLoaderLib.Game.Load(FancadeLoaderLib.FcBinaryReader).reader'></a>
 
-`reader` [FcBinaryReader](FcBinaryReader.md 'FancadeLoaderLib.FcBinaryReader')
+`reader` [FcBinaryReader](FcBinaryReader 'FancadeLoaderLib.FcBinaryReader')
 
 The reader to load from.
 
 #### Returns
-[Game](Game.md 'FancadeLoaderLib.Game')  
+[Game](Game 'FancadeLoaderLib.Game')  
 The loaded game.

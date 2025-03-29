@@ -1,5 +1,5 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[Zlib](Zlib.md 'FancadeLoaderLib.Zlib')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[Zlib](Zlib 'FancadeLoaderLib.Zlib')
 
 ## Zlib.Compress(Stream, Stream) Method
 

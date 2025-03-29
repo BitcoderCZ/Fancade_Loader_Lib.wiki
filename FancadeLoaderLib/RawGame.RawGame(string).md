@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib.Raw](FancadeLoaderLib.Raw.md 'FancadeLoaderLib.Raw').[RawGame](RawGame.md 'FancadeLoaderLib.Raw.RawGame')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib.Raw](FancadeLoaderLib.Raw 'FancadeLoaderLib.Raw').[RawGame](RawGame 'FancadeLoaderLib.Raw.RawGame')
 
 ## RawGame(string) Constructor
 
-Initializes a new instance of the [RawGame](RawGame.md 'FancadeLoaderLib.Raw.RawGame') class.
+Initializes a new instance of the [RawGame](RawGame 'FancadeLoaderLib.Raw.RawGame') class.
 
 ```csharp
 public RawGame(string name);

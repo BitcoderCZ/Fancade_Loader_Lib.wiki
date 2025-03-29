@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[BlockData](BlockData.md 'FancadeLoaderLib.BlockData')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[BlockData](BlockData 'FancadeLoaderLib.BlockData')
 
 ## BlockData(int3) Constructor
 
-Initializes a new instance of the [BlockData](BlockData.md 'FancadeLoaderLib.BlockData') class.
+Initializes a new instance of the [BlockData](BlockData 'FancadeLoaderLib.BlockData') class.
 
 ```csharp
 public BlockData(MathUtils.Vectors.int3 capacity);

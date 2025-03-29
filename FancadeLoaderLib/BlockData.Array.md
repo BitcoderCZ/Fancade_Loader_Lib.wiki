@@ -1,5 +1,5 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[BlockData](BlockData.md 'FancadeLoaderLib.BlockData')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[BlockData](BlockData 'FancadeLoaderLib.BlockData')
 
 ## BlockData.Array Field
 
@@ -10,4 +10,4 @@ public readonly Array3D<ushort> Array;
 ```
 
 #### Field Value
-[FancadeLoaderLib.Array3D&lt;](Array3D_T_.md 'FancadeLoaderLib.Array3D<T>')[System.UInt16](https://docs.microsoft.com/en-us/dotnet/api/System.UInt16 'System.UInt16')[&gt;](Array3D_T_.md 'FancadeLoaderLib.Array3D<T>')
+[FancadeLoaderLib.Array3D&lt;](Array3D_T_ 'FancadeLoaderLib.Array3D<T>')[System.UInt16](https://docs.microsoft.com/en-us/dotnet/api/System.UInt16 'System.UInt16')[&gt;](Array3D_T_ 'FancadeLoaderLib.Array3D<T>')

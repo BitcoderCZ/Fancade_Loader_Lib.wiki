@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib.Raw](FancadeLoaderLib.Raw.md 'FancadeLoaderLib.Raw').[RawGame](RawGame.md 'FancadeLoaderLib.Raw.RawGame')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib.Raw](FancadeLoaderLib.Raw 'FancadeLoaderLib.Raw').[RawGame](RawGame 'FancadeLoaderLib.Raw.RawGame')
 
 ## RawGame.Save(FcBinaryWriter) Method
 
-Writes a [RawPrefab](RawPrefab.md 'FancadeLoaderLib.Raw.RawPrefab') into a [FcBinaryWriter](FcBinaryWriter.md 'FancadeLoaderLib.FcBinaryWriter').
+Writes a [RawPrefab](RawPrefab 'FancadeLoaderLib.Raw.RawPrefab') into a [FcBinaryWriter](FcBinaryWriter 'FancadeLoaderLib.FcBinaryWriter').
 
 ```csharp
 public void Save(FancadeLoaderLib.FcBinaryWriter writer);
@@ -12,6 +12,6 @@ public void Save(FancadeLoaderLib.FcBinaryWriter writer);
 
 <a name='FancadeLoaderLib.Raw.RawGame.Save(FancadeLoaderLib.FcBinaryWriter).writer'></a>
 
-`writer` [FcBinaryWriter](FcBinaryWriter.md 'FancadeLoaderLib.FcBinaryWriter')
+`writer` [FcBinaryWriter](FcBinaryWriter 'FancadeLoaderLib.FcBinaryWriter')
 
-The [FcBinaryWriter](FcBinaryWriter.md 'FancadeLoaderLib.FcBinaryWriter') to write this instance into.
+The [FcBinaryWriter](FcBinaryWriter 'FancadeLoaderLib.FcBinaryWriter') to write this instance into.

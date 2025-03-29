@@ -1,5 +1,5 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib')
 
 ## FcBinaryWriter Class
 
@@ -16,25 +16,25 @@ Implements [System.IDisposable](https://docs.microsoft.com/en-us/dotnet/api/Syst
 
 | Constructors | |
 | :--- | :--- |
-| [FcBinaryWriter(byte[])](FcBinaryWriter.FcBinaryWriter(byte[]).md 'FancadeLoaderLib.FcBinaryWriter.FcBinaryWriter(byte[])') | Initializes a new instance of the [FcBinaryWriter](FcBinaryWriter.md 'FancadeLoaderLib.FcBinaryWriter') class. |
-| [FcBinaryWriter(string)](FcBinaryWriter.FcBinaryWriter(string).md 'FancadeLoaderLib.FcBinaryWriter.FcBinaryWriter(string)') | Initializes a new instance of the [FcBinaryWriter](FcBinaryWriter.md 'FancadeLoaderLib.FcBinaryWriter') class. |
-| [FcBinaryWriter(Stream)](FcBinaryWriter.FcBinaryWriter(Stream).md 'FancadeLoaderLib.FcBinaryWriter.FcBinaryWriter(System.IO.Stream)') | Initializes a new instance of the [FcBinaryWriter](FcBinaryWriter.md 'FancadeLoaderLib.FcBinaryWriter') class. |
-| [FcBinaryWriter(Stream, bool)](FcBinaryWriter.FcBinaryWriter(Stream,bool).md 'FancadeLoaderLib.FcBinaryWriter.FcBinaryWriter(System.IO.Stream, bool)') | Initializes a new instance of the [FcBinaryWriter](FcBinaryWriter.md 'FancadeLoaderLib.FcBinaryWriter') class. |
+| [FcBinaryWriter(byte[])](FcBinaryWriter.FcBinaryWriter(byte[]).md 'FancadeLoaderLib.FcBinaryWriter.FcBinaryWriter(byte[])') | Initializes a new instance of the [FcBinaryWriter](FcBinaryWriter 'FancadeLoaderLib.FcBinaryWriter') class. |
+| [FcBinaryWriter(string)](FcBinaryWriter.FcBinaryWriter(string).md 'FancadeLoaderLib.FcBinaryWriter.FcBinaryWriter(string)') | Initializes a new instance of the [FcBinaryWriter](FcBinaryWriter 'FancadeLoaderLib.FcBinaryWriter') class. |
+| [FcBinaryWriter(Stream)](FcBinaryWriter.FcBinaryWriter(Stream).md 'FancadeLoaderLib.FcBinaryWriter.FcBinaryWriter(System.IO.Stream)') | Initializes a new instance of the [FcBinaryWriter](FcBinaryWriter 'FancadeLoaderLib.FcBinaryWriter') class. |
+| [FcBinaryWriter(Stream, bool)](FcBinaryWriter.FcBinaryWriter(Stream,bool).md 'FancadeLoaderLib.FcBinaryWriter.FcBinaryWriter(System.IO.Stream, bool)') | Initializes a new instance of the [FcBinaryWriter](FcBinaryWriter 'FancadeLoaderLib.FcBinaryWriter') class. |
 
 | Fields | |
 | :--- | :--- |
-| [Stream](FcBinaryWriter.Stream.md 'FancadeLoaderLib.FcBinaryWriter.Stream') | The underlying stream. |
+| [Stream](FcBinaryWriter.Stream 'FancadeLoaderLib.FcBinaryWriter.Stream') | The underlying stream. |
 
 | Properties | |
 | :--- | :--- |
-| [Length](FcBinaryWriter.Length.md 'FancadeLoaderLib.FcBinaryWriter.Length') | Gets the length of [Stream](FcBinaryWriter.Stream.md 'FancadeLoaderLib.FcBinaryWriter.Stream'). |
-| [Position](FcBinaryWriter.Position.md 'FancadeLoaderLib.FcBinaryWriter.Position') | Gets or sets the current position in [Stream](FcBinaryWriter.Stream.md 'FancadeLoaderLib.FcBinaryWriter.Stream'). |
+| [Length](FcBinaryWriter.Length 'FancadeLoaderLib.FcBinaryWriter.Length') | Gets the length of [Stream](FcBinaryWriter.Stream 'FancadeLoaderLib.FcBinaryWriter.Stream'). |
+| [Position](FcBinaryWriter.Position 'FancadeLoaderLib.FcBinaryWriter.Position') | Gets or sets the current position in [Stream](FcBinaryWriter.Stream 'FancadeLoaderLib.FcBinaryWriter.Stream'). |
 
 | Methods | |
 | :--- | :--- |
-| [Dispose()](FcBinaryWriter.Dispose().md 'FancadeLoaderLib.FcBinaryWriter.Dispose()') | Releases all the resources used by the [FcBinaryWriter](FcBinaryWriter.md 'FancadeLoaderLib.FcBinaryWriter'). |
+| [Dispose()](FcBinaryWriter.Dispose().md 'FancadeLoaderLib.FcBinaryWriter.Dispose()') | Releases all the resources used by the [FcBinaryWriter](FcBinaryWriter 'FancadeLoaderLib.FcBinaryWriter'). |
 | [Flush()](FcBinaryWriter.Flush().md 'FancadeLoaderLib.FcBinaryWriter.Flush()') | Flushes the underlying stream. |
-| [Reset()](FcBinaryWriter.Reset().md 'FancadeLoaderLib.FcBinaryWriter.Reset()') | Resets [Position](FcBinaryWriter.Position.md 'FancadeLoaderLib.FcBinaryWriter.Position') to 0. |
+| [Reset()](FcBinaryWriter.Reset().md 'FancadeLoaderLib.FcBinaryWriter.Reset()') | Resets [Position](FcBinaryWriter.Position 'FancadeLoaderLib.FcBinaryWriter.Position') to 0. |
 | [WriteByte3(byte3)](FcBinaryWriter.WriteByte3(byte3).md 'FancadeLoaderLib.FcBinaryWriter.WriteByte3(MathUtils.Vectors.byte3)') | Writes a byte3 to the underlying stream. |
 | [WriteBytes(byte[])](FcBinaryWriter.WriteBytes(byte[]).md 'FancadeLoaderLib.FcBinaryWriter.WriteBytes(byte[])') | Writes a byte array to the underlying stream. |
 | [WriteBytes(byte[], int, int)](FcBinaryWriter.WriteBytes(byte[],int,int).md 'FancadeLoaderLib.FcBinaryWriter.WriteBytes(byte[], int, int)') | Writes a byte array to the underlying stream. |

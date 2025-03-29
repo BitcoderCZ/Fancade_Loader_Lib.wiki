@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[PrefabSetting](PrefabSetting.md 'FancadeLoaderLib.PrefabSetting')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[PrefabSetting](PrefabSetting 'FancadeLoaderLib.PrefabSetting')
 
 ## PrefabSetting(byte, SettingType, ushort3, object) Constructor
 
-Initializes a new instance of the [PrefabSetting](PrefabSetting.md 'FancadeLoaderLib.PrefabSetting') struct.
+Initializes a new instance of the [PrefabSetting](PrefabSetting 'FancadeLoaderLib.PrefabSetting') struct.
 
 ```csharp
 public PrefabSetting(byte index, FancadeLoaderLib.SettingType type, MathUtils.Vectors.ushort3 pos, object value);
@@ -18,7 +18,7 @@ The index of this setting.
 
 <a name='FancadeLoaderLib.PrefabSetting.PrefabSetting(byte,FancadeLoaderLib.SettingType,MathUtils.Vectors.ushort3,object).type'></a>
 
-`type` [SettingType](SettingType.md 'FancadeLoaderLib.SettingType')
+`type` [SettingType](SettingType 'FancadeLoaderLib.SettingType')
 
 Type of this setting.
 

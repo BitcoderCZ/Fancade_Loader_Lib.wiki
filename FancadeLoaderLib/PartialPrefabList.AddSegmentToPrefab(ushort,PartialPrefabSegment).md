@@ -1,5 +1,5 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib.Partial](FancadeLoaderLib.Partial.md 'FancadeLoaderLib.Partial').[PartialPrefabList](PartialPrefabList.md 'FancadeLoaderLib.Partial.PartialPrefabList')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib.Partial](FancadeLoaderLib.Partial 'FancadeLoaderLib.Partial').[PartialPrefabList](PartialPrefabList 'FancadeLoaderLib.Partial.PartialPrefabList')
 
 ## PartialPrefabList.AddSegmentToPrefab(ushort, PartialPrefabSegment) Method
 
@@ -18,6 +18,6 @@ Id of the prefab.
 
 <a name='FancadeLoaderLib.Partial.PartialPrefabList.AddSegmentToPrefab(ushort,FancadeLoaderLib.Partial.PartialPrefabSegment).value'></a>
 
-`value` [PartialPrefabSegment](PartialPrefabSegment.md 'FancadeLoaderLib.Partial.PartialPrefabSegment')
+`value` [PartialPrefabSegment](PartialPrefabSegment 'FancadeLoaderLib.Partial.PartialPrefabSegment')
 
 The segment to add to the prefab.

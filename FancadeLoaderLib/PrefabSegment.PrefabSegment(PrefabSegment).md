@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[PrefabSegment](PrefabSegment.md 'FancadeLoaderLib.PrefabSegment')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[PrefabSegment](PrefabSegment 'FancadeLoaderLib.PrefabSegment')
 
 ## PrefabSegment(PrefabSegment) Constructor
 
-Initializes a new instance of the [PrefabSegment](PrefabSegment.md 'FancadeLoaderLib.PrefabSegment') class.
+Initializes a new instance of the [PrefabSegment](PrefabSegment 'FancadeLoaderLib.PrefabSegment') class.
 
 ```csharp
 public PrefabSegment(FancadeLoaderLib.PrefabSegment other);
@@ -12,6 +12,6 @@ public PrefabSegment(FancadeLoaderLib.PrefabSegment other);
 
 <a name='FancadeLoaderLib.PrefabSegment.PrefabSegment(FancadeLoaderLib.PrefabSegment).other'></a>
 
-`other` [PrefabSegment](PrefabSegment.md 'FancadeLoaderLib.PrefabSegment')
+`other` [PrefabSegment](PrefabSegment 'FancadeLoaderLib.PrefabSegment')
 
 The segment to copy.

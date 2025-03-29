@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[Game](Game.md 'FancadeLoaderLib.Game')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[Game](Game 'FancadeLoaderLib.Game')
 
 ## Game(string, string, string, PrefabList) Constructor
 
-Initializes a new instance of the [Game](Game.md 'FancadeLoaderLib.Game') class.
+Initializes a new instance of the [Game](Game 'FancadeLoaderLib.Game') class.
 
 ```csharp
 public Game(string name, string author, string description, FancadeLoaderLib.PrefabList prefabs);
@@ -30,6 +30,6 @@ The description of this game.
 
 <a name='FancadeLoaderLib.Game.Game(string,string,string,FancadeLoaderLib.PrefabList).prefabs'></a>
 
-`prefabs` [PrefabList](PrefabList.md 'FancadeLoaderLib.PrefabList')
+`prefabs` [PrefabList](PrefabList 'FancadeLoaderLib.PrefabList')
 
 The prefabs of this game.

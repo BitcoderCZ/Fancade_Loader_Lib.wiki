@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[PrefabList](PrefabList.md 'FancadeLoaderLib.PrefabList')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[PrefabList](PrefabList 'FancadeLoaderLib.PrefabList')
 
 ## PrefabList.Clear() Method
 
-Removes all prefabs and segments from the [PrefabList](PrefabList.md 'FancadeLoaderLib.PrefabList').
+Removes all prefabs and segments from the [PrefabList](PrefabList 'FancadeLoaderLib.PrefabList').
 
 ```csharp
 public void Clear();

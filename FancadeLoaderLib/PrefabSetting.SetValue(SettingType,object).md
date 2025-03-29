@@ -1,5 +1,5 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[PrefabSetting](PrefabSetting.md 'FancadeLoaderLib.PrefabSetting')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[PrefabSetting](PrefabSetting 'FancadeLoaderLib.PrefabSetting')
 
 ## PrefabSetting.SetValue(SettingType, object) Method
 
@@ -12,7 +12,7 @@ public void SetValue(FancadeLoaderLib.SettingType type, object value);
 
 <a name='FancadeLoaderLib.PrefabSetting.SetValue(FancadeLoaderLib.SettingType,object).type'></a>
 
-`type` [SettingType](SettingType.md 'FancadeLoaderLib.SettingType')
+`type` [SettingType](SettingType 'FancadeLoaderLib.SettingType')
 
 The new type of this setting.
 

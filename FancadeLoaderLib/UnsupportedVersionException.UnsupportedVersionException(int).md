@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib.Exceptions](FancadeLoaderLib.Exceptions.md 'FancadeLoaderLib.Exceptions').[UnsupportedVersionException](UnsupportedVersionException.md 'FancadeLoaderLib.Exceptions.UnsupportedVersionException')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib.Exceptions](FancadeLoaderLib.Exceptions 'FancadeLoaderLib.Exceptions').[UnsupportedVersionException](UnsupportedVersionException 'FancadeLoaderLib.Exceptions.UnsupportedVersionException')
 
 ## UnsupportedVersionException(int) Constructor
 
-Initializes a new instance of the [UnsupportedVersionException](UnsupportedVersionException.md 'FancadeLoaderLib.Exceptions.UnsupportedVersionException') class.
+Initializes a new instance of the [UnsupportedVersionException](UnsupportedVersionException 'FancadeLoaderLib.Exceptions.UnsupportedVersionException') class.
 
 ```csharp
 public UnsupportedVersionException(int version);

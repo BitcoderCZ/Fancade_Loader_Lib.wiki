@@ -1,5 +1,5 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib')
 
 ## Array3D<T> Class
 
@@ -24,19 +24,19 @@ Implements [System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.c
 
 | Constructors | |
 | :--- | :--- |
-| [Array3D(Array3D&lt;T&gt;)](Array3D_T_.Array3D(Array3D_T_).md 'FancadeLoaderLib.Array3D<T>.Array3D(FancadeLoaderLib.Array3D<T>)') | Initializes a new instance of the [Array3D&lt;T&gt;](Array3D_T_.md 'FancadeLoaderLib.Array3D<T>') class. |
-| [Array3D(int3)](Array3D_T_.Array3D(int3).md 'FancadeLoaderLib.Array3D<T>.Array3D(MathUtils.Vectors.int3)') | Initializes a new instance of the [Array3D&lt;T&gt;](Array3D_T_.md 'FancadeLoaderLib.Array3D<T>') class. |
-| [Array3D(IEnumerable&lt;T&gt;, int3)](Array3D_T_.Array3D(IEnumerable_T_,int3).md 'FancadeLoaderLib.Array3D<T>.Array3D(System.Collections.Generic.IEnumerable<T>, MathUtils.Vectors.int3)') | Initializes a new instance of the [Array3D&lt;T&gt;](Array3D_T_.md 'FancadeLoaderLib.Array3D<T>') class. |
-| [Array3D(T[], int3)](Array3D_T_.Array3D(T[],int3).md 'FancadeLoaderLib.Array3D<T>.Array3D(T[], MathUtils.Vectors.int3)') | Initializes a new instance of the [Array3D&lt;T&gt;](Array3D_T_.md 'FancadeLoaderLib.Array3D<T>') class. |
+| [Array3D(Array3D&lt;T&gt;)](Array3D_T_.Array3D(Array3D_T_).md 'FancadeLoaderLib.Array3D<T>.Array3D(FancadeLoaderLib.Array3D<T>)') | Initializes a new instance of the [Array3D&lt;T&gt;](Array3D_T_ 'FancadeLoaderLib.Array3D<T>') class. |
+| [Array3D(int3)](Array3D_T_.Array3D(int3).md 'FancadeLoaderLib.Array3D<T>.Array3D(MathUtils.Vectors.int3)') | Initializes a new instance of the [Array3D&lt;T&gt;](Array3D_T_ 'FancadeLoaderLib.Array3D<T>') class. |
+| [Array3D(IEnumerable&lt;T&gt;, int3)](Array3D_T_.Array3D(IEnumerable_T_,int3).md 'FancadeLoaderLib.Array3D<T>.Array3D(System.Collections.Generic.IEnumerable<T>, MathUtils.Vectors.int3)') | Initializes a new instance of the [Array3D&lt;T&gt;](Array3D_T_ 'FancadeLoaderLib.Array3D<T>') class. |
+| [Array3D(T[], int3)](Array3D_T_.Array3D(T[],int3).md 'FancadeLoaderLib.Array3D<T>.Array3D(T[], MathUtils.Vectors.int3)') | Initializes a new instance of the [Array3D&lt;T&gt;](Array3D_T_ 'FancadeLoaderLib.Array3D<T>') class. |
 
 | Properties | |
 | :--- | :--- |
-| [Array](Array3D_T_.Array.md 'FancadeLoaderLib.Array3D<T>.Array') | Gets the underlying array. |
-| [Length](Array3D_T_.Length.md 'FancadeLoaderLib.Array3D<T>.Length') | Gets the total length of this array. |
-| [Size](Array3D_T_.Size.md 'FancadeLoaderLib.Array3D<T>.Size') | Gets the size of this array. |
-| [this[int, int, int]](Array3D_T_.this[int,int,int].md 'FancadeLoaderLib.Array3D<T>.this[int, int, int]') | Gets or sets the item at the specified index. |
-| [this[int]](Array3D_T_.this[int].md 'FancadeLoaderLib.Array3D<T>.this[int]') | Gets or sets the item at the specified index. |
-| [this[int3]](Array3D_T_.this[int3].md 'FancadeLoaderLib.Array3D<T>.this[MathUtils.Vectors.int3]') | Gets or sets the item at the specified position. |
+| [Array](Array3D_T_.Array 'FancadeLoaderLib.Array3D<T>.Array') | Gets the underlying array. |
+| [Length](Array3D_T_.Length 'FancadeLoaderLib.Array3D<T>.Length') | Gets the total length of this array. |
+| [Size](Array3D_T_.Size 'FancadeLoaderLib.Array3D<T>.Size') | Gets the size of this array. |
+| [this[int, int, int]](Array3D_T_.this[int,int,int] 'FancadeLoaderLib.Array3D<T>.this[int, int, int]') | Gets or sets the item at the specified index. |
+| [this[int]](Array3D_T_.this[int] 'FancadeLoaderLib.Array3D<T>.this[int]') | Gets or sets the item at the specified index. |
+| [this[int3]](Array3D_T_.this[int3] 'FancadeLoaderLib.Array3D<T>.this[MathUtils.Vectors.int3]') | Gets or sets the item at the specified position. |
 
 | Methods | |
 | :--- | :--- |

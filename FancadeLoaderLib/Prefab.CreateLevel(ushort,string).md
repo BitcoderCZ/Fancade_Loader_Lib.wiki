@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[Prefab](Prefab.md 'FancadeLoaderLib.Prefab')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[Prefab](Prefab 'FancadeLoaderLib.Prefab')
 
 ## Prefab.CreateLevel(ushort, string) Method
 
-Initializes a new instance of the [Prefab](Prefab.md 'FancadeLoaderLib.Prefab') class, with the default values for a level.
+Initializes a new instance of the [Prefab](Prefab 'FancadeLoaderLib.Prefab') class, with the default values for a level.
 
 ```csharp
 public static FancadeLoaderLib.Prefab CreateLevel(ushort id, string name);
@@ -23,5 +23,5 @@ Id of the prefab.
 Name of the prefab.
 
 #### Returns
-[Prefab](Prefab.md 'FancadeLoaderLib.Prefab')  
-The new instance of [Prefab](Prefab.md 'FancadeLoaderLib.Prefab').
+[Prefab](Prefab 'FancadeLoaderLib.Prefab')  
+The new instance of [Prefab](Prefab 'FancadeLoaderLib.Prefab').

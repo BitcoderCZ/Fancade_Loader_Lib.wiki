@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[PrefabSegment](PrefabSegment.md 'FancadeLoaderLib.PrefabSegment')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[PrefabSegment](PrefabSegment 'FancadeLoaderLib.PrefabSegment')
 
 ## PrefabSegment(ushort, int3, Voxel[]) Constructor
 
-Initializes a new instance of the [PrefabSegment](PrefabSegment.md 'FancadeLoaderLib.PrefabSegment') class.
+Initializes a new instance of the [PrefabSegment](PrefabSegment 'FancadeLoaderLib.PrefabSegment') class.
 
 ```csharp
 public PrefabSegment(ushort prefabId, MathUtils.Vectors.int3 posInPrefab, FancadeLoaderLib.Voxel[]? voxels);
@@ -24,6 +24,6 @@ Position of this segment in prefab.
 
 <a name='FancadeLoaderLib.PrefabSegment.PrefabSegment(ushort,MathUtils.Vectors.int3,FancadeLoaderLib.Voxel[]).voxels'></a>
 
-`voxels` [Voxel](Voxel.md 'FancadeLoaderLib.Voxel')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')
+`voxels` [Voxel](Voxel 'FancadeLoaderLib.Voxel')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')
 
 Voxels/model of this prefab.

@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib.Partial](FancadeLoaderLib.Partial.md 'FancadeLoaderLib.Partial').[PartialPrefab](PartialPrefab.md 'FancadeLoaderLib.Partial.PartialPrefab')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib.Partial](FancadeLoaderLib.Partial 'FancadeLoaderLib.Partial').[PartialPrefab](PartialPrefab 'FancadeLoaderLib.Partial.PartialPrefab')
 
 ## PartialPrefab(ushort) Constructor
 
-Initializes a new instance of the [PartialPrefab](PartialPrefab.md 'FancadeLoaderLib.Partial.PartialPrefab') class.
+Initializes a new instance of the [PartialPrefab](PartialPrefab 'FancadeLoaderLib.Partial.PartialPrefab') class.
 
 ```csharp
 public PartialPrefab(ushort id);

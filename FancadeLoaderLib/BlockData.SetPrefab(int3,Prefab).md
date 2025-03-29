@@ -1,5 +1,5 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[BlockData](BlockData.md 'FancadeLoaderLib.BlockData')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[BlockData](BlockData 'FancadeLoaderLib.BlockData')
 
 ## BlockData.SetPrefab(int3, Prefab) Method
 
@@ -18,6 +18,6 @@ The postition to place the prefab at.
 
 <a name='FancadeLoaderLib.BlockData.SetPrefab(MathUtils.Vectors.int3,FancadeLoaderLib.Prefab).prefab'></a>
 
-`prefab` [Prefab](Prefab.md 'FancadeLoaderLib.Prefab')
+`prefab` [Prefab](Prefab 'FancadeLoaderLib.Prefab')
 
 The prefab to place.

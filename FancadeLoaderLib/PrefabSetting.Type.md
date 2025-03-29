@@ -1,5 +1,5 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[PrefabSetting](PrefabSetting.md 'FancadeLoaderLib.PrefabSetting')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[PrefabSetting](PrefabSetting 'FancadeLoaderLib.PrefabSetting')
 
 ## PrefabSetting.Type Property
 
@@ -10,5 +10,5 @@ public FancadeLoaderLib.SettingType Type { get; set; }
 ```
 
 #### Property Value
-[SettingType](SettingType.md 'FancadeLoaderLib.SettingType')  
+[SettingType](SettingType 'FancadeLoaderLib.SettingType')  
 Type of this setting.

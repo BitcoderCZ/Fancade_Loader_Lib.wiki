@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[Connection](Connection.md 'FancadeLoaderLib.Connection')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[Connection](Connection 'FancadeLoaderLib.Connection')
 
 ## Connection.Load(FcBinaryReader) Method
 
-Loads a [Connection](Connection.md 'FancadeLoaderLib.Connection') from a [FcBinaryReader](FcBinaryReader.md 'FancadeLoaderLib.FcBinaryReader').
+Loads a [Connection](Connection 'FancadeLoaderLib.Connection') from a [FcBinaryReader](FcBinaryReader 'FancadeLoaderLib.FcBinaryReader').
 
 ```csharp
 public static FancadeLoaderLib.Connection Load(FancadeLoaderLib.FcBinaryReader reader);
@@ -12,10 +12,10 @@ public static FancadeLoaderLib.Connection Load(FancadeLoaderLib.FcBinaryReader r
 
 <a name='FancadeLoaderLib.Connection.Load(FancadeLoaderLib.FcBinaryReader).reader'></a>
 
-`reader` [FcBinaryReader](FcBinaryReader.md 'FancadeLoaderLib.FcBinaryReader')
+`reader` [FcBinaryReader](FcBinaryReader 'FancadeLoaderLib.FcBinaryReader')
 
-The reader to read the [Connection](Connection.md 'FancadeLoaderLib.Connection') from.
+The reader to read the [Connection](Connection 'FancadeLoaderLib.Connection') from.
 
 #### Returns
-[Connection](Connection.md 'FancadeLoaderLib.Connection')  
-A [Connection](Connection.md 'FancadeLoaderLib.Connection') read from [reader](Connection.Load(FcBinaryReader).md#FancadeLoaderLib.Connection.Load(FancadeLoaderLib.FcBinaryReader).reader 'FancadeLoaderLib.Connection.Load(FancadeLoaderLib.FcBinaryReader).reader').
+[Connection](Connection 'FancadeLoaderLib.Connection')  
+A [Connection](Connection 'FancadeLoaderLib.Connection') read from [reader](Connection.Load(FcBinaryReader).md#FancadeLoaderLib.Connection.Load(FancadeLoaderLib.FcBinaryReader).reader 'FancadeLoaderLib.Connection.Load(FancadeLoaderLib.FcBinaryReader).reader').

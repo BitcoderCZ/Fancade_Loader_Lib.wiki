@@ -1,10 +1,10 @@
-#### [FancadeLoaderLib](index.md 'index')
+﻿#### [FancadeLoaderLib](index 'index')
 
 ## FancadeLoaderLib Assembly
 
 | Namespaces | |
 | :--- | :--- |
-| [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib') | |
-| [FancadeLoaderLib.Exceptions](FancadeLoaderLib.Exceptions.md 'FancadeLoaderLib.Exceptions') | |
-| [FancadeLoaderLib.Partial](FancadeLoaderLib.Partial.md 'FancadeLoaderLib.Partial') | |
-| [FancadeLoaderLib.Raw](FancadeLoaderLib.Raw.md 'FancadeLoaderLib.Raw') | |
+| [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib') | |
+| [FancadeLoaderLib.Exceptions](FancadeLoaderLib.Exceptions 'FancadeLoaderLib.Exceptions') | |
+| [FancadeLoaderLib.Partial](FancadeLoaderLib.Partial 'FancadeLoaderLib.Partial') | |
+| [FancadeLoaderLib.Raw](FancadeLoaderLib.Raw 'FancadeLoaderLib.Raw') | |

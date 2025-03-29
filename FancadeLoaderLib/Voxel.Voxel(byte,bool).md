@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[Voxel](Voxel.md 'FancadeLoaderLib.Voxel')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[Voxel](Voxel 'FancadeLoaderLib.Voxel')
 
 ## Voxel(byte, bool) Constructor
 
-Initializes a new instance of the [Voxel](Voxel.md 'FancadeLoaderLib.Voxel') struct.
+Initializes a new instance of the [Voxel](Voxel 'FancadeLoaderLib.Voxel') struct.
 
 ```csharp
 public Voxel(byte color, bool attrib);

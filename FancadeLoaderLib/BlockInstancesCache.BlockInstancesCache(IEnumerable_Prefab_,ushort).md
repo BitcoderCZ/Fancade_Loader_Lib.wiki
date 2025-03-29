@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[BlockInstancesCache](BlockInstancesCache.md 'FancadeLoaderLib.BlockInstancesCache')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[BlockInstancesCache](BlockInstancesCache 'FancadeLoaderLib.BlockInstancesCache')
 
 ## BlockInstancesCache(IEnumerable<Prefab>, ushort) Constructor
 
-Initializes a new instance of the [BlockInstancesCache](BlockInstancesCache.md 'FancadeLoaderLib.BlockInstancesCache') class.
+Initializes a new instance of the [BlockInstancesCache](BlockInstancesCache 'FancadeLoaderLib.BlockInstancesCache') class.
 
 ```csharp
 public BlockInstancesCache(System.Collections.Generic.IEnumerable<FancadeLoaderLib.Prefab> prefabs, ushort blockId);
@@ -12,7 +12,7 @@ public BlockInstancesCache(System.Collections.Generic.IEnumerable<FancadeLoaderL
 
 <a name='FancadeLoaderLib.BlockInstancesCache.BlockInstancesCache(System.Collections.Generic.IEnumerable_FancadeLoaderLib.Prefab_,ushort).prefabs'></a>
 
-`prefabs` [System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[Prefab](Prefab.md 'FancadeLoaderLib.Prefab')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')
+`prefabs` [System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[Prefab](Prefab 'FancadeLoaderLib.Prefab')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')
 
 The prefabs to scan for the block id.
 

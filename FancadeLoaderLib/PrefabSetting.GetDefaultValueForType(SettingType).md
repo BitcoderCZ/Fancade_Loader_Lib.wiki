@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[PrefabSetting](PrefabSetting.md 'FancadeLoaderLib.PrefabSetting')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[PrefabSetting](PrefabSetting 'FancadeLoaderLib.PrefabSetting')
 
 ## PrefabSetting.GetDefaultValueForType(SettingType) Method
 
-Gets the default value for a [SettingType](SettingType.md 'FancadeLoaderLib.SettingType').
+Gets the default value for a [SettingType](SettingType 'FancadeLoaderLib.SettingType').
 
 ```csharp
 public static object GetDefaultValueForType(FancadeLoaderLib.SettingType type);
@@ -12,7 +12,7 @@ public static object GetDefaultValueForType(FancadeLoaderLib.SettingType type);
 
 <a name='FancadeLoaderLib.PrefabSetting.GetDefaultValueForType(FancadeLoaderLib.SettingType).type'></a>
 
-`type` [SettingType](SettingType.md 'FancadeLoaderLib.SettingType')
+`type` [SettingType](SettingType 'FancadeLoaderLib.SettingType')
 
 The type to get the default value for.
 

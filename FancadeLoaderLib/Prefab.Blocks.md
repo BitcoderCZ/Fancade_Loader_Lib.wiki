@@ -1,5 +1,5 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[Prefab](Prefab.md 'FancadeLoaderLib.Prefab')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[Prefab](Prefab 'FancadeLoaderLib.Prefab')
 
 ## Prefab.Blocks Property
 
@@ -10,5 +10,5 @@ public FancadeLoaderLib.BlockData Blocks { get; }
 ```
 
 #### Property Value
-[BlockData](BlockData.md 'FancadeLoaderLib.BlockData')  
+[BlockData](BlockData 'FancadeLoaderLib.BlockData')  
 The blocks contained within this prefab.

@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[PrefabList](PrefabList.md 'FancadeLoaderLib.PrefabList')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[PrefabList](PrefabList 'FancadeLoaderLib.PrefabList')
 
 ## PrefabList.InsertPrefab(Prefab) Method
 
-Adds a prefab to the [PrefabList](PrefabList.md 'FancadeLoaderLib.PrefabList').
+Adds a prefab to the [PrefabList](PrefabList 'FancadeLoaderLib.PrefabList').
 
 ```csharp
 public void InsertPrefab(FancadeLoaderLib.Prefab value);
@@ -12,9 +12,9 @@ public void InsertPrefab(FancadeLoaderLib.Prefab value);
 
 <a name='FancadeLoaderLib.PrefabList.InsertPrefab(FancadeLoaderLib.Prefab).value'></a>
 
-`value` [Prefab](Prefab.md 'FancadeLoaderLib.Prefab')
+`value` [Prefab](Prefab 'FancadeLoaderLib.Prefab')
 
-The prefab to add, a prefab with it's id must already be in the [PrefabList](PrefabList.md 'FancadeLoaderLib.PrefabList').
+The prefab to add, a prefab with it's id must already be in the [PrefabList](PrefabList 'FancadeLoaderLib.PrefabList').
 
 ### Remarks
-The prefab's segments must not be modified while it is in the [PrefabList](PrefabList.md 'FancadeLoaderLib.PrefabList').
+The prefab's segments must not be modified while it is in the [PrefabList](PrefabList 'FancadeLoaderLib.PrefabList').

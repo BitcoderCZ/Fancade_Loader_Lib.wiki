@@ -1,5 +1,5 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[Game](Game.md 'FancadeLoaderLib.Game')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[Game](Game 'FancadeLoaderLib.Game')
 
 ## Game.LoadCompressed(Stream) Method
 
@@ -17,5 +17,5 @@ public static FancadeLoaderLib.Game LoadCompressed(System.IO.Stream stream);
 The stream to load from.
 
 #### Returns
-[Game](Game.md 'FancadeLoaderLib.Game')  
+[Game](Game 'FancadeLoaderLib.Game')  
 The loaded game.

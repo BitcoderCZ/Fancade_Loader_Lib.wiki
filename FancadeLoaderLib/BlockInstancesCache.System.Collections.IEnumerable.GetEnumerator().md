@@ -1,5 +1,5 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[BlockInstancesCache](BlockInstancesCache.md 'FancadeLoaderLib.BlockInstancesCache')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[BlockInstancesCache](BlockInstancesCache 'FancadeLoaderLib.BlockInstancesCache')
 
 ## BlockInstancesCache.System.Collections.IEnumerable.GetEnumerator() Method
 

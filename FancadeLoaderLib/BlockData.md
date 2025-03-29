@@ -1,5 +1,5 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib')
 
 ## BlockData Class
 
@@ -13,24 +13,24 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 
 | Constructors | |
 | :--- | :--- |
-| [BlockData()](BlockData.BlockData().md 'FancadeLoaderLib.BlockData.BlockData()') | Initializes a new instance of the [BlockData](BlockData.md 'FancadeLoaderLib.BlockData') class. |
-| [BlockData(Array3D&lt;ushort&gt;)](BlockData.BlockData(Array3D_ushort_).md 'FancadeLoaderLib.BlockData.BlockData(FancadeLoaderLib.Array3D<ushort>)') | Initializes a new instance of the [BlockData](BlockData.md 'FancadeLoaderLib.BlockData') class. |
-| [BlockData(BlockData)](BlockData.BlockData(BlockData).md 'FancadeLoaderLib.BlockData.BlockData(FancadeLoaderLib.BlockData)') | Initializes a new instance of the [BlockData](BlockData.md 'FancadeLoaderLib.BlockData') class. |
-| [BlockData(int3)](BlockData.BlockData(int3).md 'FancadeLoaderLib.BlockData.BlockData(MathUtils.Vectors.int3)') | Initializes a new instance of the [BlockData](BlockData.md 'FancadeLoaderLib.BlockData') class. |
+| [BlockData()](BlockData.BlockData().md 'FancadeLoaderLib.BlockData.BlockData()') | Initializes a new instance of the [BlockData](BlockData 'FancadeLoaderLib.BlockData') class. |
+| [BlockData(Array3D&lt;ushort&gt;)](BlockData.BlockData(Array3D_ushort_).md 'FancadeLoaderLib.BlockData.BlockData(FancadeLoaderLib.Array3D<ushort>)') | Initializes a new instance of the [BlockData](BlockData 'FancadeLoaderLib.BlockData') class. |
+| [BlockData(BlockData)](BlockData.BlockData(BlockData).md 'FancadeLoaderLib.BlockData.BlockData(FancadeLoaderLib.BlockData)') | Initializes a new instance of the [BlockData](BlockData 'FancadeLoaderLib.BlockData') class. |
+| [BlockData(int3)](BlockData.BlockData(int3).md 'FancadeLoaderLib.BlockData.BlockData(MathUtils.Vectors.int3)') | Initializes a new instance of the [BlockData](BlockData 'FancadeLoaderLib.BlockData') class. |
 
 | Fields | |
 | :--- | :--- |
-| [Array](BlockData.Array.md 'FancadeLoaderLib.BlockData.Array') | The underlying array. |
+| [Array](BlockData.Array 'FancadeLoaderLib.BlockData.Array') | The underlying array. |
 
 | Properties | |
 | :--- | :--- |
-| [Capacity](BlockData.Capacity.md 'FancadeLoaderLib.BlockData.Capacity') | Gets the size of the underlying array. |
-| [Size](BlockData.Size.md 'FancadeLoaderLib.BlockData.Size') | Gets the size of the data. |
+| [Capacity](BlockData.Capacity 'FancadeLoaderLib.BlockData.Capacity') | Gets the size of the underlying array. |
+| [Size](BlockData.Size 'FancadeLoaderLib.BlockData.Size') | Gets the size of the data. |
 
 | Methods | |
 | :--- | :--- |
 | [Clear(bool)](BlockData.Clear(bool).md 'FancadeLoaderLib.BlockData.Clear(bool)') | Clears all block data, resetting the size to zero. |
-| [Clone()](BlockData.Clone().md 'FancadeLoaderLib.BlockData.Clone()') | Creates a copy of this [BlockData](BlockData.md 'FancadeLoaderLib.BlockData'). |
+| [Clone()](BlockData.Clone().md 'FancadeLoaderLib.BlockData.Clone()') | Creates a copy of this [BlockData](BlockData 'FancadeLoaderLib.BlockData'). |
 | [EnsureSize(int3)](BlockData.EnsureSize(int3).md 'FancadeLoaderLib.BlockData.EnsureSize(MathUtils.Vectors.int3)') | Ensures that the underlying array is at least the size of [size](BlockData.EnsureSize(int3).md#FancadeLoaderLib.BlockData.EnsureSize(MathUtils.Vectors.int3).size 'FancadeLoaderLib.BlockData.EnsureSize(MathUtils.Vectors.int3).size'). |
 | [GetBlock(int3)](BlockData.GetBlock(int3).md 'FancadeLoaderLib.BlockData.GetBlock(MathUtils.Vectors.int3)') | Gets the block at the specified position. |
 | [GetBlockOrDefault(int3)](BlockData.GetBlockOrDefault(int3).md 'FancadeLoaderLib.BlockData.GetBlockOrDefault(MathUtils.Vectors.int3)') | Gets the block at the specified position or `0`, if [pos](BlockData.GetBlockOrDefault(int3).md#FancadeLoaderLib.BlockData.GetBlockOrDefault(MathUtils.Vectors.int3).pos 'FancadeLoaderLib.BlockData.GetBlockOrDefault(MathUtils.Vectors.int3).pos') is out of bounds. |
@@ -48,4 +48,4 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 | [SetPrefab(int3, PartialPrefab)](BlockData.SetPrefab(int3,PartialPrefab).md 'FancadeLoaderLib.BlockData.SetPrefab(MathUtils.Vectors.int3, FancadeLoaderLib.Partial.PartialPrefab)') | "Places" a partial prefab at the specified postion. |
 | [SetPrefab(int3, Prefab)](BlockData.SetPrefab(int3,Prefab).md 'FancadeLoaderLib.BlockData.SetPrefab(MathUtils.Vectors.int3, FancadeLoaderLib.Prefab)') | "Places" a prefab at the specified postion. |
 | [Trim(bool)](BlockData.Trim(bool).md 'FancadeLoaderLib.BlockData.Trim(bool)') | Trims the size to the smallest size possible. |
-| [TrimNegative(bool, bool)](BlockData.TrimNegative(bool,bool).md 'FancadeLoaderLib.BlockData.TrimNegative(bool, bool)') | Shifts and resizes the [BlockData](BlockData.md 'FancadeLoaderLib.BlockData'), so that it is either empty, or there are blocks on the 0 position of each of the axis. |
+| [TrimNegative(bool, bool)](BlockData.TrimNegative(bool,bool).md 'FancadeLoaderLib.BlockData.TrimNegative(bool, bool)') | Shifts and resizes the [BlockData](BlockData 'FancadeLoaderLib.BlockData'), so that it is either empty, or there are blocks on the 0 position of each of the axis. |

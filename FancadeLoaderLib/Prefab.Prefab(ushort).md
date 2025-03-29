@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[Prefab](Prefab.md 'FancadeLoaderLib.Prefab')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[Prefab](Prefab 'FancadeLoaderLib.Prefab')
 
 ## Prefab(ushort) Constructor
 
-Initializes a new instance of the [Prefab](Prefab.md 'FancadeLoaderLib.Prefab') class.
+Initializes a new instance of the [Prefab](Prefab 'FancadeLoaderLib.Prefab') class.
 
 ```csharp
 public Prefab(ushort id);

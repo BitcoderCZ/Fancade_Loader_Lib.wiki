@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib.Partial](FancadeLoaderLib.Partial.md 'FancadeLoaderLib.Partial').[PartialPrefabList](PartialPrefabList.md 'FancadeLoaderLib.Partial.PartialPrefabList')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib.Partial](FancadeLoaderLib.Partial 'FancadeLoaderLib.Partial').[PartialPrefabList](PartialPrefabList 'FancadeLoaderLib.Partial.PartialPrefabList')
 
 ## PartialPrefabList(PrefabList) Constructor
 
-Initializes a new instance of the [PartialPrefabList](PartialPrefabList.md 'FancadeLoaderLib.Partial.PartialPrefabList') class.
+Initializes a new instance of the [PartialPrefabList](PartialPrefabList 'FancadeLoaderLib.Partial.PartialPrefabList') class.
 
 ```csharp
 public PartialPrefabList(FancadeLoaderLib.PrefabList list);
@@ -12,6 +12,6 @@ public PartialPrefabList(FancadeLoaderLib.PrefabList list);
 
 <a name='FancadeLoaderLib.Partial.PartialPrefabList.PartialPrefabList(FancadeLoaderLib.PrefabList).list'></a>
 
-`list` [PrefabList](PrefabList.md 'FancadeLoaderLib.PrefabList')
+`list` [PrefabList](PrefabList 'FancadeLoaderLib.PrefabList')
 
-A [PrefabList](PrefabList.md 'FancadeLoaderLib.PrefabList') to copy values from.
+A [PrefabList](PrefabList 'FancadeLoaderLib.PrefabList') to copy values from.

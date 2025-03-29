@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[Prefab](Prefab.md 'FancadeLoaderLib.Prefab')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[Prefab](Prefab 'FancadeLoaderLib.Prefab')
 
 ## Prefab.Count Property
 
-Gets the number of segments in the [Prefab](Prefab.md 'FancadeLoaderLib.Prefab').
+Gets the number of segments in the [Prefab](Prefab 'FancadeLoaderLib.Prefab').
 
 ```csharp
 public int Count { get; }
@@ -13,4 +13,4 @@ Implements [Count](https://docs.microsoft.com/en-us/dotnet/api/System.Collection
 
 #### Property Value
 [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
-The number of segments in the [Prefab](Prefab.md 'FancadeLoaderLib.Prefab').
+The number of segments in the [Prefab](Prefab 'FancadeLoaderLib.Prefab').

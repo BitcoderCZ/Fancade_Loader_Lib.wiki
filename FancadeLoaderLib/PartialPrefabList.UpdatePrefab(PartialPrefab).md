@@ -1,5 +1,5 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib.Partial](FancadeLoaderLib.Partial.md 'FancadeLoaderLib.Partial').[PartialPrefabList](PartialPrefabList.md 'FancadeLoaderLib.Partial.PartialPrefabList')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib.Partial](FancadeLoaderLib.Partial 'FancadeLoaderLib.Partial').[PartialPrefabList](PartialPrefabList 'FancadeLoaderLib.Partial.PartialPrefabList')
 
 ## PartialPrefabList.UpdatePrefab(PartialPrefab) Method
 
@@ -12,9 +12,9 @@ public void UpdatePrefab(FancadeLoaderLib.Partial.PartialPrefab value);
 
 <a name='FancadeLoaderLib.Partial.PartialPrefabList.UpdatePrefab(FancadeLoaderLib.Partial.PartialPrefab).value'></a>
 
-`value` [PartialPrefab](PartialPrefab.md 'FancadeLoaderLib.Partial.PartialPrefab')
+`value` [PartialPrefab](PartialPrefab 'FancadeLoaderLib.Partial.PartialPrefab')
 
 The prefab that will replace the previous prefab at it's id.
 
 ### Remarks
-The prefab's segments must not be modified while it is in the [PartialPrefabList](PartialPrefabList.md 'FancadeLoaderLib.Partial.PartialPrefabList').
+The prefab's segments must not be modified while it is in the [PartialPrefabList](PartialPrefabList 'FancadeLoaderLib.Partial.PartialPrefabList').

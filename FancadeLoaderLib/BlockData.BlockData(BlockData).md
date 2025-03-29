@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[BlockData](BlockData.md 'FancadeLoaderLib.BlockData')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[BlockData](BlockData 'FancadeLoaderLib.BlockData')
 
 ## BlockData(BlockData) Constructor
 
-Initializes a new instance of the [BlockData](BlockData.md 'FancadeLoaderLib.BlockData') class.
+Initializes a new instance of the [BlockData](BlockData 'FancadeLoaderLib.BlockData') class.
 
 ```csharp
 public BlockData(FancadeLoaderLib.BlockData data);
@@ -12,6 +12,6 @@ public BlockData(FancadeLoaderLib.BlockData data);
 
 <a name='FancadeLoaderLib.BlockData.BlockData(FancadeLoaderLib.BlockData).data'></a>
 
-`data` [BlockData](BlockData.md 'FancadeLoaderLib.BlockData')
+`data` [BlockData](BlockData 'FancadeLoaderLib.BlockData')
 
-The [BlockData](BlockData.md 'FancadeLoaderLib.BlockData') to copy.
+The [BlockData](BlockData 'FancadeLoaderLib.BlockData') to copy.

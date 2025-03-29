@@ -1,5 +1,5 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib.Partial](FancadeLoaderLib.Partial.md 'FancadeLoaderLib.Partial').[PartialPrefabList](PartialPrefabList.md 'FancadeLoaderLib.Partial.PartialPrefabList')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib.Partial](FancadeLoaderLib.Partial 'FancadeLoaderLib.Partial').[PartialPrefabList](PartialPrefabList 'FancadeLoaderLib.Partial.PartialPrefabList')
 
 ## PartialPrefabList.GetPrefab(ushort) Method
 
@@ -17,5 +17,5 @@ public FancadeLoaderLib.Partial.PartialPrefab GetPrefab(ushort id);
 Id of the prefab to get.
 
 #### Returns
-[PartialPrefab](PartialPrefab.md 'FancadeLoaderLib.Partial.PartialPrefab')  
+[PartialPrefab](PartialPrefab 'FancadeLoaderLib.Partial.PartialPrefab')  
 The prefab with the specified id.

@@ -1,5 +1,5 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib.Partial](FancadeLoaderLib.Partial.md 'FancadeLoaderLib.Partial').[PartialPrefab](PartialPrefab.md 'FancadeLoaderLib.Partial.PartialPrefab')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib.Partial](FancadeLoaderLib.Partial 'FancadeLoaderLib.Partial').[PartialPrefab](PartialPrefab 'FancadeLoaderLib.Partial.PartialPrefab')
 
 ## PartialPrefab.TryAdd(PartialPrefabSegment) Method
 
@@ -12,7 +12,7 @@ public bool TryAdd(FancadeLoaderLib.Partial.PartialPrefabSegment value);
 
 <a name='FancadeLoaderLib.Partial.PartialPrefab.TryAdd(FancadeLoaderLib.Partial.PartialPrefabSegment).value'></a>
 
-`value` [PartialPrefabSegment](PartialPrefabSegment.md 'FancadeLoaderLib.Partial.PartialPrefabSegment')
+`value` [PartialPrefabSegment](PartialPrefabSegment 'FancadeLoaderLib.Partial.PartialPrefabSegment')
 
 The segment to add.
 

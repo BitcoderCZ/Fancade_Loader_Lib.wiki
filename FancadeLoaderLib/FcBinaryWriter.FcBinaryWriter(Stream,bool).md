@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[FcBinaryWriter](FcBinaryWriter.md 'FancadeLoaderLib.FcBinaryWriter')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[FcBinaryWriter](FcBinaryWriter 'FancadeLoaderLib.FcBinaryWriter')
 
 ## FcBinaryWriter(Stream, bool) Constructor
 
-Initializes a new instance of the [FcBinaryWriter](FcBinaryWriter.md 'FancadeLoaderLib.FcBinaryWriter') class.
+Initializes a new instance of the [FcBinaryWriter](FcBinaryWriter 'FancadeLoaderLib.FcBinaryWriter') class.
 
 ```csharp
 public FcBinaryWriter(System.IO.Stream stream, bool leaveOpen);

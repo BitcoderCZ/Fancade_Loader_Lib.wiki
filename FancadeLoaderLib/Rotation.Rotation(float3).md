@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[Rotation](Rotation.md 'FancadeLoaderLib.Rotation')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[Rotation](Rotation 'FancadeLoaderLib.Rotation')
 
 ## Rotation(float3) Constructor
 
-Initializes a new instance of the [Rotation](Rotation.md 'FancadeLoaderLib.Rotation') struct.
+Initializes a new instance of the [Rotation](Rotation 'FancadeLoaderLib.Rotation') struct.
 
 ```csharp
 public Rotation(MathUtils.Vectors.float3 value);

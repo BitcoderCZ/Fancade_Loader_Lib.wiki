@@ -1,5 +1,5 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib.Partial](FancadeLoaderLib.Partial.md 'FancadeLoaderLib.Partial').[OldPartialPrefab](OldPartialPrefab.md 'FancadeLoaderLib.Partial.OldPartialPrefab')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib.Partial](FancadeLoaderLib.Partial 'FancadeLoaderLib.Partial').[OldPartialPrefab](OldPartialPrefab 'FancadeLoaderLib.Partial.OldPartialPrefab')
 
 ## OldPartialPrefab.Type Field
 
@@ -10,4 +10,4 @@ public readonly PrefabType Type;
 ```
 
 #### Field Value
-[PrefabType](PrefabType.md 'FancadeLoaderLib.PrefabType')
+[PrefabType](PrefabType 'FancadeLoaderLib.PrefabType')

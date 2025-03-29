@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib.Exceptions](FancadeLoaderLib.Exceptions.md 'FancadeLoaderLib.Exceptions').[BlockObstructedException](BlockObstructedException.md 'FancadeLoaderLib.Exceptions.BlockObstructedException')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib.Exceptions](FancadeLoaderLib.Exceptions 'FancadeLoaderLib.Exceptions').[BlockObstructedException](BlockObstructedException 'FancadeLoaderLib.Exceptions.BlockObstructedException')
 
 ## BlockObstructedException(string) Constructor
 
-Initializes a new instance of the [BlockObstructedException](BlockObstructedException.md 'FancadeLoaderLib.Exceptions.BlockObstructedException') class with a specified error message.
+Initializes a new instance of the [BlockObstructedException](BlockObstructedException 'FancadeLoaderLib.Exceptions.BlockObstructedException') class with a specified error message.
 
 ```csharp
 public BlockObstructedException(string message);

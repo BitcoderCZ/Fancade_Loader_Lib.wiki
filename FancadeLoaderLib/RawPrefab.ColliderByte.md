@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib.Raw](FancadeLoaderLib.Raw.md 'FancadeLoaderLib.Raw').[RawPrefab](RawPrefab.md 'FancadeLoaderLib.Raw.RawPrefab')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib.Raw](FancadeLoaderLib.Raw 'FancadeLoaderLib.Raw').[RawPrefab](RawPrefab 'FancadeLoaderLib.Raw.RawPrefab')
 
 ## RawPrefab.ColliderByte Field
 
-The collider of this prefab, see [PrefabCollider](PrefabCollider.md 'FancadeLoaderLib.PrefabCollider').
+The collider of this prefab, see [PrefabCollider](PrefabCollider 'FancadeLoaderLib.PrefabCollider').
 
 ```csharp
 public byte ColliderByte;

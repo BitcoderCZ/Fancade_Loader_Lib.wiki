@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[PrefabSegment](PrefabSegment.md 'FancadeLoaderLib.PrefabSegment')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[PrefabSegment](PrefabSegment 'FancadeLoaderLib.PrefabSegment')
 
 ## PrefabSegment.VoxelsFromRaw(byte[]) Method
 
-Converts raw voxel data to [Voxel](Voxel.md 'FancadeLoaderLib.Voxel')s.
+Converts raw voxel data to [Voxel](Voxel 'FancadeLoaderLib.Voxel')s.
 
 ```csharp
 public static FancadeLoaderLib.Voxel[] VoxelsFromRaw(byte[] voxels);
@@ -17,5 +17,5 @@ public static FancadeLoaderLib.Voxel[] VoxelsFromRaw(byte[] voxels);
 The voxel data to convert.
 
 #### Returns
-[Voxel](Voxel.md 'FancadeLoaderLib.Voxel')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
-The converted [Voxel](Voxel.md 'FancadeLoaderLib.Voxel')s.
+[Voxel](Voxel 'FancadeLoaderLib.Voxel')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
+The converted [Voxel](Voxel 'FancadeLoaderLib.Voxel')s.

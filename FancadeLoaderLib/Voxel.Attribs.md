@@ -1,5 +1,5 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[Voxel](Voxel.md 'FancadeLoaderLib.Voxel')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[Voxel](Voxel 'FancadeLoaderLib.Voxel')
 
 ## Voxel.Attribs Field
 
@@ -10,7 +10,7 @@ public Array6<bool> Attribs;
 ```
 
 #### Field Value
-[FancadeLoaderLib.Voxel.Array6&lt;](Voxel.Array6_T_.md 'FancadeLoaderLib.Voxel.Array6<T>')[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')[&gt;](Voxel.Array6_T_.md 'FancadeLoaderLib.Voxel.Array6<T>')
+[FancadeLoaderLib.Voxel.Array6&lt;](Voxel.Array6_T_ 'FancadeLoaderLib.Voxel.Array6<T>')[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')[&gt;](Voxel.Array6_T_ 'FancadeLoaderLib.Voxel.Array6<T>')
 
 ### Remarks
-In the same order as [Colors](Voxel.Colors.md 'FancadeLoaderLib.Voxel.Colors').
+In the same order as [Colors](Voxel.Colors 'FancadeLoaderLib.Voxel.Colors').

@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib.Raw](FancadeLoaderLib.Raw.md 'FancadeLoaderLib.Raw').[RawGame](RawGame.md 'FancadeLoaderLib.Raw.RawGame')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib.Raw](FancadeLoaderLib.Raw 'FancadeLoaderLib.Raw').[RawGame](RawGame 'FancadeLoaderLib.Raw.RawGame')
 
 ## RawGame.Load(FcBinaryReader) Method
 
-Loads a [RawGame](RawGame.md 'FancadeLoaderLib.Raw.RawGame') from a [FcBinaryReader](FcBinaryReader.md 'FancadeLoaderLib.FcBinaryReader').
+Loads a [RawGame](RawGame 'FancadeLoaderLib.Raw.RawGame') from a [FcBinaryReader](FcBinaryReader 'FancadeLoaderLib.FcBinaryReader').
 
 ```csharp
 public static FancadeLoaderLib.Raw.RawGame Load(FancadeLoaderLib.FcBinaryReader reader);
@@ -12,10 +12,10 @@ public static FancadeLoaderLib.Raw.RawGame Load(FancadeLoaderLib.FcBinaryReader 
 
 <a name='FancadeLoaderLib.Raw.RawGame.Load(FancadeLoaderLib.FcBinaryReader).reader'></a>
 
-`reader` [FcBinaryReader](FcBinaryReader.md 'FancadeLoaderLib.FcBinaryReader')
+`reader` [FcBinaryReader](FcBinaryReader 'FancadeLoaderLib.FcBinaryReader')
 
-The reader to read the [RawGame](RawGame.md 'FancadeLoaderLib.Raw.RawGame') from.
+The reader to read the [RawGame](RawGame 'FancadeLoaderLib.Raw.RawGame') from.
 
 #### Returns
-[RawGame](RawGame.md 'FancadeLoaderLib.Raw.RawGame')  
-A [RawGame](RawGame.md 'FancadeLoaderLib.Raw.RawGame') read from [reader](RawGame.Load(FcBinaryReader).md#FancadeLoaderLib.Raw.RawGame.Load(FancadeLoaderLib.FcBinaryReader).reader 'FancadeLoaderLib.Raw.RawGame.Load(FancadeLoaderLib.FcBinaryReader).reader').
+[RawGame](RawGame 'FancadeLoaderLib.Raw.RawGame')  
+A [RawGame](RawGame 'FancadeLoaderLib.Raw.RawGame') read from [reader](RawGame.Load(FcBinaryReader).md#FancadeLoaderLib.Raw.RawGame.Load(FancadeLoaderLib.FcBinaryReader).reader 'FancadeLoaderLib.Raw.RawGame.Load(FancadeLoaderLib.FcBinaryReader).reader').

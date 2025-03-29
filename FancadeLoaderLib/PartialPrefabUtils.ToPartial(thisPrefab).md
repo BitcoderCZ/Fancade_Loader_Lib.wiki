@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib.Partial](FancadeLoaderLib.Partial.md 'FancadeLoaderLib.Partial').[PartialPrefabUtils](PartialPrefabUtils.md 'FancadeLoaderLib.Partial.PartialPrefabUtils')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib.Partial](FancadeLoaderLib.Partial 'FancadeLoaderLib.Partial').[PartialPrefabUtils](PartialPrefabUtils 'FancadeLoaderLib.Partial.PartialPrefabUtils')
 
 ## PartialPrefabUtils.ToPartial(this Prefab) Method
 
-Coverts a [Prefab](Prefab.md 'FancadeLoaderLib.Prefab') to [PartialPrefab](PartialPrefab.md 'FancadeLoaderLib.Partial.PartialPrefab').
+Coverts a [Prefab](Prefab 'FancadeLoaderLib.Prefab') to [PartialPrefab](PartialPrefab 'FancadeLoaderLib.Partial.PartialPrefab').
 
 ```csharp
 public static FancadeLoaderLib.Partial.PartialPrefab ToPartial(this FancadeLoaderLib.Prefab prefab);
@@ -12,10 +12,10 @@ public static FancadeLoaderLib.Partial.PartialPrefab ToPartial(this FancadeLoade
 
 <a name='FancadeLoaderLib.Partial.PartialPrefabUtils.ToPartial(thisFancadeLoaderLib.Prefab).prefab'></a>
 
-`prefab` [Prefab](Prefab.md 'FancadeLoaderLib.Prefab')
+`prefab` [Prefab](Prefab 'FancadeLoaderLib.Prefab')
 
 The prefab to convert.
 
 #### Returns
-[PartialPrefab](PartialPrefab.md 'FancadeLoaderLib.Partial.PartialPrefab')  
-[prefab](PartialPrefabUtils.ToPartial(thisPrefab).md#FancadeLoaderLib.Partial.PartialPrefabUtils.ToPartial(thisFancadeLoaderLib.Prefab).prefab 'FancadeLoaderLib.Partial.PartialPrefabUtils.ToPartial(this FancadeLoaderLib.Prefab).prefab') coverted to [PartialPrefab](PartialPrefab.md 'FancadeLoaderLib.Partial.PartialPrefab').
+[PartialPrefab](PartialPrefab 'FancadeLoaderLib.Partial.PartialPrefab')  
+[prefab](PartialPrefabUtils.ToPartial(thisPrefab).md#FancadeLoaderLib.Partial.PartialPrefabUtils.ToPartial(thisFancadeLoaderLib.Prefab).prefab 'FancadeLoaderLib.Partial.PartialPrefabUtils.ToPartial(this FancadeLoaderLib.Prefab).prefab') coverted to [PartialPrefab](PartialPrefab 'FancadeLoaderLib.Partial.PartialPrefab').

@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib.Raw](FancadeLoaderLib.Raw.md 'FancadeLoaderLib.Raw').[RawGame](RawGame.md 'FancadeLoaderLib.Raw.RawGame')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib.Raw](FancadeLoaderLib.Raw 'FancadeLoaderLib.Raw').[RawGame](RawGame 'FancadeLoaderLib.Raw.RawGame')
 
 ## RawGame(string, string, string, ushort, List<RawPrefab>) Constructor
 
-Initializes a new instance of the [RawGame](RawGame.md 'FancadeLoaderLib.Raw.RawGame') class.
+Initializes a new instance of the [RawGame](RawGame 'FancadeLoaderLib.Raw.RawGame') class.
 
 ```csharp
 public RawGame(string name, string author, string description, ushort idOffset, System.Collections.Generic.List<FancadeLoaderLib.Raw.RawPrefab> prefabs);
@@ -36,7 +36,7 @@ Id offset of this game.
 
 <a name='FancadeLoaderLib.Raw.RawGame.RawGame(string,string,string,ushort,System.Collections.Generic.List_FancadeLoaderLib.Raw.RawPrefab_).prefabs'></a>
 
-`prefabs` [System.Collections.Generic.List&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')[RawPrefab](RawPrefab.md 'FancadeLoaderLib.Raw.RawPrefab')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')
+`prefabs` [System.Collections.Generic.List&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')[RawPrefab](RawPrefab 'FancadeLoaderLib.Raw.RawPrefab')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')
 
 Prefabs of this game.
 

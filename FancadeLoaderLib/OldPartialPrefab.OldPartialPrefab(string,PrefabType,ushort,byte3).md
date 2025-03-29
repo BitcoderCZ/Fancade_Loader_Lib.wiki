@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib.Partial](FancadeLoaderLib.Partial.md 'FancadeLoaderLib.Partial').[OldPartialPrefab](OldPartialPrefab.md 'FancadeLoaderLib.Partial.OldPartialPrefab')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib.Partial](FancadeLoaderLib.Partial 'FancadeLoaderLib.Partial').[OldPartialPrefab](OldPartialPrefab 'FancadeLoaderLib.Partial.OldPartialPrefab')
 
 ## OldPartialPrefab(string, PrefabType, ushort, byte3) Constructor
 
-Initializes a new instance of the [OldPartialPrefab](OldPartialPrefab.md 'FancadeLoaderLib.Partial.OldPartialPrefab') struct.
+Initializes a new instance of the [OldPartialPrefab](OldPartialPrefab 'FancadeLoaderLib.Partial.OldPartialPrefab') struct.
 
 ```csharp
 public OldPartialPrefab(string name, FancadeLoaderLib.PrefabType type, ushort groupId, MathUtils.Vectors.byte3 posInGroup);
@@ -18,7 +18,7 @@ The name of this prefab.
 
 <a name='FancadeLoaderLib.Partial.OldPartialPrefab.OldPartialPrefab(string,FancadeLoaderLib.PrefabType,ushort,MathUtils.Vectors.byte3).type'></a>
 
-`type` [PrefabType](PrefabType.md 'FancadeLoaderLib.PrefabType')
+`type` [PrefabType](PrefabType 'FancadeLoaderLib.PrefabType')
 
 The type of this prefab.
 

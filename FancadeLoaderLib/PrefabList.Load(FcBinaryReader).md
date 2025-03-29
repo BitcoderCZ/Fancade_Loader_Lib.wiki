@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[PrefabList](PrefabList.md 'FancadeLoaderLib.PrefabList')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[PrefabList](PrefabList 'FancadeLoaderLib.PrefabList')
 
 ## PrefabList.Load(FcBinaryReader) Method
 
-Loads a [PrefabList](PrefabList.md 'FancadeLoaderLib.PrefabList') from a [FcBinaryReader](FcBinaryReader.md 'FancadeLoaderLib.FcBinaryReader').
+Loads a [PrefabList](PrefabList 'FancadeLoaderLib.PrefabList') from a [FcBinaryReader](FcBinaryReader 'FancadeLoaderLib.FcBinaryReader').
 
 ```csharp
 public static FancadeLoaderLib.PrefabList Load(FancadeLoaderLib.FcBinaryReader reader);
@@ -12,10 +12,10 @@ public static FancadeLoaderLib.PrefabList Load(FancadeLoaderLib.FcBinaryReader r
 
 <a name='FancadeLoaderLib.PrefabList.Load(FancadeLoaderLib.FcBinaryReader).reader'></a>
 
-`reader` [FcBinaryReader](FcBinaryReader.md 'FancadeLoaderLib.FcBinaryReader')
+`reader` [FcBinaryReader](FcBinaryReader 'FancadeLoaderLib.FcBinaryReader')
 
-The reader to read the [PrefabList](PrefabList.md 'FancadeLoaderLib.PrefabList') from.
+The reader to read the [PrefabList](PrefabList 'FancadeLoaderLib.PrefabList') from.
 
 #### Returns
-[PrefabList](PrefabList.md 'FancadeLoaderLib.PrefabList')  
-A [PrefabList](PrefabList.md 'FancadeLoaderLib.PrefabList') read from [reader](PrefabList.Load(FcBinaryReader).md#FancadeLoaderLib.PrefabList.Load(FancadeLoaderLib.FcBinaryReader).reader 'FancadeLoaderLib.PrefabList.Load(FancadeLoaderLib.FcBinaryReader).reader').
+[PrefabList](PrefabList 'FancadeLoaderLib.PrefabList')  
+A [PrefabList](PrefabList 'FancadeLoaderLib.PrefabList') read from [reader](PrefabList.Load(FcBinaryReader).md#FancadeLoaderLib.PrefabList.Load(FancadeLoaderLib.FcBinaryReader).reader 'FancadeLoaderLib.PrefabList.Load(FancadeLoaderLib.FcBinaryReader).reader').

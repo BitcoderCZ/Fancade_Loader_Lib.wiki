@@ -1,5 +1,5 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[PrefabSegment](PrefabSegment.md 'FancadeLoaderLib.PrefabSegment')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[PrefabSegment](PrefabSegment 'FancadeLoaderLib.PrefabSegment')
 
 ## PrefabSegment.Voxels Property
 
@@ -10,7 +10,7 @@ public FancadeLoaderLib.Voxel[]? Voxels { get; set; }
 ```
 
 #### Property Value
-[Voxel](Voxel.md 'FancadeLoaderLib.Voxel')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
+[Voxel](Voxel 'FancadeLoaderLib.Voxel')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
 Voxels/model of this segment.
 
 ### Remarks

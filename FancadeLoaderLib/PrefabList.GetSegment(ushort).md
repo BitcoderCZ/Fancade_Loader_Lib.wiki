@@ -1,5 +1,5 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[PrefabList](PrefabList.md 'FancadeLoaderLib.PrefabList')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[PrefabList](PrefabList 'FancadeLoaderLib.PrefabList')
 
 ## PrefabList.GetSegment(ushort) Method
 
@@ -17,5 +17,5 @@ public FancadeLoaderLib.PrefabSegment GetSegment(ushort id);
 Id of the segment to get.
 
 #### Returns
-[PrefabSegment](PrefabSegment.md 'FancadeLoaderLib.PrefabSegment')  
+[PrefabSegment](PrefabSegment 'FancadeLoaderLib.PrefabSegment')  
 The segment with the specified id.

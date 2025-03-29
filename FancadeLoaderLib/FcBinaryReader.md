@@ -1,5 +1,5 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib')
 
 ## FcBinaryReader Class
 
@@ -16,24 +16,24 @@ Implements [System.IDisposable](https://docs.microsoft.com/en-us/dotnet/api/Syst
 
 | Constructors | |
 | :--- | :--- |
-| [FcBinaryReader(byte[])](FcBinaryReader.FcBinaryReader(byte[]).md 'FancadeLoaderLib.FcBinaryReader.FcBinaryReader(byte[])') | Initializes a new instance of the [FcBinaryReader](FcBinaryReader.md 'FancadeLoaderLib.FcBinaryReader') class. |
-| [FcBinaryReader(string)](FcBinaryReader.FcBinaryReader(string).md 'FancadeLoaderLib.FcBinaryReader.FcBinaryReader(string)') | Initializes a new instance of the [FcBinaryReader](FcBinaryReader.md 'FancadeLoaderLib.FcBinaryReader') class. |
-| [FcBinaryReader(Stream)](FcBinaryReader.FcBinaryReader(Stream).md 'FancadeLoaderLib.FcBinaryReader.FcBinaryReader(System.IO.Stream)') | Initializes a new instance of the [FcBinaryReader](FcBinaryReader.md 'FancadeLoaderLib.FcBinaryReader') class. |
-| [FcBinaryReader(Stream, bool)](FcBinaryReader.FcBinaryReader(Stream,bool).md 'FancadeLoaderLib.FcBinaryReader.FcBinaryReader(System.IO.Stream, bool)') | Initializes a new instance of the [FcBinaryReader](FcBinaryReader.md 'FancadeLoaderLib.FcBinaryReader') class. |
+| [FcBinaryReader(byte[])](FcBinaryReader.FcBinaryReader(byte[]).md 'FancadeLoaderLib.FcBinaryReader.FcBinaryReader(byte[])') | Initializes a new instance of the [FcBinaryReader](FcBinaryReader 'FancadeLoaderLib.FcBinaryReader') class. |
+| [FcBinaryReader(string)](FcBinaryReader.FcBinaryReader(string).md 'FancadeLoaderLib.FcBinaryReader.FcBinaryReader(string)') | Initializes a new instance of the [FcBinaryReader](FcBinaryReader 'FancadeLoaderLib.FcBinaryReader') class. |
+| [FcBinaryReader(Stream)](FcBinaryReader.FcBinaryReader(Stream).md 'FancadeLoaderLib.FcBinaryReader.FcBinaryReader(System.IO.Stream)') | Initializes a new instance of the [FcBinaryReader](FcBinaryReader 'FancadeLoaderLib.FcBinaryReader') class. |
+| [FcBinaryReader(Stream, bool)](FcBinaryReader.FcBinaryReader(Stream,bool).md 'FancadeLoaderLib.FcBinaryReader.FcBinaryReader(System.IO.Stream, bool)') | Initializes a new instance of the [FcBinaryReader](FcBinaryReader 'FancadeLoaderLib.FcBinaryReader') class. |
 
 | Fields | |
 | :--- | :--- |
-| [Stream](FcBinaryReader.Stream.md 'FancadeLoaderLib.FcBinaryReader.Stream') | The underlying stream. |
+| [Stream](FcBinaryReader.Stream 'FancadeLoaderLib.FcBinaryReader.Stream') | The underlying stream. |
 
 | Properties | |
 | :--- | :--- |
-| [BytesLeft](FcBinaryReader.BytesLeft.md 'FancadeLoaderLib.FcBinaryReader.BytesLeft') | Gets the number if bytes left in [Stream](FcBinaryReader.Stream.md 'FancadeLoaderLib.FcBinaryReader.Stream'). |
-| [Length](FcBinaryReader.Length.md 'FancadeLoaderLib.FcBinaryReader.Length') | Gets the length of [Stream](FcBinaryReader.Stream.md 'FancadeLoaderLib.FcBinaryReader.Stream'). |
-| [Position](FcBinaryReader.Position.md 'FancadeLoaderLib.FcBinaryReader.Position') | Gets or sets the current position in [Stream](FcBinaryReader.Stream.md 'FancadeLoaderLib.FcBinaryReader.Stream'). |
+| [BytesLeft](FcBinaryReader.BytesLeft 'FancadeLoaderLib.FcBinaryReader.BytesLeft') | Gets the number if bytes left in [Stream](FcBinaryReader.Stream 'FancadeLoaderLib.FcBinaryReader.Stream'). |
+| [Length](FcBinaryReader.Length 'FancadeLoaderLib.FcBinaryReader.Length') | Gets the length of [Stream](FcBinaryReader.Stream 'FancadeLoaderLib.FcBinaryReader.Stream'). |
+| [Position](FcBinaryReader.Position 'FancadeLoaderLib.FcBinaryReader.Position') | Gets or sets the current position in [Stream](FcBinaryReader.Stream 'FancadeLoaderLib.FcBinaryReader.Stream'). |
 
 | Methods | |
 | :--- | :--- |
-| [Dispose()](FcBinaryReader.Dispose().md 'FancadeLoaderLib.FcBinaryReader.Dispose()') | Releases all the resources used by the [FcBinaryReader](FcBinaryReader.md 'FancadeLoaderLib.FcBinaryReader'). |
+| [Dispose()](FcBinaryReader.Dispose().md 'FancadeLoaderLib.FcBinaryReader.Dispose()') | Releases all the resources used by the [FcBinaryReader](FcBinaryReader 'FancadeLoaderLib.FcBinaryReader'). |
 | [ReadBytes(int)](FcBinaryReader.ReadBytes(int).md 'FancadeLoaderLib.FcBinaryReader.ReadBytes(int)') | Reads an array from the underlying stream. |
 | [ReadFloat()](FcBinaryReader.ReadFloat().md 'FancadeLoaderLib.FcBinaryReader.ReadFloat()') | Reads a single from the underlying stream. |
 | [ReadInt16()](FcBinaryReader.ReadInt16().md 'FancadeLoaderLib.FcBinaryReader.ReadInt16()') | Reads an int16 from the underlying stream. |
@@ -51,4 +51,4 @@ Implements [System.IDisposable](https://docs.microsoft.com/en-us/dotnet/api/Syst
 | [ReadVec3I()](FcBinaryReader.ReadVec3I().md 'FancadeLoaderLib.FcBinaryReader.ReadVec3I()') | Reads a int3 from the underlying stream. |
 | [ReadVec3S()](FcBinaryReader.ReadVec3S().md 'FancadeLoaderLib.FcBinaryReader.ReadVec3S()') | Reads a short3 from the underlying stream. |
 | [ReadVec3US()](FcBinaryReader.ReadVec3US().md 'FancadeLoaderLib.FcBinaryReader.ReadVec3US()') | Reads a ushort3 from the underlying stream. |
-| [Reset()](FcBinaryReader.Reset().md 'FancadeLoaderLib.FcBinaryReader.Reset()') | Sets position of [Stream](FcBinaryReader.Stream.md 'FancadeLoaderLib.FcBinaryReader.Stream') to 0. |
+| [Reset()](FcBinaryReader.Reset().md 'FancadeLoaderLib.FcBinaryReader.Reset()') | Sets position of [Stream](FcBinaryReader.Stream 'FancadeLoaderLib.FcBinaryReader.Stream') to 0. |

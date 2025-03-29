@@ -1,9 +1,9 @@
-#### [FancadeLoaderLib](index.md 'index')
-### [FancadeLoaderLib](FancadeLoaderLib.md 'FancadeLoaderLib').[PrefabList](PrefabList.md 'FancadeLoaderLib.PrefabList')
+﻿#### [FancadeLoaderLib](index 'index')
+### [FancadeLoaderLib](FancadeLoaderLib 'FancadeLoaderLib').[PrefabList](PrefabList 'FancadeLoaderLib.PrefabList')
 
 ## PrefabList.IdOffset Property
 
-Gets or sets the id offset of this list, [CurrentNumbStockPrefabs](RawGame.CurrentNumbStockPrefabs.md 'FancadeLoaderLib.Raw.RawGame.CurrentNumbStockPrefabs') by default.  
+Gets or sets the id offset of this list, [CurrentNumbStockPrefabs](RawGame.CurrentNumbStockPrefabs 'FancadeLoaderLib.Raw.RawGame.CurrentNumbStockPrefabs') by default.  
 Specifies the lowest prefab id.
 
 ```csharp
