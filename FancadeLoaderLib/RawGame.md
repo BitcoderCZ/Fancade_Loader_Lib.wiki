@@ -13,8 +13,8 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 
 | Constructors | |
 | :--- | :--- |
-| [RawGame(string)](RawGame.RawGame(string).md 'FancadeLoaderLib.Raw.RawGame.RawGame(string)') | Initializes a new instance of the [RawGame](RawGame 'FancadeLoaderLib.Raw.RawGame') class. |
-| [RawGame(string, string, string, ushort, List&lt;RawPrefab&gt;)](RawGame.RawGame(string,string,string,ushort,List_RawPrefab_).md 'FancadeLoaderLib.Raw.RawGame.RawGame(string, string, string, ushort, System.Collections.Generic.List<FancadeLoaderLib.Raw.RawPrefab>)') | Initializes a new instance of the [RawGame](RawGame 'FancadeLoaderLib.Raw.RawGame') class. |
+| [RawGame(string)](RawGame.RawGame(string) 'FancadeLoaderLib.Raw.RawGame.RawGame(string)') | Initializes a new instance of the [RawGame](RawGame 'FancadeLoaderLib.Raw.RawGame') class. |
+| [RawGame(string, string, string, ushort, List&lt;RawPrefab&gt;)](RawGame.RawGame(string,string,string,ushort,List_RawPrefab_) 'FancadeLoaderLib.Raw.RawGame.RawGame(string, string, string, ushort, System.Collections.Generic.List<FancadeLoaderLib.Raw.RawPrefab>)') | Initializes a new instance of the [RawGame](RawGame 'FancadeLoaderLib.Raw.RawGame') class. |
 
 | Fields | |
 | :--- | :--- |
@@ -28,9 +28,9 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 
 | Methods | |
 | :--- | :--- |
-| [Load(FcBinaryReader)](RawGame.Load(FcBinaryReader).md 'FancadeLoaderLib.Raw.RawGame.Load(FancadeLoaderLib.FcBinaryReader)') | Loads a [RawGame](RawGame 'FancadeLoaderLib.Raw.RawGame') from a [FcBinaryReader](FcBinaryReader 'FancadeLoaderLib.FcBinaryReader'). |
-| [LoadCompressed(Stream)](RawGame.LoadCompressed(Stream).md 'FancadeLoaderLib.Raw.RawGame.LoadCompressed(System.IO.Stream)') | Loads a [RawGame](RawGame 'FancadeLoaderLib.Raw.RawGame') from a zlib compressed [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream'). |
-| [LoadInfoCompressed(Stream)](RawGame.LoadInfoCompressed(Stream).md 'FancadeLoaderLib.Raw.RawGame.LoadInfoCompressed(System.IO.Stream)') | Loads the info about a game from a compressed stream. |
-| [Save(FcBinaryWriter)](RawGame.Save(FcBinaryWriter).md 'FancadeLoaderLib.Raw.RawGame.Save(FancadeLoaderLib.FcBinaryWriter)') | Writes a [RawPrefab](RawPrefab 'FancadeLoaderLib.Raw.RawPrefab') into a [FcBinaryWriter](FcBinaryWriter 'FancadeLoaderLib.FcBinaryWriter'). |
-| [SaveCompressed(Stream)](RawGame.SaveCompressed(Stream).md 'FancadeLoaderLib.Raw.RawGame.SaveCompressed(System.IO.Stream)') | Writes and compresses a [RawPrefab](RawPrefab 'FancadeLoaderLib.Raw.RawPrefab') into a [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream'). |
-| [ToString()](RawGame.ToString().md 'FancadeLoaderLib.Raw.RawGame.ToString()') | Returns the string representation of the current instance. |
+| [Load(FcBinaryReader)](RawGame.Load(FcBinaryReader) 'FancadeLoaderLib.Raw.RawGame.Load(FancadeLoaderLib.FcBinaryReader)') | Loads a [RawGame](RawGame 'FancadeLoaderLib.Raw.RawGame') from a [FcBinaryReader](FcBinaryReader 'FancadeLoaderLib.FcBinaryReader'). |
+| [LoadCompressed(Stream)](RawGame.LoadCompressed(Stream) 'FancadeLoaderLib.Raw.RawGame.LoadCompressed(System.IO.Stream)') | Loads a [RawGame](RawGame 'FancadeLoaderLib.Raw.RawGame') from a zlib compressed [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream'). |
+| [LoadInfoCompressed(Stream)](RawGame.LoadInfoCompressed(Stream) 'FancadeLoaderLib.Raw.RawGame.LoadInfoCompressed(System.IO.Stream)') | Loads the info about a game from a compressed stream. |
+| [Save(FcBinaryWriter)](RawGame.Save(FcBinaryWriter) 'FancadeLoaderLib.Raw.RawGame.Save(FancadeLoaderLib.FcBinaryWriter)') | Writes a [RawPrefab](RawPrefab 'FancadeLoaderLib.Raw.RawPrefab') into a [FcBinaryWriter](FcBinaryWriter 'FancadeLoaderLib.FcBinaryWriter'). |
+| [SaveCompressed(Stream)](RawGame.SaveCompressed(Stream) 'FancadeLoaderLib.Raw.RawGame.SaveCompressed(System.IO.Stream)') | Writes and compresses a [RawPrefab](RawPrefab 'FancadeLoaderLib.Raw.RawPrefab') into a [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream'). |
+| [ToString()](RawGame.ToString() 'FancadeLoaderLib.Raw.RawGame.ToString()') | Returns the string representation of the current instance. |

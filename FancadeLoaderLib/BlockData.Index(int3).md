@@ -3,7 +3,7 @@
 
 ## BlockData.Index(int3) Method
 
-Converts [pos](BlockData.Index(int3).md#FancadeLoaderLib.BlockData.Index(MathUtils.Vectors.int3).pos 'FancadeLoaderLib.BlockData.Index(MathUtils.Vectors.int3).pos') into an index.
+Converts [pos](BlockData.Index(int3)#FancadeLoaderLib.BlockData.Index(MathUtils.Vectors.int3).pos 'FancadeLoaderLib.BlockData.Index(MathUtils.Vectors.int3).pos') into an index.
 
 ```csharp
 public int Index(MathUtils.Vectors.int3 pos);

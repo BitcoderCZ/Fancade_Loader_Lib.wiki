@@ -13,5 +13,5 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 
 | Methods | |
 | :--- | :--- |
-| [ToPartial(this Prefab)](PartialPrefabUtils.ToPartial(thisPrefab).md 'FancadeLoaderLib.Partial.PartialPrefabUtils.ToPartial(this FancadeLoaderLib.Prefab)') | Coverts a [Prefab](Prefab 'FancadeLoaderLib.Prefab') to [PartialPrefab](PartialPrefab 'FancadeLoaderLib.Partial.PartialPrefab'). |
-| [ToPartial(this PrefabList)](PartialPrefabUtils.ToPartial(thisPrefabList).md 'FancadeLoaderLib.Partial.PartialPrefabUtils.ToPartial(this FancadeLoaderLib.PrefabList)') | Coverts a [PrefabList](PrefabList 'FancadeLoaderLib.PrefabList') to [PartialPrefabList](PartialPrefabList 'FancadeLoaderLib.Partial.PartialPrefabList'). |
+| [ToPartial(this Prefab)](PartialPrefabUtils.ToPartial(thisPrefab) 'FancadeLoaderLib.Partial.PartialPrefabUtils.ToPartial(this FancadeLoaderLib.Prefab)') | Coverts a [Prefab](Prefab 'FancadeLoaderLib.Prefab') to [PartialPrefab](PartialPrefab 'FancadeLoaderLib.Partial.PartialPrefab'). |
+| [ToPartial(this PrefabList)](PartialPrefabUtils.ToPartial(thisPrefabList) 'FancadeLoaderLib.Partial.PartialPrefabUtils.ToPartial(this FancadeLoaderLib.PrefabList)') | Coverts a [PrefabList](PrefabList 'FancadeLoaderLib.PrefabList') to [PartialPrefabList](PartialPrefabList 'FancadeLoaderLib.Partial.PartialPrefabList'). |

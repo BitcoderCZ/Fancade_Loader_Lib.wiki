@@ -18,4 +18,4 @@ The index to convert.
 
 #### Returns
 [MathUtils.Vectors.int3](https://docs.microsoft.com/en-us/dotnet/api/MathUtils.Vectors.int3 'MathUtils.Vectors.int3')  
-Position interpretation of [index](BlockData.Index(int).md#FancadeLoaderLib.BlockData.Index(int).index 'FancadeLoaderLib.BlockData.Index(int).index').
+Position interpretation of [index](BlockData.Index(int)#FancadeLoaderLib.BlockData.Index(int).index 'FancadeLoaderLib.BlockData.Index(int).index').

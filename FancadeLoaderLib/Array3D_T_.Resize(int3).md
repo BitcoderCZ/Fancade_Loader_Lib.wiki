@@ -19,4 +19,4 @@ The new size.
 #### Exceptions
 
 [System.ArgumentOutOfRangeException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException')  
-Thrown when [newSize](Array3D_T_.Resize(int3).md#FancadeLoaderLib.Array3D_T_.Resize(MathUtils.Vectors.int3).newSize 'FancadeLoaderLib.Array3D<T>.Resize(MathUtils.Vectors.int3).newSize') is negative.
+Thrown when [newSize](Array3D_T_.Resize(int3)#FancadeLoaderLib.Array3D_T_.Resize(MathUtils.Vectors.int3).newSize 'FancadeLoaderLib.Array3D<T>.Resize(MathUtils.Vectors.int3).newSize') is negative.

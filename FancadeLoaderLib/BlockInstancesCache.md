@@ -17,7 +17,7 @@ Implements [System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.c
 
 | Constructors | |
 | :--- | :--- |
-| [BlockInstancesCache(IEnumerable&lt;Prefab&gt;, ushort)](BlockInstancesCache.BlockInstancesCache(IEnumerable_Prefab_,ushort).md 'FancadeLoaderLib.BlockInstancesCache.BlockInstancesCache(System.Collections.Generic.IEnumerable<FancadeLoaderLib.Prefab>, ushort)') | Initializes a new instance of the [BlockInstancesCache](BlockInstancesCache 'FancadeLoaderLib.BlockInstancesCache') class. |
+| [BlockInstancesCache(IEnumerable&lt;Prefab&gt;, ushort)](BlockInstancesCache.BlockInstancesCache(IEnumerable_Prefab_,ushort) 'FancadeLoaderLib.BlockInstancesCache.BlockInstancesCache(System.Collections.Generic.IEnumerable<FancadeLoaderLib.Prefab>, ushort)') | Initializes a new instance of the [BlockInstancesCache](BlockInstancesCache 'FancadeLoaderLib.BlockInstancesCache') class. |
 
 | Properties | |
 | :--- | :--- |
@@ -26,8 +26,8 @@ Implements [System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.c
 
 | Methods | |
 | :--- | :--- |
-| [GetEnumerator()](BlockInstancesCache.GetEnumerator().md 'FancadeLoaderLib.BlockInstancesCache.GetEnumerator()') | Returns an enumerator that iterates through the collection. |
+| [GetEnumerator()](BlockInstancesCache.GetEnumerator() 'FancadeLoaderLib.BlockInstancesCache.GetEnumerator()') | Returns an enumerator that iterates through the collection. |
 
 | Explicit Interface Implementations | |
 | :--- | :--- |
-| [System.Collections.IEnumerable.GetEnumerator()](BlockInstancesCache.System.Collections.IEnumerable.GetEnumerator().md 'FancadeLoaderLib.BlockInstancesCache.System.Collections.IEnumerable.GetEnumerator()') | Returns an enumerator that iterates through a collection. |
+| [System.Collections.IEnumerable.GetEnumerator()](BlockInstancesCache.System.Collections.IEnumerable.GetEnumerator() 'FancadeLoaderLib.BlockInstancesCache.System.Collections.IEnumerable.GetEnumerator()') | Returns an enumerator that iterates through a collection. |

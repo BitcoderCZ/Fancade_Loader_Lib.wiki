@@ -13,5 +13,5 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 
 | Constructors | |
 | :--- | :--- |
-| [BlockObstructedException()](BlockObstructedException.BlockObstructedException().md 'FancadeLoaderLib.Exceptions.BlockObstructedException.BlockObstructedException()') | Initializes a new instance of the [BlockObstructedException](BlockObstructedException 'FancadeLoaderLib.Exceptions.BlockObstructedException') class. |
-| [BlockObstructedException(string)](BlockObstructedException.BlockObstructedException(string).md 'FancadeLoaderLib.Exceptions.BlockObstructedException.BlockObstructedException(string)') | Initializes a new instance of the [BlockObstructedException](BlockObstructedException 'FancadeLoaderLib.Exceptions.BlockObstructedException') class with a specified error message. |
+| [BlockObstructedException()](BlockObstructedException.BlockObstructedException() 'FancadeLoaderLib.Exceptions.BlockObstructedException.BlockObstructedException()') | Initializes a new instance of the [BlockObstructedException](BlockObstructedException 'FancadeLoaderLib.Exceptions.BlockObstructedException') class. |
+| [BlockObstructedException(string)](BlockObstructedException.BlockObstructedException(string) 'FancadeLoaderLib.Exceptions.BlockObstructedException.BlockObstructedException(string)') | Initializes a new instance of the [BlockObstructedException](BlockObstructedException 'FancadeLoaderLib.Exceptions.BlockObstructedException') class with a specified error message. |

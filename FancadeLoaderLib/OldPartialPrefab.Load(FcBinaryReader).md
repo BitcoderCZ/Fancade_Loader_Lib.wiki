@@ -18,4 +18,4 @@ The reader to read the [OldPartialPrefab](OldPartialPrefab 'FancadeLoaderLib.Par
 
 #### Returns
 [OldPartialPrefab](OldPartialPrefab 'FancadeLoaderLib.Partial.OldPartialPrefab')  
-A [OldPartialPrefab](OldPartialPrefab 'FancadeLoaderLib.Partial.OldPartialPrefab') read from [reader](OldPartialPrefab.Load(FcBinaryReader).md#FancadeLoaderLib.Partial.OldPartialPrefab.Load(FancadeLoaderLib.FcBinaryReader).reader 'FancadeLoaderLib.Partial.OldPartialPrefab.Load(FancadeLoaderLib.FcBinaryReader).reader').
+A [OldPartialPrefab](OldPartialPrefab 'FancadeLoaderLib.Partial.OldPartialPrefab') read from [reader](OldPartialPrefab.Load(FcBinaryReader)#FancadeLoaderLib.Partial.OldPartialPrefab.Load(FancadeLoaderLib.FcBinaryReader).reader 'FancadeLoaderLib.Partial.OldPartialPrefab.Load(FancadeLoaderLib.FcBinaryReader).reader').

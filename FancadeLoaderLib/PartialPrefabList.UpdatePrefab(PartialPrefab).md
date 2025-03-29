@@ -3,7 +3,7 @@
 
 ## PartialPrefabList.UpdatePrefab(PartialPrefab) Method
 
-Changes the prefab at the specified id to [value](PartialPrefabList.UpdatePrefab(PartialPrefab).md#FancadeLoaderLib.Partial.PartialPrefabList.UpdatePrefab(FancadeLoaderLib.Partial.PartialPrefab).value 'FancadeLoaderLib.Partial.PartialPrefabList.UpdatePrefab(FancadeLoaderLib.Partial.PartialPrefab).value').
+Changes the prefab at the specified id to [value](PartialPrefabList.UpdatePrefab(PartialPrefab)#FancadeLoaderLib.Partial.PartialPrefabList.UpdatePrefab(FancadeLoaderLib.Partial.PartialPrefab).value 'FancadeLoaderLib.Partial.PartialPrefabList.UpdatePrefab(FancadeLoaderLib.Partial.PartialPrefab).value').
 
 ```csharp
 public void UpdatePrefab(FancadeLoaderLib.Partial.PartialPrefab value);

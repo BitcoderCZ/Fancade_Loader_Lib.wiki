@@ -3,7 +3,7 @@
 
 ## BlockData.GetBlockOrNull(int3) Method
 
-Gets the block at the specified position or [null](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/null 'https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/null'), if [pos](BlockData.GetBlockOrNull(int3).md#FancadeLoaderLib.BlockData.GetBlockOrNull(MathUtils.Vectors.int3).pos 'FancadeLoaderLib.BlockData.GetBlockOrNull(MathUtils.Vectors.int3).pos') is out of bounds.
+Gets the block at the specified position or [null](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/null 'https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/null'), if [pos](BlockData.GetBlockOrNull(int3)#FancadeLoaderLib.BlockData.GetBlockOrNull(MathUtils.Vectors.int3).pos 'FancadeLoaderLib.BlockData.GetBlockOrNull(MathUtils.Vectors.int3).pos') is out of bounds.
 
 ```csharp
 public System.Nullable<ushort> GetBlockOrNull(MathUtils.Vectors.int3 pos);

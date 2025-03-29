@@ -6,7 +6,7 @@ Get-ChildItem -Path $directoryPath -File -Filter "*.md" -Recurse | ForEach-Objec
     $filePath = $_.FullName
     $content = Get-Content -LiteralPath $filePath -Raw
     
-    $updatedContent = $content -replace '\(([^\)]+)\.md(\s+.*?)?\)', '($1$2)'
+    $updatedContent = $content -replace '(\.md)', ''
     
     [System.IO.File]::WriteAllText($filePath, $updatedContent, [System.Text.Encoding]::UTF8)
 }

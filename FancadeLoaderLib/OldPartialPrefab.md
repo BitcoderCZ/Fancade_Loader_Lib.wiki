@@ -9,7 +9,7 @@ internal readonly struct OldPartialPrefab
 
 | Constructors | |
 | :--- | :--- |
-| [OldPartialPrefab(string, PrefabType, ushort, byte3)](OldPartialPrefab.OldPartialPrefab(string,PrefabType,ushort,byte3).md 'FancadeLoaderLib.Partial.OldPartialPrefab.OldPartialPrefab(string, FancadeLoaderLib.PrefabType, ushort, MathUtils.Vectors.byte3)') | Initializes a new instance of the [OldPartialPrefab](OldPartialPrefab 'FancadeLoaderLib.Partial.OldPartialPrefab') struct. |
+| [OldPartialPrefab(string, PrefabType, ushort, byte3)](OldPartialPrefab.OldPartialPrefab(string,PrefabType,ushort,byte3) 'FancadeLoaderLib.Partial.OldPartialPrefab.OldPartialPrefab(string, FancadeLoaderLib.PrefabType, ushort, MathUtils.Vectors.byte3)') | Initializes a new instance of the [OldPartialPrefab](OldPartialPrefab 'FancadeLoaderLib.Partial.OldPartialPrefab') struct. |
 
 | Fields | |
 | :--- | :--- |
@@ -24,5 +24,5 @@ internal readonly struct OldPartialPrefab
 
 | Methods | |
 | :--- | :--- |
-| [Load(FcBinaryReader)](OldPartialPrefab.Load(FcBinaryReader).md 'FancadeLoaderLib.Partial.OldPartialPrefab.Load(FancadeLoaderLib.FcBinaryReader)') | Loads a [OldPartialPrefab](OldPartialPrefab 'FancadeLoaderLib.Partial.OldPartialPrefab') from a [FcBinaryReader](FcBinaryReader 'FancadeLoaderLib.FcBinaryReader'). |
-| [Save(FcBinaryWriter)](OldPartialPrefab.Save(FcBinaryWriter).md 'FancadeLoaderLib.Partial.OldPartialPrefab.Save(FancadeLoaderLib.FcBinaryWriter)') | Writes a [OldPartialPrefab](OldPartialPrefab 'FancadeLoaderLib.Partial.OldPartialPrefab') into a [FcBinaryWriter](FcBinaryWriter 'FancadeLoaderLib.FcBinaryWriter'). |
+| [Load(FcBinaryReader)](OldPartialPrefab.Load(FcBinaryReader) 'FancadeLoaderLib.Partial.OldPartialPrefab.Load(FancadeLoaderLib.FcBinaryReader)') | Loads a [OldPartialPrefab](OldPartialPrefab 'FancadeLoaderLib.Partial.OldPartialPrefab') from a [FcBinaryReader](FcBinaryReader 'FancadeLoaderLib.FcBinaryReader'). |
+| [Save(FcBinaryWriter)](OldPartialPrefab.Save(FcBinaryWriter) 'FancadeLoaderLib.Partial.OldPartialPrefab.Save(FancadeLoaderLib.FcBinaryWriter)') | Writes a [OldPartialPrefab](OldPartialPrefab 'FancadeLoaderLib.Partial.OldPartialPrefab') into a [FcBinaryWriter](FcBinaryWriter 'FancadeLoaderLib.FcBinaryWriter'). |

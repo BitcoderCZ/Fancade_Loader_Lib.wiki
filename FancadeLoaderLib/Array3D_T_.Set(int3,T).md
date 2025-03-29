@@ -18,6 +18,6 @@ Position of the item.
 
 <a name='FancadeLoaderLib.Array3D_T_.Set(MathUtils.Vectors.int3,T).value'></a>
 
-`value` [T](Array3D_T_.md#FancadeLoaderLib.Array3D_T_.T 'FancadeLoaderLib.Array3D<T>.T')
+`value` [T](Array3D_T_#FancadeLoaderLib.Array3D_T_.T 'FancadeLoaderLib.Array3D<T>.T')
 
 The value to set at the specified position.

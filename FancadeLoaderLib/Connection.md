@@ -19,7 +19,7 @@ When connected to a prefab, [From](Connection.From 'FancadeLoaderLib.Connection.
 
 | Constructors | |
 | :--- | :--- |
-| [Connection(ushort3, ushort3, ushort3, ushort3)](Connection.Connection(ushort3,ushort3,ushort3,ushort3).md 'FancadeLoaderLib.Connection.Connection(MathUtils.Vectors.ushort3, MathUtils.Vectors.ushort3, MathUtils.Vectors.ushort3, MathUtils.Vectors.ushort3)') | Initializes a new instance of the [Connection](Connection 'FancadeLoaderLib.Connection') struct. |
+| [Connection(ushort3, ushort3, ushort3, ushort3)](Connection.Connection(ushort3,ushort3,ushort3,ushort3) 'FancadeLoaderLib.Connection.Connection(MathUtils.Vectors.ushort3, MathUtils.Vectors.ushort3, MathUtils.Vectors.ushort3, MathUtils.Vectors.ushort3)') | Initializes a new instance of the [Connection](Connection 'FancadeLoaderLib.Connection') struct. |
 
 | Fields | |
 | :--- | :--- |
@@ -30,13 +30,13 @@ When connected to a prefab, [From](Connection.From 'FancadeLoaderLib.Connection.
 
 | Methods | |
 | :--- | :--- |
-| [Equals(object)](Connection.Equals(object).md 'FancadeLoaderLib.Connection.Equals(object)') | Indicates whether this instance and a specified object are equal. |
-| [GetHashCode()](Connection.GetHashCode().md 'FancadeLoaderLib.Connection.GetHashCode()') | Returns the hash code for this instance. |
-| [Load(FcBinaryReader)](Connection.Load(FcBinaryReader).md 'FancadeLoaderLib.Connection.Load(FancadeLoaderLib.FcBinaryReader)') | Loads a [Connection](Connection 'FancadeLoaderLib.Connection') from a [FcBinaryReader](FcBinaryReader 'FancadeLoaderLib.FcBinaryReader'). |
-| [Save(FcBinaryWriter)](Connection.Save(FcBinaryWriter).md 'FancadeLoaderLib.Connection.Save(FancadeLoaderLib.FcBinaryWriter)') | Writes a [Connection](Connection 'FancadeLoaderLib.Connection') into a [FcBinaryWriter](FcBinaryWriter 'FancadeLoaderLib.FcBinaryWriter'). |
-| [ToString()](Connection.ToString().md 'FancadeLoaderLib.Connection.ToString()') | Returns the string representation of the current instance. |
+| [Equals(object)](Connection.Equals(object) 'FancadeLoaderLib.Connection.Equals(object)') | Indicates whether this instance and a specified object are equal. |
+| [GetHashCode()](Connection.GetHashCode() 'FancadeLoaderLib.Connection.GetHashCode()') | Returns the hash code for this instance. |
+| [Load(FcBinaryReader)](Connection.Load(FcBinaryReader) 'FancadeLoaderLib.Connection.Load(FancadeLoaderLib.FcBinaryReader)') | Loads a [Connection](Connection 'FancadeLoaderLib.Connection') from a [FcBinaryReader](FcBinaryReader 'FancadeLoaderLib.FcBinaryReader'). |
+| [Save(FcBinaryWriter)](Connection.Save(FcBinaryWriter) 'FancadeLoaderLib.Connection.Save(FancadeLoaderLib.FcBinaryWriter)') | Writes a [Connection](Connection 'FancadeLoaderLib.Connection') into a [FcBinaryWriter](FcBinaryWriter 'FancadeLoaderLib.FcBinaryWriter'). |
+| [ToString()](Connection.ToString() 'FancadeLoaderLib.Connection.ToString()') | Returns the string representation of the current instance. |
 
 | Operators | |
 | :--- | :--- |
-| [operator ==(Connection, Connection)](Connection.operator(Connection,Connection).md 'FancadeLoaderLib.Connection.op_Equality(FancadeLoaderLib.Connection, FancadeLoaderLib.Connection)') | Returns a value that indicates whether the 2 [Connection](Connection 'FancadeLoaderLib.Connection')s are equal. |
-| [operator !=(Connection, Connection)](Connection.operator!(Connection,Connection).md 'FancadeLoaderLib.Connection.op_Inequality(FancadeLoaderLib.Connection, FancadeLoaderLib.Connection)') | Returns a value that indicates whether the 2 [Connection](Connection 'FancadeLoaderLib.Connection')s are not equal. |
+| [operator ==(Connection, Connection)](Connection.operator(Connection,Connection) 'FancadeLoaderLib.Connection.op_Equality(FancadeLoaderLib.Connection, FancadeLoaderLib.Connection)') | Returns a value that indicates whether the 2 [Connection](Connection 'FancadeLoaderLib.Connection')s are equal. |
+| [operator !=(Connection, Connection)](Connection.operator!(Connection,Connection) 'FancadeLoaderLib.Connection.op_Inequality(FancadeLoaderLib.Connection, FancadeLoaderLib.Connection)') | Returns a value that indicates whether the 2 [Connection](Connection 'FancadeLoaderLib.Connection')s are not equal. |

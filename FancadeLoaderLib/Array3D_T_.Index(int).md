@@ -18,4 +18,4 @@ The index to convert.
 
 #### Returns
 [MathUtils.Vectors.int3](https://docs.microsoft.com/en-us/dotnet/api/MathUtils.Vectors.int3 'MathUtils.Vectors.int3')  
-Position interpretation of [index](Array3D_T_.Index(int).md#FancadeLoaderLib.Array3D_T_.Index(int).index 'FancadeLoaderLib.Array3D<T>.Index(int).index').
+Position interpretation of [index](Array3D_T_.Index(int)#FancadeLoaderLib.Array3D_T_.Index(int).index 'FancadeLoaderLib.Array3D<T>.Index(int).index').

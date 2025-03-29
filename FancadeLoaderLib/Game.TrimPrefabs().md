@@ -3,7 +3,7 @@
 
 ## Game.TrimPrefabs() Method
 
-Calls [Trim(bool)](BlockData.Trim(bool).md 'FancadeLoaderLib.BlockData.Trim(bool)') on all prefabs in [Prefabs](Game.Prefabs 'FancadeLoaderLib.Game.Prefabs').
+Calls [Trim(bool)](BlockData.Trim(bool) 'FancadeLoaderLib.BlockData.Trim(bool)') on all prefabs in [Prefabs](Game.Prefabs 'FancadeLoaderLib.Game.Prefabs').
 
 ```csharp
 public void TrimPrefabs();

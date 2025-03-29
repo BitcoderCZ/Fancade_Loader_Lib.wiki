@@ -16,9 +16,9 @@ Implements [System.ICloneable](https://docs.microsoft.com/en-us/dotnet/api/Syste
 
 | Constructors | |
 | :--- | :--- |
-| [PrefabSegment(PrefabSegment)](PrefabSegment.PrefabSegment(PrefabSegment).md 'FancadeLoaderLib.PrefabSegment.PrefabSegment(FancadeLoaderLib.PrefabSegment)') | Initializes a new instance of the [PrefabSegment](PrefabSegment 'FancadeLoaderLib.PrefabSegment') class. |
-| [PrefabSegment(ushort, int3)](PrefabSegment.PrefabSegment(ushort,int3).md 'FancadeLoaderLib.PrefabSegment.PrefabSegment(ushort, MathUtils.Vectors.int3)') | Initializes a new instance of the [PrefabSegment](PrefabSegment 'FancadeLoaderLib.PrefabSegment') class. |
-| [PrefabSegment(ushort, int3, Voxel[])](PrefabSegment.PrefabSegment(ushort,int3,Voxel[]).md 'FancadeLoaderLib.PrefabSegment.PrefabSegment(ushort, MathUtils.Vectors.int3, FancadeLoaderLib.Voxel[])') | Initializes a new instance of the [PrefabSegment](PrefabSegment 'FancadeLoaderLib.PrefabSegment') class. |
+| [PrefabSegment(PrefabSegment)](PrefabSegment.PrefabSegment(PrefabSegment) 'FancadeLoaderLib.PrefabSegment.PrefabSegment(FancadeLoaderLib.PrefabSegment)') | Initializes a new instance of the [PrefabSegment](PrefabSegment 'FancadeLoaderLib.PrefabSegment') class. |
+| [PrefabSegment(ushort, int3)](PrefabSegment.PrefabSegment(ushort,int3) 'FancadeLoaderLib.PrefabSegment.PrefabSegment(ushort, MathUtils.Vectors.int3)') | Initializes a new instance of the [PrefabSegment](PrefabSegment 'FancadeLoaderLib.PrefabSegment') class. |
+| [PrefabSegment(ushort, int3, Voxel[])](PrefabSegment.PrefabSegment(ushort,int3,Voxel[]) 'FancadeLoaderLib.PrefabSegment.PrefabSegment(ushort, MathUtils.Vectors.int3, FancadeLoaderLib.Voxel[])') | Initializes a new instance of the [PrefabSegment](PrefabSegment 'FancadeLoaderLib.PrefabSegment') class. |
 
 | Fields | |
 | :--- | :--- |
@@ -35,13 +35,13 @@ Implements [System.ICloneable](https://docs.microsoft.com/en-us/dotnet/api/Syste
 
 | Methods | |
 | :--- | :--- |
-| [Clone()](PrefabSegment.Clone().md 'FancadeLoaderLib.PrefabSegment.Clone()') | Creates a deep copy of this [PrefabSegment](PrefabSegment 'FancadeLoaderLib.PrefabSegment'). |
-| [IndexVoxels(int3)](PrefabSegment.IndexVoxels(int3).md 'FancadeLoaderLib.PrefabSegment.IndexVoxels(MathUtils.Vectors.int3)') | Converts a 3D index into a 1D index, used to índex into [Voxels](PrefabSegment.Voxels 'FancadeLoaderLib.PrefabSegment.Voxels'). |
-| [VoxelsFromRaw(byte[])](PrefabSegment.VoxelsFromRaw(byte[]).md 'FancadeLoaderLib.PrefabSegment.VoxelsFromRaw(byte[])') | Converts raw voxel data to [Voxel](Voxel 'FancadeLoaderLib.Voxel')s. |
-| [VoxelsFromRaw(ReadOnlySpan&lt;byte&gt;, Span&lt;Voxel&gt;)](PrefabSegment.VoxelsFromRaw(ReadOnlySpan_byte_,Span_Voxel_).md 'FancadeLoaderLib.PrefabSegment.VoxelsFromRaw(System.ReadOnlySpan<byte>, System.Span<FancadeLoaderLib.Voxel>)') | Converts raw voxel data to [Voxel](Voxel 'FancadeLoaderLib.Voxel')s. |
-| [VoxelsToRaw(Voxel[])](PrefabSegment.VoxelsToRaw(Voxel[]).md 'FancadeLoaderLib.PrefabSegment.VoxelsToRaw(FancadeLoaderLib.Voxel[])') | Converts [Voxel](Voxel 'FancadeLoaderLib.Voxel')s to raw voxel data. |
-| [VoxelsToRaw(ReadOnlySpan&lt;Voxel&gt;, Span&lt;byte&gt;)](PrefabSegment.VoxelsToRaw(ReadOnlySpan_Voxel_,Span_byte_).md 'FancadeLoaderLib.PrefabSegment.VoxelsToRaw(System.ReadOnlySpan<FancadeLoaderLib.Voxel>, System.Span<byte>)') | Converts [Voxel](Voxel 'FancadeLoaderLib.Voxel')s to raw voxel data. |
+| [Clone()](PrefabSegment.Clone() 'FancadeLoaderLib.PrefabSegment.Clone()') | Creates a deep copy of this [PrefabSegment](PrefabSegment 'FancadeLoaderLib.PrefabSegment'). |
+| [IndexVoxels(int3)](PrefabSegment.IndexVoxels(int3) 'FancadeLoaderLib.PrefabSegment.IndexVoxels(MathUtils.Vectors.int3)') | Converts a 3D index into a 1D index, used to índex into [Voxels](PrefabSegment.Voxels 'FancadeLoaderLib.PrefabSegment.Voxels'). |
+| [VoxelsFromRaw(byte[])](PrefabSegment.VoxelsFromRaw(byte[]) 'FancadeLoaderLib.PrefabSegment.VoxelsFromRaw(byte[])') | Converts raw voxel data to [Voxel](Voxel 'FancadeLoaderLib.Voxel')s. |
+| [VoxelsFromRaw(ReadOnlySpan&lt;byte&gt;, Span&lt;Voxel&gt;)](PrefabSegment.VoxelsFromRaw(ReadOnlySpan_byte_,Span_Voxel_) 'FancadeLoaderLib.PrefabSegment.VoxelsFromRaw(System.ReadOnlySpan<byte>, System.Span<FancadeLoaderLib.Voxel>)') | Converts raw voxel data to [Voxel](Voxel 'FancadeLoaderLib.Voxel')s. |
+| [VoxelsToRaw(Voxel[])](PrefabSegment.VoxelsToRaw(Voxel[]) 'FancadeLoaderLib.PrefabSegment.VoxelsToRaw(FancadeLoaderLib.Voxel[])') | Converts [Voxel](Voxel 'FancadeLoaderLib.Voxel')s to raw voxel data. |
+| [VoxelsToRaw(ReadOnlySpan&lt;Voxel&gt;, Span&lt;byte&gt;)](PrefabSegment.VoxelsToRaw(ReadOnlySpan_Voxel_,Span_byte_) 'FancadeLoaderLib.PrefabSegment.VoxelsToRaw(System.ReadOnlySpan<FancadeLoaderLib.Voxel>, System.Span<byte>)') | Converts [Voxel](Voxel 'FancadeLoaderLib.Voxel')s to raw voxel data. |
 
 | Explicit Interface Implementations | |
 | :--- | :--- |
-| [System.ICloneable.Clone()](PrefabSegment.System.ICloneable.Clone().md 'FancadeLoaderLib.PrefabSegment.System.ICloneable.Clone()') | Creates a new object that is a copy of the current instance. |
+| [System.ICloneable.Clone()](PrefabSegment.System.ICloneable.Clone() 'FancadeLoaderLib.PrefabSegment.System.ICloneable.Clone()') | Creates a new object that is a copy of the current instance. |

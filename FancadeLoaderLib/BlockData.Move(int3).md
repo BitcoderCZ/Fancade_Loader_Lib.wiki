@@ -19,4 +19,4 @@ public void Move(MathUtils.Vectors.int3 move);
 #### Exceptions
 
 [System.ArgumentOutOfRangeException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException')  
-Thrown when any component of [move](BlockData.Move(int3).md#FancadeLoaderLib.BlockData.Move(MathUtils.Vectors.int3).move 'FancadeLoaderLib.BlockData.Move(MathUtils.Vectors.int3).move') is negative.
+Thrown when any component of [move](BlockData.Move(int3)#FancadeLoaderLib.BlockData.Move(MathUtils.Vectors.int3).move 'FancadeLoaderLib.BlockData.Move(MathUtils.Vectors.int3).move') is negative.

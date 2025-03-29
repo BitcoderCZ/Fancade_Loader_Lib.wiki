@@ -20,4 +20,4 @@ The stream to read from.
 
 `leaveOpen` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
 
-If [stream](FcBinaryReader.FcBinaryReader(Stream,bool).md#FancadeLoaderLib.FcBinaryReader.FcBinaryReader(System.IO.Stream,bool).stream 'FancadeLoaderLib.FcBinaryReader.FcBinaryReader(System.IO.Stream, bool).stream') should be left open after [Dispose()](FcBinaryReader.Dispose().md 'FancadeLoaderLib.FcBinaryReader.Dispose()') is called.
+If [stream](FcBinaryReader.FcBinaryReader(Stream,bool)#FancadeLoaderLib.FcBinaryReader.FcBinaryReader(System.IO.Stream,bool).stream 'FancadeLoaderLib.FcBinaryReader.FcBinaryReader(System.IO.Stream, bool).stream') should be left open after [Dispose()](FcBinaryReader.Dispose() 'FancadeLoaderLib.FcBinaryReader.Dispose()') is called.

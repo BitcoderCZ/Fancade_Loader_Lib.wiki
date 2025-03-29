@@ -18,4 +18,4 @@ The reader to read the [Connection](Connection 'FancadeLoaderLib.Connection') fr
 
 #### Returns
 [Connection](Connection 'FancadeLoaderLib.Connection')  
-A [Connection](Connection 'FancadeLoaderLib.Connection') read from [reader](Connection.Load(FcBinaryReader).md#FancadeLoaderLib.Connection.Load(FancadeLoaderLib.FcBinaryReader).reader 'FancadeLoaderLib.Connection.Load(FancadeLoaderLib.FcBinaryReader).reader').
+A [Connection](Connection 'FancadeLoaderLib.Connection') read from [reader](Connection.Load(FcBinaryReader)#FancadeLoaderLib.Connection.Load(FancadeLoaderLib.FcBinaryReader).reader 'FancadeLoaderLib.Connection.Load(FancadeLoaderLib.FcBinaryReader).reader').

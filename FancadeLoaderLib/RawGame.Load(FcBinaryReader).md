@@ -18,4 +18,4 @@ The reader to read the [RawGame](RawGame 'FancadeLoaderLib.Raw.RawGame') from.
 
 #### Returns
 [RawGame](RawGame 'FancadeLoaderLib.Raw.RawGame')  
-A [RawGame](RawGame 'FancadeLoaderLib.Raw.RawGame') read from [reader](RawGame.Load(FcBinaryReader).md#FancadeLoaderLib.Raw.RawGame.Load(FancadeLoaderLib.FcBinaryReader).reader 'FancadeLoaderLib.Raw.RawGame.Load(FancadeLoaderLib.FcBinaryReader).reader').
+A [RawGame](RawGame 'FancadeLoaderLib.Raw.RawGame') read from [reader](RawGame.Load(FcBinaryReader)#FancadeLoaderLib.Raw.RawGame.Load(FancadeLoaderLib.FcBinaryReader).reader 'FancadeLoaderLib.Raw.RawGame.Load(FancadeLoaderLib.FcBinaryReader).reader').

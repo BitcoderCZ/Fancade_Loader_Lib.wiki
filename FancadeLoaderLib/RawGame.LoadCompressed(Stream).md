@@ -18,4 +18,4 @@ The reader to read the [RawGame](RawGame 'FancadeLoaderLib.Raw.RawGame') from.
 
 #### Returns
 [RawGame](RawGame 'FancadeLoaderLib.Raw.RawGame')  
-A [RawGame](RawGame 'FancadeLoaderLib.Raw.RawGame') read from [stream](RawGame.LoadCompressed(Stream).md#FancadeLoaderLib.Raw.RawGame.LoadCompressed(System.IO.Stream).stream 'FancadeLoaderLib.Raw.RawGame.LoadCompressed(System.IO.Stream).stream').
+A [RawGame](RawGame 'FancadeLoaderLib.Raw.RawGame') read from [stream](RawGame.LoadCompressed(Stream)#FancadeLoaderLib.Raw.RawGame.LoadCompressed(System.IO.Stream).stream 'FancadeLoaderLib.Raw.RawGame.LoadCompressed(System.IO.Stream).stream').

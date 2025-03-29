@@ -13,7 +13,7 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 
 | Constructors | |
 | :--- | :--- |
-| [UnsupportedVersionException(int)](UnsupportedVersionException.UnsupportedVersionException(int).md 'FancadeLoaderLib.Exceptions.UnsupportedVersionException.UnsupportedVersionException(int)') | Initializes a new instance of the [UnsupportedVersionException](UnsupportedVersionException 'FancadeLoaderLib.Exceptions.UnsupportedVersionException') class. |
+| [UnsupportedVersionException(int)](UnsupportedVersionException.UnsupportedVersionException(int) 'FancadeLoaderLib.Exceptions.UnsupportedVersionException.UnsupportedVersionException(int)') | Initializes a new instance of the [UnsupportedVersionException](UnsupportedVersionException 'FancadeLoaderLib.Exceptions.UnsupportedVersionException') class. |
 
 | Properties | |
 | :--- | :--- |

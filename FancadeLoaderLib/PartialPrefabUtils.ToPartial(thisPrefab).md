@@ -18,4 +18,4 @@ The prefab to convert.
 
 #### Returns
 [PartialPrefab](PartialPrefab 'FancadeLoaderLib.Partial.PartialPrefab')  
-[prefab](PartialPrefabUtils.ToPartial(thisPrefab).md#FancadeLoaderLib.Partial.PartialPrefabUtils.ToPartial(thisFancadeLoaderLib.Prefab).prefab 'FancadeLoaderLib.Partial.PartialPrefabUtils.ToPartial(this FancadeLoaderLib.Prefab).prefab') coverted to [PartialPrefab](PartialPrefab 'FancadeLoaderLib.Partial.PartialPrefab').
+[prefab](PartialPrefabUtils.ToPartial(thisPrefab)#FancadeLoaderLib.Partial.PartialPrefabUtils.ToPartial(thisFancadeLoaderLib.Prefab).prefab 'FancadeLoaderLib.Partial.PartialPrefabUtils.ToPartial(this FancadeLoaderLib.Prefab).prefab') coverted to [PartialPrefab](PartialPrefab 'FancadeLoaderLib.Partial.PartialPrefab').

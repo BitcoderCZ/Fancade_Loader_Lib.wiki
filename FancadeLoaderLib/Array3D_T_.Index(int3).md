@@ -3,7 +3,7 @@
 
 ## Array3D<T>.Index(int3) Method
 
-Converts [pos](Array3D_T_.Index(int3).md#FancadeLoaderLib.Array3D_T_.Index(MathUtils.Vectors.int3).pos 'FancadeLoaderLib.Array3D<T>.Index(MathUtils.Vectors.int3).pos') into an index.
+Converts [pos](Array3D_T_.Index(int3)#FancadeLoaderLib.Array3D_T_.Index(MathUtils.Vectors.int3).pos 'FancadeLoaderLib.Array3D<T>.Index(MathUtils.Vectors.int3).pos') into an index.
 
 ```csharp
 public int Index(MathUtils.Vectors.int3 pos);

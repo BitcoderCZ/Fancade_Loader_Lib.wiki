@@ -25,4 +25,4 @@ The new value of this setting.
 #### Exceptions
 
 [System.ArgumentException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentException 'System.ArgumentException')  
-Thrown when [value](PrefabSetting.SetValue(SettingType,object).md#FancadeLoaderLib.PrefabSetting.SetValue(FancadeLoaderLib.SettingType,object).value 'FancadeLoaderLib.PrefabSetting.SetValue(FancadeLoaderLib.SettingType, object).value') is not valid for [type](PrefabSetting.SetValue(SettingType,object).md#FancadeLoaderLib.PrefabSetting.SetValue(FancadeLoaderLib.SettingType,object).type 'FancadeLoaderLib.PrefabSetting.SetValue(FancadeLoaderLib.SettingType, object).type').
+Thrown when [value](PrefabSetting.SetValue(SettingType,object)#FancadeLoaderLib.PrefabSetting.SetValue(FancadeLoaderLib.SettingType,object).value 'FancadeLoaderLib.PrefabSetting.SetValue(FancadeLoaderLib.SettingType, object).value') is not valid for [type](PrefabSetting.SetValue(SettingType,object)#FancadeLoaderLib.PrefabSetting.SetValue(FancadeLoaderLib.SettingType,object).type 'FancadeLoaderLib.PrefabSetting.SetValue(FancadeLoaderLib.SettingType, object).type').

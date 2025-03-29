@@ -18,4 +18,4 @@ The reader to read the [PrefabSetting](PrefabSetting 'FancadeLoaderLib.PrefabSet
 
 #### Returns
 [PrefabSetting](PrefabSetting 'FancadeLoaderLib.PrefabSetting')  
-A [PrefabSetting](PrefabSetting 'FancadeLoaderLib.PrefabSetting') read from [reader](PrefabSetting.Load(FcBinaryReader).md#FancadeLoaderLib.PrefabSetting.Load(FancadeLoaderLib.FcBinaryReader).reader 'FancadeLoaderLib.PrefabSetting.Load(FancadeLoaderLib.FcBinaryReader).reader').
+A [PrefabSetting](PrefabSetting 'FancadeLoaderLib.PrefabSetting') read from [reader](PrefabSetting.Load(FcBinaryReader)#FancadeLoaderLib.PrefabSetting.Load(FancadeLoaderLib.FcBinaryReader).reader 'FancadeLoaderLib.PrefabSetting.Load(FancadeLoaderLib.FcBinaryReader).reader').

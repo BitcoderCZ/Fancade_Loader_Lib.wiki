@@ -18,4 +18,4 @@ The reader to read the [RawPrefab](RawPrefab 'FancadeLoaderLib.Raw.RawPrefab') f
 
 #### Returns
 [RawPrefab](RawPrefab 'FancadeLoaderLib.Raw.RawPrefab')  
-A [RawPrefab](RawPrefab 'FancadeLoaderLib.Raw.RawPrefab') read from [reader](RawPrefab.Load(FcBinaryReader).md#FancadeLoaderLib.Raw.RawPrefab.Load(FancadeLoaderLib.FcBinaryReader).reader 'FancadeLoaderLib.Raw.RawPrefab.Load(FancadeLoaderLib.FcBinaryReader).reader').
+A [RawPrefab](RawPrefab 'FancadeLoaderLib.Raw.RawPrefab') read from [reader](RawPrefab.Load(FcBinaryReader)#FancadeLoaderLib.Raw.RawPrefab.Load(FancadeLoaderLib.FcBinaryReader).reader 'FancadeLoaderLib.Raw.RawPrefab.Load(FancadeLoaderLib.FcBinaryReader).reader').

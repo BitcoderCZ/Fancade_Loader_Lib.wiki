@@ -3,7 +3,7 @@
 
 ## BlockData.EnsureSize(int3) Method
 
-Ensures that the underlying array is at least the size of [size](BlockData.EnsureSize(int3).md#FancadeLoaderLib.BlockData.EnsureSize(MathUtils.Vectors.int3).size 'FancadeLoaderLib.BlockData.EnsureSize(MathUtils.Vectors.int3).size').
+Ensures that the underlying array is at least the size of [size](BlockData.EnsureSize(int3)#FancadeLoaderLib.BlockData.EnsureSize(MathUtils.Vectors.int3).size 'FancadeLoaderLib.BlockData.EnsureSize(MathUtils.Vectors.int3).size').
 
 ```csharp
 public void EnsureSize(MathUtils.Vectors.int3 size);

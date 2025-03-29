@@ -21,4 +21,4 @@ The 3D index.
 The converted 1D index.
 
 ### Remarks
-Does not check that [pos](PrefabSegment.IndexVoxels(int3).md#FancadeLoaderLib.PrefabSegment.IndexVoxels(MathUtils.Vectors.int3).pos 'FancadeLoaderLib.PrefabSegment.IndexVoxels(MathUtils.Vectors.int3).pos') is in bounds.
+Does not check that [pos](PrefabSegment.IndexVoxels(int3)#FancadeLoaderLib.PrefabSegment.IndexVoxels(MathUtils.Vectors.int3).pos 'FancadeLoaderLib.PrefabSegment.IndexVoxels(MathUtils.Vectors.int3).pos') is in bounds.

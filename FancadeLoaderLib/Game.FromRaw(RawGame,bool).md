@@ -20,7 +20,7 @@ The [RawGame](RawGame 'FancadeLoaderLib.Raw.RawGame') to create this [Game](Game
 
 `clonePrefabs` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
 
-If the prefabs should be copied, if [true](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool 'https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool'), [game](Game.FromRaw(RawGame,bool).md#FancadeLoaderLib.Game.FromRaw(FancadeLoaderLib.Raw.RawGame,bool).game 'FancadeLoaderLib.Game.FromRaw(FancadeLoaderLib.Raw.RawGame, bool).game') shouldn't be used anymore.
+If the prefabs should be copied, if [true](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool 'https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool'), [game](Game.FromRaw(RawGame,bool)#FancadeLoaderLib.Game.FromRaw(FancadeLoaderLib.Raw.RawGame,bool).game 'FancadeLoaderLib.Game.FromRaw(FancadeLoaderLib.Raw.RawGame, bool).game') shouldn't be used anymore.
 
 #### Returns
 [Game](Game 'FancadeLoaderLib.Game')  

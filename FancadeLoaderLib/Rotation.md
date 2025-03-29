@@ -14,7 +14,7 @@ Implements [System.IEquatable&lt;](https://docs.microsoft.com/en-us/dotnet/api/S
 
 | Constructors | |
 | :--- | :--- |
-| [Rotation(float3)](Rotation.Rotation(float3).md 'FancadeLoaderLib.Rotation.Rotation(MathUtils.Vectors.float3)') | Initializes a new instance of the [Rotation](Rotation 'FancadeLoaderLib.Rotation') struct. |
+| [Rotation(float3)](Rotation.Rotation(float3) 'FancadeLoaderLib.Rotation.Rotation(MathUtils.Vectors.float3)') | Initializes a new instance of the [Rotation](Rotation 'FancadeLoaderLib.Rotation') struct. |
 
 | Fields | |
 | :--- | :--- |
@@ -22,12 +22,12 @@ Implements [System.IEquatable&lt;](https://docs.microsoft.com/en-us/dotnet/api/S
 
 | Methods | |
 | :--- | :--- |
-| [Equals(object)](Rotation.Equals(object).md 'FancadeLoaderLib.Rotation.Equals(object)') | Indicates whether this instance and a specified object are equal. |
-| [GetHashCode()](Rotation.GetHashCode().md 'FancadeLoaderLib.Rotation.GetHashCode()') | Returns the hash code for this instance. |
+| [Equals(object)](Rotation.Equals(object) 'FancadeLoaderLib.Rotation.Equals(object)') | Indicates whether this instance and a specified object are equal. |
+| [GetHashCode()](Rotation.GetHashCode() 'FancadeLoaderLib.Rotation.GetHashCode()') | Returns the hash code for this instance. |
 
 | Operators | |
 | :--- | :--- |
-| [operator ==(Rotation, Rotation)](Rotation.operator(Rotation,Rotation).md 'FancadeLoaderLib.Rotation.op_Equality(FancadeLoaderLib.Rotation, FancadeLoaderLib.Rotation)') | Returns a value that indicates whether the 2 [Rotation](Rotation 'FancadeLoaderLib.Rotation')s are equal. |
-| [explicit operator Rotation(float3)](Rotation.explicitoperatorRotation(float3).md 'FancadeLoaderLib.Rotation.op_Explicit FancadeLoaderLib.Rotation(MathUtils.Vectors.float3)') | Converts a [MathUtils.Vectors.float3](https://docs.microsoft.com/en-us/dotnet/api/MathUtils.Vectors.float3 'MathUtils.Vectors.float3') to a [Rotation](Rotation 'FancadeLoaderLib.Rotation'). |
-| [explicit operator float3(Rotation)](Rotation.explicitoperatorfloat3(Rotation).md 'FancadeLoaderLib.Rotation.op_Explicit MathUtils.Vectors.float3(FancadeLoaderLib.Rotation)') | Converts a [Rotation](Rotation 'FancadeLoaderLib.Rotation') to a [MathUtils.Vectors.float3](https://docs.microsoft.com/en-us/dotnet/api/MathUtils.Vectors.float3 'MathUtils.Vectors.float3'). |
-| [operator !=(Rotation, Rotation)](Rotation.operator!(Rotation,Rotation).md 'FancadeLoaderLib.Rotation.op_Inequality(FancadeLoaderLib.Rotation, FancadeLoaderLib.Rotation)') | Returns a value that indicates whether the 2 [Rotation](Rotation 'FancadeLoaderLib.Rotation')s are not equal. |
+| [operator ==(Rotation, Rotation)](Rotation.operator(Rotation,Rotation) 'FancadeLoaderLib.Rotation.op_Equality(FancadeLoaderLib.Rotation, FancadeLoaderLib.Rotation)') | Returns a value that indicates whether the 2 [Rotation](Rotation 'FancadeLoaderLib.Rotation')s are equal. |
+| [explicit operator Rotation(float3)](Rotation.explicitoperatorRotation(float3) 'FancadeLoaderLib.Rotation.op_Explicit FancadeLoaderLib.Rotation(MathUtils.Vectors.float3)') | Converts a [MathUtils.Vectors.float3](https://docs.microsoft.com/en-us/dotnet/api/MathUtils.Vectors.float3 'MathUtils.Vectors.float3') to a [Rotation](Rotation 'FancadeLoaderLib.Rotation'). |
+| [explicit operator float3(Rotation)](Rotation.explicitoperatorfloat3(Rotation) 'FancadeLoaderLib.Rotation.op_Explicit MathUtils.Vectors.float3(FancadeLoaderLib.Rotation)') | Converts a [Rotation](Rotation 'FancadeLoaderLib.Rotation') to a [MathUtils.Vectors.float3](https://docs.microsoft.com/en-us/dotnet/api/MathUtils.Vectors.float3 'MathUtils.Vectors.float3'). |
+| [operator !=(Rotation, Rotation)](Rotation.operator!(Rotation,Rotation) 'FancadeLoaderLib.Rotation.op_Inequality(FancadeLoaderLib.Rotation, FancadeLoaderLib.Rotation)') | Returns a value that indicates whether the 2 [Rotation](Rotation 'FancadeLoaderLib.Rotation')s are not equal. |

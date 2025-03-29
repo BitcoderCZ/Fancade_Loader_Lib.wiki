@@ -12,7 +12,7 @@ public Array3D(System.Collections.Generic.IEnumerable<T> collection, MathUtils.V
 
 <a name='FancadeLoaderLib.Array3D_T_.Array3D(System.Collections.Generic.IEnumerable_T_,MathUtils.Vectors.int3).collection'></a>
 
-`collection` [System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[T](Array3D_T_.md#FancadeLoaderLib.Array3D_T_.T 'FancadeLoaderLib.Array3D<T>.T')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')
+`collection` [System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[T](Array3D_T_#FancadeLoaderLib.Array3D_T_.T 'FancadeLoaderLib.Array3D<T>.T')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')
 
 The collection to contruct the array from.
 

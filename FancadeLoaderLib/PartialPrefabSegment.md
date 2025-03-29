@@ -16,8 +16,8 @@ Implements [System.ICloneable](https://docs.microsoft.com/en-us/dotnet/api/Syste
 
 | Constructors | |
 | :--- | :--- |
-| [PartialPrefabSegment(PartialPrefabSegment)](PartialPrefabSegment.PartialPrefabSegment(PartialPrefabSegment).md 'FancadeLoaderLib.Partial.PartialPrefabSegment.PartialPrefabSegment(FancadeLoaderLib.Partial.PartialPrefabSegment)') | Initializes a new instance of the [PartialPrefabSegment](PartialPrefabSegment 'FancadeLoaderLib.Partial.PartialPrefabSegment') class. |
-| [PartialPrefabSegment(ushort, int3)](PartialPrefabSegment.PartialPrefabSegment(ushort,int3).md 'FancadeLoaderLib.Partial.PartialPrefabSegment.PartialPrefabSegment(ushort, MathUtils.Vectors.int3)') | Initializes a new instance of the [PartialPrefabSegment](PartialPrefabSegment 'FancadeLoaderLib.Partial.PartialPrefabSegment') class. |
+| [PartialPrefabSegment(PartialPrefabSegment)](PartialPrefabSegment.PartialPrefabSegment(PartialPrefabSegment) 'FancadeLoaderLib.Partial.PartialPrefabSegment.PartialPrefabSegment(FancadeLoaderLib.Partial.PartialPrefabSegment)') | Initializes a new instance of the [PartialPrefabSegment](PartialPrefabSegment 'FancadeLoaderLib.Partial.PartialPrefabSegment') class. |
+| [PartialPrefabSegment(ushort, int3)](PartialPrefabSegment.PartialPrefabSegment(ushort,int3) 'FancadeLoaderLib.Partial.PartialPrefabSegment.PartialPrefabSegment(ushort, MathUtils.Vectors.int3)') | Initializes a new instance of the [PartialPrefabSegment](PartialPrefabSegment 'FancadeLoaderLib.Partial.PartialPrefabSegment') class. |
 
 | Properties | |
 | :--- | :--- |
@@ -26,8 +26,8 @@ Implements [System.ICloneable](https://docs.microsoft.com/en-us/dotnet/api/Syste
 
 | Methods | |
 | :--- | :--- |
-| [Clone()](PartialPrefabSegment.Clone().md 'FancadeLoaderLib.Partial.PartialPrefabSegment.Clone()') | Creates a copy of this [PartialPrefabSegment](PartialPrefabSegment 'FancadeLoaderLib.Partial.PartialPrefabSegment'). |
+| [Clone()](PartialPrefabSegment.Clone() 'FancadeLoaderLib.Partial.PartialPrefabSegment.Clone()') | Creates a copy of this [PartialPrefabSegment](PartialPrefabSegment 'FancadeLoaderLib.Partial.PartialPrefabSegment'). |
 
 | Explicit Interface Implementations | |
 | :--- | :--- |
-| [System.ICloneable.Clone()](PartialPrefabSegment.System.ICloneable.Clone().md 'FancadeLoaderLib.Partial.PartialPrefabSegment.System.ICloneable.Clone()') | Creates a new object that is a copy of the current instance. |
+| [System.ICloneable.Clone()](PartialPrefabSegment.System.ICloneable.Clone() 'FancadeLoaderLib.Partial.PartialPrefabSegment.System.ICloneable.Clone()') | Creates a new object that is a copy of the current instance. |

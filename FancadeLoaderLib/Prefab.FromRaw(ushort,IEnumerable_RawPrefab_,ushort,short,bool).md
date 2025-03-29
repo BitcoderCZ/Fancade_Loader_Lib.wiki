@@ -26,19 +26,19 @@ The [RawPrefab](RawPrefab 'FancadeLoaderLib.Raw.RawPrefab')s to convert. All pre
 
 `idOffset` [System.UInt16](https://docs.microsoft.com/en-us/dotnet/api/System.UInt16 'System.UInt16')
 
-The offset at which [idOffsetAddition](Prefab.FromRaw(ushort,IEnumerable_RawPrefab_,ushort,short,bool).md#FancadeLoaderLib.Prefab.FromRaw(ushort,System.Collections.Generic.IEnumerable_FancadeLoaderLib.Raw.RawPrefab_,ushort,short,bool).idOffsetAddition 'FancadeLoaderLib.Prefab.FromRaw(ushort, System.Collections.Generic.IEnumerable<FancadeLoaderLib.Raw.RawPrefab>, ushort, short, bool).idOffsetAddition') starts to be applied.
+The offset at which [idOffsetAddition](Prefab.FromRaw(ushort,IEnumerable_RawPrefab_,ushort,short,bool)#FancadeLoaderLib.Prefab.FromRaw(ushort,System.Collections.Generic.IEnumerable_FancadeLoaderLib.Raw.RawPrefab_,ushort,short,bool).idOffsetAddition 'FancadeLoaderLib.Prefab.FromRaw(ushort, System.Collections.Generic.IEnumerable<FancadeLoaderLib.Raw.RawPrefab>, ushort, short, bool).idOffsetAddition') starts to be applied.
 
 <a name='FancadeLoaderLib.Prefab.FromRaw(ushort,System.Collections.Generic.IEnumerable_FancadeLoaderLib.Raw.RawPrefab_,ushort,short,bool).idOffsetAddition'></a>
 
 `idOffsetAddition` [System.Int16](https://docs.microsoft.com/en-us/dotnet/api/System.Int16 'System.Int16')
 
-Added to blocks, if the block's id is >= [idOffset](Prefab.FromRaw(ushort,IEnumerable_RawPrefab_,ushort,short,bool).md#FancadeLoaderLib.Prefab.FromRaw(ushort,System.Collections.Generic.IEnumerable_FancadeLoaderLib.Raw.RawPrefab_,ushort,short,bool).idOffset 'FancadeLoaderLib.Prefab.FromRaw(ushort, System.Collections.Generic.IEnumerable<FancadeLoaderLib.Raw.RawPrefab>, ushort, short, bool).idOffset').
+Added to blocks, if the block's id is >= [idOffset](Prefab.FromRaw(ushort,IEnumerable_RawPrefab_,ushort,short,bool)#FancadeLoaderLib.Prefab.FromRaw(ushort,System.Collections.Generic.IEnumerable_FancadeLoaderLib.Raw.RawPrefab_,ushort,short,bool).idOffset 'FancadeLoaderLib.Prefab.FromRaw(ushort, System.Collections.Generic.IEnumerable<FancadeLoaderLib.Raw.RawPrefab>, ushort, short, bool).idOffset').
 
 <a name='FancadeLoaderLib.Prefab.FromRaw(ushort,System.Collections.Generic.IEnumerable_FancadeLoaderLib.Raw.RawPrefab_,ushort,short,bool).clone'></a>
 
 `clone` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
 
-If true clones Blocks, Settings and Connections; else the values are assigned directly and the prefabs in [rawPrefabs](Prefab.FromRaw(ushort,IEnumerable_RawPrefab_,ushort,short,bool).md#FancadeLoaderLib.Prefab.FromRaw(ushort,System.Collections.Generic.IEnumerable_FancadeLoaderLib.Raw.RawPrefab_,ushort,short,bool).rawPrefabs 'FancadeLoaderLib.Prefab.FromRaw(ushort, System.Collections.Generic.IEnumerable<FancadeLoaderLib.Raw.RawPrefab>, ushort, short, bool).rawPrefabs') shouldn't be used anymore.
+If true clones Blocks, Settings and Connections; else the values are assigned directly and the prefabs in [rawPrefabs](Prefab.FromRaw(ushort,IEnumerable_RawPrefab_,ushort,short,bool)#FancadeLoaderLib.Prefab.FromRaw(ushort,System.Collections.Generic.IEnumerable_FancadeLoaderLib.Raw.RawPrefab_,ushort,short,bool).rawPrefabs 'FancadeLoaderLib.Prefab.FromRaw(ushort, System.Collections.Generic.IEnumerable<FancadeLoaderLib.Raw.RawPrefab>, ushort, short, bool).rawPrefabs') shouldn't be used anymore.
 
 #### Returns
 [Prefab](Prefab 'FancadeLoaderLib.Prefab')  

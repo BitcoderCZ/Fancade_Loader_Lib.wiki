@@ -18,4 +18,4 @@ The type to get the default value for.
 
 #### Returns
 [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')  
-The default value for [type](PrefabSetting.GetDefaultValueForType(SettingType).md#FancadeLoaderLib.PrefabSetting.GetDefaultValueForType(FancadeLoaderLib.SettingType).type 'FancadeLoaderLib.PrefabSetting.GetDefaultValueForType(FancadeLoaderLib.SettingType).type').
+The default value for [type](PrefabSetting.GetDefaultValueForType(SettingType)#FancadeLoaderLib.PrefabSetting.GetDefaultValueForType(FancadeLoaderLib.SettingType).type 'FancadeLoaderLib.PrefabSetting.GetDefaultValueForType(FancadeLoaderLib.SettingType).type').

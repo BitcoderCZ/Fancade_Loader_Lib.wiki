@@ -3,7 +3,7 @@
 
 ## BlockData.GetBlockOrDefault(int3) Method
 
-Gets the block at the specified position or `0`, if [pos](BlockData.GetBlockOrDefault(int3).md#FancadeLoaderLib.BlockData.GetBlockOrDefault(MathUtils.Vectors.int3).pos 'FancadeLoaderLib.BlockData.GetBlockOrDefault(MathUtils.Vectors.int3).pos') is out of bounds.
+Gets the block at the specified position or `0`, if [pos](BlockData.GetBlockOrDefault(int3)#FancadeLoaderLib.BlockData.GetBlockOrDefault(MathUtils.Vectors.int3).pos 'FancadeLoaderLib.BlockData.GetBlockOrDefault(MathUtils.Vectors.int3).pos') is out of bounds.
 
 ```csharp
 public ushort GetBlockOrDefault(MathUtils.Vectors.int3 pos);

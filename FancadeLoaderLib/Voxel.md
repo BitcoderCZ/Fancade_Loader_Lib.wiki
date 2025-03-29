@@ -14,8 +14,8 @@ Implements [System.IEquatable&lt;](https://docs.microsoft.com/en-us/dotnet/api/S
 
 | Constructors | |
 | :--- | :--- |
-| [Voxel(byte, bool)](Voxel.Voxel(byte,bool).md 'FancadeLoaderLib.Voxel.Voxel(byte, bool)') | Initializes a new instance of the [Voxel](Voxel 'FancadeLoaderLib.Voxel') struct. |
-| [Voxel(FcColor, bool)](Voxel.Voxel(FcColor,bool).md 'FancadeLoaderLib.Voxel.Voxel(FancadeLoaderLib.FcColor, bool)') | Initializes a new instance of the [Voxel](Voxel 'FancadeLoaderLib.Voxel') struct. |
+| [Voxel(byte, bool)](Voxel.Voxel(byte,bool) 'FancadeLoaderLib.Voxel.Voxel(byte, bool)') | Initializes a new instance of the [Voxel](Voxel 'FancadeLoaderLib.Voxel') struct. |
+| [Voxel(FcColor, bool)](Voxel.Voxel(FcColor,bool) 'FancadeLoaderLib.Voxel.Voxel(FancadeLoaderLib.FcColor, bool)') | Initializes a new instance of the [Voxel](Voxel 'FancadeLoaderLib.Voxel') struct. |
 
 | Fields | |
 | :--- | :--- |
@@ -28,11 +28,11 @@ Implements [System.IEquatable&lt;](https://docs.microsoft.com/en-us/dotnet/api/S
 
 | Methods | |
 | :--- | :--- |
-| [Equals(object)](Voxel.Equals(object).md 'FancadeLoaderLib.Voxel.Equals(object)') | Indicates whether this instance and a specified object are equal. |
-| [GetHashCode()](Voxel.GetHashCode().md 'FancadeLoaderLib.Voxel.GetHashCode()') | Returns the hash code for this instance. |
-| [ToString()](Voxel.ToString().md 'FancadeLoaderLib.Voxel.ToString()') | Returns the string representation of the current instance. |
+| [Equals(object)](Voxel.Equals(object) 'FancadeLoaderLib.Voxel.Equals(object)') | Indicates whether this instance and a specified object are equal. |
+| [GetHashCode()](Voxel.GetHashCode() 'FancadeLoaderLib.Voxel.GetHashCode()') | Returns the hash code for this instance. |
+| [ToString()](Voxel.ToString() 'FancadeLoaderLib.Voxel.ToString()') | Returns the string representation of the current instance. |
 
 | Operators | |
 | :--- | :--- |
-| [operator ==(Voxel, Voxel)](Voxel.operator(Voxel,Voxel).md 'FancadeLoaderLib.Voxel.op_Equality(FancadeLoaderLib.Voxel, FancadeLoaderLib.Voxel)') | Returns a value that indicates whether the 2 [Voxel](Voxel 'FancadeLoaderLib.Voxel')s are equal. |
-| [operator !=(Voxel, Voxel)](Voxel.operator!(Voxel,Voxel).md 'FancadeLoaderLib.Voxel.op_Inequality(FancadeLoaderLib.Voxel, FancadeLoaderLib.Voxel)') | Returns a value that indicates whether the 2 [Voxel](Voxel 'FancadeLoaderLib.Voxel')s are not equal. |
+| [operator ==(Voxel, Voxel)](Voxel.operator(Voxel,Voxel) 'FancadeLoaderLib.Voxel.op_Equality(FancadeLoaderLib.Voxel, FancadeLoaderLib.Voxel)') | Returns a value that indicates whether the 2 [Voxel](Voxel 'FancadeLoaderLib.Voxel')s are equal. |
+| [operator !=(Voxel, Voxel)](Voxel.operator!(Voxel,Voxel) 'FancadeLoaderLib.Voxel.op_Inequality(FancadeLoaderLib.Voxel, FancadeLoaderLib.Voxel)') | Returns a value that indicates whether the 2 [Voxel](Voxel 'FancadeLoaderLib.Voxel')s are not equal. |

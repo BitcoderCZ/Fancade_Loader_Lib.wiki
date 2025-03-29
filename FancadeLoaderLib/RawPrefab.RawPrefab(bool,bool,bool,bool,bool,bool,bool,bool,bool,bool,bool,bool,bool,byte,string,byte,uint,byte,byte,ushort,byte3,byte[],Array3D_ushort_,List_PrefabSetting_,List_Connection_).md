@@ -44,7 +44,7 @@ public RawPrefab(bool hasConnections, bool hasSettings, bool hasBlocks, bool has
 
 `hasColliderByte` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
 
-[true](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool 'https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool') if the prefab writes an additional byte to store the collider, used when the collider isn't [Box](PrefabCollider.md#FancadeLoaderLib.PrefabCollider.Box 'FancadeLoaderLib.PrefabCollider.Box'); otherwise, [false](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool 'https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool').
+[true](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool 'https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool') if the prefab writes an additional byte to store the collider, used when the collider isn't [Box](PrefabCollider#FancadeLoaderLib.PrefabCollider.Box 'FancadeLoaderLib.PrefabCollider.Box'); otherwise, [false](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool 'https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool').
 
 <a name='FancadeLoaderLib.Raw.RawPrefab.RawPrefab(bool,bool,bool,bool,bool,bool,bool,bool,bool,bool,bool,bool,bool,byte,string,byte,uint,byte,byte,ushort,MathUtils.Vectors.byte3,byte[],FancadeLoaderLib.Array3D_ushort_,System.Collections.Generic.List_FancadeLoaderLib.PrefabSetting_,System.Collections.Generic.List_FancadeLoaderLib.Connection_).unEditable'></a>
 
@@ -62,7 +62,7 @@ public RawPrefab(bool hasConnections, bool hasSettings, bool hasBlocks, bool has
 
 `nonDefaultBackgroundColor` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
 
-[true](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool 'https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool') if the prefab has a background color that isn't [Blue](FcColor.md#FancadeLoaderLib.FcColor.Blue 'FancadeLoaderLib.FcColor.Blue'); otherwise, [false](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool 'https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool').
+[true](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool 'https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool') if the prefab has a background color that isn't [Blue](FcColor#FancadeLoaderLib.FcColor.Blue 'FancadeLoaderLib.FcColor.Blue'); otherwise, [false](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool 'https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool').
 
 <a name='FancadeLoaderLib.Raw.RawPrefab.RawPrefab(bool,bool,bool,bool,bool,bool,bool,bool,bool,bool,bool,bool,bool,byte,string,byte,uint,byte,byte,ushort,MathUtils.Vectors.byte3,byte[],FancadeLoaderLib.Array3D_ushort_,System.Collections.Generic.List_FancadeLoaderLib.PrefabSetting_,System.Collections.Generic.List_FancadeLoaderLib.Connection_).hasData2'></a>
 
@@ -86,7 +86,7 @@ Always [true](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/
 
 `hasTypeByte` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
 
-[true](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool 'https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool') if the prefab writes an additional byte to store it's type, used when the type isn't [Normal](PrefabType.md#FancadeLoaderLib.PrefabType.Normal 'FancadeLoaderLib.PrefabType.Normal'); otherwise, [false](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool 'https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool').
+[true](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool 'https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool') if the prefab writes an additional byte to store it's type, used when the type isn't [Normal](PrefabType#FancadeLoaderLib.PrefabType.Normal 'FancadeLoaderLib.PrefabType.Normal'); otherwise, [false](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool 'https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool').
 
 <a name='FancadeLoaderLib.Raw.RawPrefab.RawPrefab(bool,bool,bool,bool,bool,bool,bool,bool,bool,bool,bool,bool,bool,byte,string,byte,uint,byte,byte,ushort,MathUtils.Vectors.byte3,byte[],FancadeLoaderLib.Array3D_ushort_,System.Collections.Generic.List_FancadeLoaderLib.PrefabSetting_,System.Collections.Generic.List_FancadeLoaderLib.Connection_).typeByte'></a>
 

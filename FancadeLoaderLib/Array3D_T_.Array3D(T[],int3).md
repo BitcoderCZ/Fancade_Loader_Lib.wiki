@@ -12,7 +12,7 @@ public Array3D(T[] array, MathUtils.Vectors.int3 size);
 
 <a name='FancadeLoaderLib.Array3D_T_.Array3D(T[],MathUtils.Vectors.int3).array'></a>
 
-`array` [T](Array3D_T_.md#FancadeLoaderLib.Array3D_T_.T 'FancadeLoaderLib.Array3D<T>.T')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')
+`array` [T](Array3D_T_#FancadeLoaderLib.Array3D_T_.T 'FancadeLoaderLib.Array3D<T>.T')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')
 
 The array to contruct this [Array3D&lt;T&gt;](Array3D_T_ 'FancadeLoaderLib.Array3D<T>') from.
 

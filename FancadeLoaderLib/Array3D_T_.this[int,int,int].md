@@ -29,4 +29,4 @@ Y index of the item.
 Z index of the item.
 
 #### Property Value
-[T](Array3D_T_.md#FancadeLoaderLib.Array3D_T_.T 'FancadeLoaderLib.Array3D<T>.T')
+[T](Array3D_T_#FancadeLoaderLib.Array3D_T_.T 'FancadeLoaderLib.Array3D<T>.T')

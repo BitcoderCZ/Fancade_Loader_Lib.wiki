@@ -19,4 +19,4 @@ The list to get the data view over.
 
 #### Returns
 [System.Span&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Span-1 'System.Span`1')[PartialPrefabSegment](PartialPrefabSegment 'FancadeLoaderLib.Partial.PartialPrefabSegment')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Span-1 'System.Span`1')  
-The underlying span of [list](PrefabListMarshal.AsSegmentSpan(PartialPrefabList).md#FancadeLoaderLib.PrefabListMarshal.AsSegmentSpan(FancadeLoaderLib.Partial.PartialPrefabList).list 'FancadeLoaderLib.PrefabListMarshal.AsSegmentSpan(FancadeLoaderLib.Partial.PartialPrefabList).list').
+The underlying span of [list](PrefabListMarshal.AsSegmentSpan(PartialPrefabList)#FancadeLoaderLib.PrefabListMarshal.AsSegmentSpan(FancadeLoaderLib.Partial.PartialPrefabList).list 'FancadeLoaderLib.PrefabListMarshal.AsSegmentSpan(FancadeLoaderLib.Partial.PartialPrefabList).list').

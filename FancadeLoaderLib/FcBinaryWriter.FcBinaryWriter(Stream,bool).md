@@ -20,4 +20,4 @@ The stream to write to.
 
 `leaveOpen` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
 
-If [stream](FcBinaryWriter.FcBinaryWriter(Stream,bool).md#FancadeLoaderLib.FcBinaryWriter.FcBinaryWriter(System.IO.Stream,bool).stream 'FancadeLoaderLib.FcBinaryWriter.FcBinaryWriter(System.IO.Stream, bool).stream') should be left open after [Dispose()](FcBinaryWriter.Dispose().md 'FancadeLoaderLib.FcBinaryWriter.Dispose()') is called.
+If [stream](FcBinaryWriter.FcBinaryWriter(Stream,bool)#FancadeLoaderLib.FcBinaryWriter.FcBinaryWriter(System.IO.Stream,bool).stream 'FancadeLoaderLib.FcBinaryWriter.FcBinaryWriter(System.IO.Stream, bool).stream') should be left open after [Dispose()](FcBinaryWriter.Dispose() 'FancadeLoaderLib.FcBinaryWriter.Dispose()') is called.

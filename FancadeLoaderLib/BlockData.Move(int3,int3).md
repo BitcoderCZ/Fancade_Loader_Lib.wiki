@@ -25,4 +25,4 @@ The start pos of the region to move, the end pos is [Size](BlockData.Size 'Fanca
 #### Exceptions
 
 [System.ArgumentOutOfRangeException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException')  
-Thrown when any component of [move](BlockData.Move(int3,int3).md#FancadeLoaderLib.BlockData.Move(MathUtils.Vectors.int3,MathUtils.Vectors.int3).move 'FancadeLoaderLib.BlockData.Move(MathUtils.Vectors.int3, MathUtils.Vectors.int3).move') is negative.
+Thrown when any component of [move](BlockData.Move(int3,int3)#FancadeLoaderLib.BlockData.Move(MathUtils.Vectors.int3,MathUtils.Vectors.int3).move 'FancadeLoaderLib.BlockData.Move(MathUtils.Vectors.int3, MathUtils.Vectors.int3).move') is negative.
